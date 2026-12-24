@@ -169,43 +169,51 @@ def collect_hacker_news(cutoff: datetime) -> tuple[str, list[dict[str, Any]], st
 
 
 def collect_github_ai_trending(cutoff: datetime) -> tuple[str, list[dict[str, Any]], str | None]:
-    """Fetch fast-rising recent AI repositories from GitHub public Search API."""
-    try:
-        since_date = (datetime.now(UTC) - timedelta(days=14)).strftime("%Y-%m-%d")
-        data = http_get_json(
-            "https://api.github.com/search/repositories",
-            headers={"Accept": "application/vnd.github+json"},
-            params={
-                "q": f"(llm OR agent OR ai-agent OR mcp) created:>={since_date}",
-                "sort": "stars",
-                "order": "desc",
-                "per_page": 10,
-            },
-            timeout=14,
-            retries=1,
-        )
-        items: list[dict[str, Any]] = []
-        for repo in data.get("items", []):
-            stars = int(repo.get("stargazers_count") or 0)
-            if stars < 80:
-                continue
-            full_name = repo.get("full_name", "")
-            desc = clean_text(repo.get("description"), 240)
-            items.append({
-                "kind": "news",
-                "title": f"{full_name}: {desc[:90] or '近期高星 AI 项目'}",
-                "url": repo.get("html_url", ""),
-                "source": "GitHub Trending AI",
-                "category": "开源项目",
-                "lang": "en",
-                "summary": f"{desc}（语言: {repo.get('language') or 'Multi'}，近两周 Star {format_count(stars)}）",
-                "published_at": repo.get("pushed_at", ""),
-                "hot_score": min(100, 55 + stars // 120),
-                "metrics_text": f"★ {format_count(stars)}",
-            })
-        return "GitHub Trending AI", items, None
-    except Exception as err:  # noqa: BLE001
-        return "GitHub Trending AI", [], str(err)
+    """Fetch fast-rising open-source repos across Xuzhao's 6 tracks (agents/tools, video/code-video, 3D/gamedev)."""
+    now_utc = datetime.now(UTC)
+    queries = [
+        ("智能体开发", f"(ai-agent OR mcp OR claude-code OR vibe-coding) created:>={(now_utc - timedelta(days=14)).strftime('%Y-%m-%d')}", 80, 6),
+        ("代码与AI视频", f"(remotion OR manim OR comfyui OR video-generation OR ffmpeg) created:>={(now_utc - timedelta(days=30)).strftime('%Y-%m-%d')}", 30, 6),
+        ("3D与游戏开发", f"(blender OR 3d-generation OR gaussian-splatting OR godot OR threejs) created:>={(now_utc - timedelta(days=30)).strftime('%Y-%m-%d')}", 30, 6),
+    ]
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    errors: list[str] = []
+
+    for track_label, q_str, min_stars, limit in queries:
+        try:
+            data = http_get_json(
+                "https://api.github.com/search/repositories",
+                headers={"Accept": "application/vnd.github+json"},
+                params={"q": q_str, "sort": "stars", "order": "desc", "per_page": limit},
+                timeout=12,
+                retries=0,
+            )
+            for repo in data.get("items", []):
+                stars = int(repo.get("stargazers_count") or 0)
+                url = repo.get("html_url", "")
+                if stars < min_stars or not url or url in seen_urls:
+                    continue
+                seen_urls.add(url)
+                full_name = repo.get("full_name", "")
+                desc = clean_text(repo.get("description"), 240)
+                items.append({
+                    "kind": "news",
+                    "title": f"{full_name}: {desc[:90] or '近期高星开源项目'}",
+                    "url": url,
+                    "source": f"GitHub · {track_label}",
+                    "category": track_label,
+                    "lang": "en",
+                    "summary": f"{desc}（语言: {repo.get('language') or 'Multi'}，近期 Star {format_count(stars)}）",
+                    "published_at": repo.get("pushed_at", ""),
+                    "hot_score": min(100, 58 + stars // 100),
+                    "metrics_text": f"★ {format_count(stars)}",
+                })
+        except Exception as err:  # noqa: BLE001
+            errors.append(f"{track_label}: {err}")
+
+    err_msg = "; ".join(errors) if (errors and not items) else None
+    return "GitHub 六大赛道开源", items, err_msg
 
 
 def parse_youtube_atom(xml_bytes: bytes, channel_name: str, cutoff: datetime) -> list[dict[str, Any]]:
@@ -512,10 +520,12 @@ def collect_bilibili_ai_videos(cutoff: datetime) -> tuple[str, list[dict[str, An
     }
     videos: list[dict[str, Any]] = []
     errors: list[str] = []
-    # Allow 7-day window for high-view Bilibili AI videos
-    bili_cutoff_ts = int((cutoff - timedelta(days=4)).timestamp())
+    # Allow 14-day window for niche vertical tracks (code-video / 3D / gamedev) on Bilibili
+    bili_cutoff_ts = int((cutoff - timedelta(days=11)).timestamp())
 
-    for query in BILIBILI_AI_QUERIES:
+    for q_idx, query in enumerate(BILIBILI_AI_QUERIES):
+        if q_idx > 0:
+            time.sleep(0.45)  # Gentle spacing to avoid Bilibili search rate limiting
         try:
             res = http_get_json(
                 "https://api.bilibili.com/x/web-interface/search/type",
@@ -528,13 +538,13 @@ def collect_bilibili_ai_videos(cutoff: datetime) -> tuple[str, list[dict[str, An
                     "page": 1,
                     "page_size": 10,
                 },
-                timeout=14,
-                retries=1,
+                timeout=12,
+                retries=0,
             )
             if res.get("code") != 0:
                 errors.append(f"{query}: code={res.get('code')}")
                 continue
-            for item in (res.get("data") or {}).get("result", [])[:8]:
+            for item in (res.get("data") or {}).get("result", [])[:5]:
                 title = clean_text(item.get("title"), 160)
                 bvid = item.get("bvid", "")
                 if not title or not bvid:
@@ -625,7 +635,7 @@ def collect_all(lookback_hours: int = 72, youtube_api_key: str = "") -> dict[str
     tasks.append(("video", collect_bilibili_ai_videos, (cutoff,)))
 
     def collect_youtube_batch() -> list[tuple[str, list[dict[str, Any]], str | None]]:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as yt_pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as yt_pool:
             return list(yt_pool.map(lambda ch: collect_youtube_channel(ch, cutoff), YOUTUBE_AI_CHANNELS))
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:

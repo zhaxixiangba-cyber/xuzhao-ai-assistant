@@ -12,6 +12,7 @@ if str(ROOT) not in sys.path:
 
 from collectors import _parse_youtube_page_fallback, parse_feed_xml, parse_youtube_atom
 from llm_pipeline import build_rule_based_fallback, extract_json_object
+from main import balance_video_candidates
 from notifier import build_email_html, build_email_subject, send_email_briefing
 from storage import deduplicate_items, render_briefing_markdown
 
@@ -114,6 +115,13 @@ class PipelineUnitTests(unittest.TestCase):
         self.assertEqual(len(vids), 1)
         self.assertEqual(vids[0]["views"], 82000)
         self.assertEqual(vids[0]["title"], "New AI Agent Demo")
+
+    def test_balance_video_candidates_sparse_platform(self) -> None:
+        vids = [{"platform": "YouTube", "title": f"YT{i}"} for i in range(12)] + [{"platform": "B站", "title": "B1"}]
+        balanced = balance_video_candidates(vids, limit=25)
+        self.assertEqual(len(balanced), 13)
+        self.assertEqual(balanced[0]["title"], "YT0")
+        self.assertEqual(balanced[1]["title"], "B1")
 
 
 if __name__ == "__main__":

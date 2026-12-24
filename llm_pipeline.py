@@ -271,27 +271,35 @@ def run_llm_pipeline(
 
     lookup, packed_text = _pack_candidates(news_candidates, video_candidates)
 
-    # Stage 1: Curate, filter noise, summarize, and dissect viral video hooks
+    # Stage 1: Curate strictly around Xuzhao's 6 creative-engineering tracks
+    tracks_bullets = "\n".join(f"- {t}" for t in ACCOUNT_PROFILE["tracks"])
     curator_system = (
-        "你是顶级 AI 科技主编兼短视频内容分析师，服务于技术实战类创作者账号。"
-        "你的职责是从原始采集池中淘汰水文、标题党、重复搬运和低信息密度内容，只保留真正有技术变化、工具落地价值或爆款借鉴意义的内容。"
+        "你是《序造》账号的资深技术内容主编兼短视频拆解专家。"
+        "你必须严格只围绕《序造》六大核心赛道筛选信号：AI视频制作、代码视频制作、AI智能体开发、三维模型、游戏开发、实用工具与软件开发。"
+        "坚决淘汰大厂融资估值八卦、高管变动、政策/伦理/安全护栏口水战、无实测代码的公关通稿及泛泛科普水文。"
         "必须严格输出合法 JSON，不要输出任何额外说明文字，严禁编造不在候选列表里的 ID。"
     )
-    curator_user = f"""请基于下方今日候选数据，完成筛选整理并输出严格 JSON：
+    curator_user = f"""《序造》六大核心聚焦赛道：
+{tracks_bullets}
+
+强制剔除规则：
+{ACCOUNT_PROFILE['reject_topics']}
+
+请基于下方今日候选数据，严格按上述六大赛道完成筛选整理并输出严格 JSON：
 
 {packed_text}
 
 请返回如下 JSON 结构：
 {{
-  "daily_summary": "2 句话高度凝练今日 AI 领域最核心的 1-2 个趋势变化，克制务实，不要空话",
+  "daily_summary": "2 句话高度凝练今日在这六大赛道里最值得动手实测的 1-2 个技术或工具变化，克制务实，不要空话",
   "curated_news": [
     {{
       "id": "必须是候选列表里的 N 编号，如 N1",
       "title_zh": "精准中文标题（不超过 32 字）",
-      "category": "官方发布 / 开源项目 / 工程实战 / 前沿论文 / 行业趋势 之一",
+      "category": "必须严格从以下 6 项中选 1 项：AI视频制作 / 代码视频 / 智能体开发 / 三维模型 / 游戏开发 / 实用工具开发",
       "score": 8.8,
-      "summary": "1-2 句说清具体发生了什么（优先保留模型名、数字、功能变化）",
-      "why_it_matters": "1 句话说明为什么值得 AI 应用者和创作者关注"
+      "summary": "1-2 句说清具体工具、技术方案、关键参数或开源变化",
+      "why_it_matters": "1 句话说明它对《序造》创作或工程实战的可复现价值"
     }}
   ],
   "curated_videos": [
@@ -299,22 +307,22 @@ def run_llm_pipeline(
       "id": "必须是候选列表里的 V 编号，如 V1",
       "title_zh": "中文译名或精炼标题（不超过 32 字）",
       "score": 8.6,
-      "viral_hook": "1 句话拆解这条视频为什么火/标题与切入点钩子在哪",
-      "takeaway": "1 句话说明《序造》账号可以怎么借鉴或差异化切入"
+      "viral_hook": "按【3秒钩子 + 视觉奇观/反差 + 节奏结构】拆解这条视频为何能爆（具体到画面、情绪或结构，不写空话）",
+      "takeaway": "按【可复刻工作流/工具（如即梦/可灵/ComfyUI/代码渲染/Blender）+《序造》差异化切入点】给出落地拆解"
     }}
   ],
   "dropped_samples": [
     {{
       "id": "从你淘汰的候选中挑 5-6 条代表性 N/V 编号",
-      "reason": "10-24 字说明淘汰原因（如：纯公关通稿无实测、与 N2 重复报道、偏泛科技非 AI 落地）"
+      "reason": "10-26 字说明为何不符合六大赛道或信息密度低（如：偏大厂安全争议非落地工具、纯融资公关无演示、与 N2 重复）"
     }}
   ]
 }}
 
 要求：
-1. curated_news 选 5-7 条（按 score 从高到低），优先保留开源工具、大模型/Agent 实测更新、工程实战。
-2. curated_videos 选 4-6 条（尽量兼顾 YouTube 与 B 站，按 score 从高到低）。
-3. dropped_samples 选 5-6 条被淘汰的典型候选，用于展示智能体的降噪过滤能力。
+1. curated_news 选 6-8 条（按 score 从高到低），尽量覆盖多个不同赛道（视频/代码视频/智能体/3D/游戏/实用工具），优先选可实测、有代码或工作流的干货。
+2. curated_videos 选 5-6 条（兼顾 YouTube 与 B 站，严格剔除与六大赛道无关的泛娱乐/泛科普视频）。
+3. dropped_samples 选 5-6 条被淘汰的典型候选，清晰展示智能体如何按《序造》定位主动过滤噪音。
 """
 
     curation, usage1 = call_llm_json(llm_cfg, curator_system, curator_user, temperature=0.25)
@@ -396,7 +404,9 @@ def run_llm_pipeline(
 
     strategist_user = f"""账号信息：
 - 账号名称：{ACCOUNT_PROFILE['name']}
-- 定位延伸：{ACCOUNT_PROFILE['positioning']}
+- 六大核心赛道：
+{tracks_bullets}
+- 账号定位：{ACCOUNT_PROFILE['positioning']}
 - 目标观众：{ACCOUNT_PROFILE['audience']}
 - 视频规格：{ACCOUNT_PROFILE['video_format']}
 - 表达风格：{ACCOUNT_PROFILE['tone']}
@@ -404,16 +414,16 @@ def run_llm_pipeline(
 今日精选素材：
 {compact_digest}
 
-请基于以上素材，生成 3 个差异化内容选题，并为推荐指数第 1 的选题编写可直接开拍的初版横屏脚本，严格输出 JSON：
+请基于以上素材，生成 3 个严格贴合《序造》六大赛道的差异化内容选题，并为推荐指数第 1 的选题编写可直接开拍的初版横屏脚本，严格输出 JSON：
 {{
   "topics": [
     {{
-      "title": "有具体看点的横屏视频标题（14-28字）",
+      "title": "有具体实测看点的横屏视频标题（14-28字）",
       "priority": 9.3,
-      "format": "例如：横屏实战演示 110秒 / 横屏对比拆解 120秒",
-      "angle": "核心切入角度与可见成果",
+      "format": "【赛道名】例如：【代码视频】横屏实战 110秒 / 【三维模型】工作流拆解 120秒",
+      "angle": "核心切入角度、具体可演示过程与可见成果",
       "hook": "0-3 秒开场一句话钩子（具体画面/结果先行）",
-      "target_audience": "最能吸引哪类有 AI 应用需求的用户",
+      "target_audience": "最能吸引哪类有实操落地需求的用户",
       "source_basis": "关联的今日素材编号与来源"
     }}
   ],
@@ -429,13 +439,14 @@ def run_llm_pipeline(
         "voiceover": "自然、有停顿感、像真人说话的口播词"
       }}
     ],
-    "cta": "与本片主题强相关的评论区互动引导（用于筛选有 AI 需求的用户，不要泛泛求点赞）"
+    "cta": "与本片主题强相关的评论区互动引导（用于筛选有 AI/3D/游戏/工具落地需求的用户，不要泛泛求点赞）"
   }}
 }}
 
 要求：
-1. topics 必须恰好 3 个，彼此切入角度有明显区分（例如：实测落地 / 热门工具对比 / 自动化工作流复刻）。
-2. draft_script.segments 安排 5-6 段，覆盖 0-12s 结果前置 → 问题拆解 → 实测过程 → 局限坦白 → 结尾引导。
+1. topics 必须恰好 3 个，且必须分别落在【AI视频制作与爆款拆解 / 代码视频 / 智能体开发 / 三维模型 / 游戏开发 / 实用工具开发】中的 3 个不同赛道；当今日有高热 AI 短片或爆款视频时，优先安排 1 个「【AI视频爆款拆解】」选题，拆解其钩子、视觉结构与可复刻工作流。
+2. draft_script.segments 安排 5-6 段，覆盖 0-12s 结果前置 → 具体操作/工作流演示 → 实测数字或成本 → 局限坦白 → 结尾引导。
+3. 严禁在脚本中编造未实测的耗时、内存或硬件环境数字；凡属尚未实测的数据一律用 `[待实测]` 占位。
 """
 
     creative, usage2 = call_llm_json(llm_cfg, strategist_system, strategist_user, temperature=0.45)

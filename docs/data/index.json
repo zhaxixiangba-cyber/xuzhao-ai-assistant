@@ -1,11 +1,11 @@
 [
   {
     "date": "2026-12-24",
-    "generated_at": "2026-12-24 15:23:59 CST",
-    "summary": "AI Agent 正从演示走向生产：Anthropic 内部由数万 Agent 驱动运营，Claude Code 已承担 Anthropic 合并代码的多数，同时安全与监管风险同步",
-    "raw_total": 158,
-    "selected_total": 12,
-    "top_topic": "我用 Claude Code 写了 80% 的代码，但差点被它骗了",
+    "generated_at": "2026-12-24 22:20:12 CST",
+    "summary": "今日最值得动手实测的是纯 Rust 的 3D 建模引擎 sculta（1.2MB，带 CLI 与 MCP）和 Three.js/Canvas 代码复刻 100+ 爆款视频风格的 e",
+    "raw_total": 106,
+    "selected_total": 14,
+    "top_topic": "1.2MB纯Rust建模引擎sculta：MCP驱动3D建模实测",
     "file": "data/2026-12-24.json"
   }
 ]

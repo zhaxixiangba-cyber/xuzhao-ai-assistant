@@ -22,6 +22,25 @@ from storage import (
 )
 
 
+def balance_video_candidates(
+    videos: list[dict[str, Any]],
+    limit: int,
+) -> list[dict[str, Any]]:
+    """Interleave YouTube and Bilibili fairly without ever dropping items when one platform is sparse."""
+    yt_videos = [v for v in videos if "youtube" in v.get("platform", "").lower()]
+    bili_videos = [v for v in videos if "youtube" not in v.get("platform", "").lower()]
+    half = max(1, limit // 2)
+    n_pairs = min(len(yt_videos), len(bili_videos), half)
+    out: list[dict[str, Any]] = []
+    for yt, bi in zip(yt_videos[:n_pairs], bili_videos[:n_pairs]):
+        out.extend([yt, bi])
+    rem = limit - len(out)
+    if rem > 0:
+        leftovers = yt_videos[n_pairs:] + bili_videos[n_pairs:]
+        out.extend(leftovers[:rem])
+    return out[:limit]
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="序造 · 24小时 AI 学习与创作助理")
     parser.add_argument("--dry-run", action="store_true", help="完整运行并保存简报，但不实际发送邮件")
@@ -75,17 +94,7 @@ def main() -> int:
         fresh_videos, _ = deduplicate_items(raw_videos, {}, ignore_history=True)
 
     news_candidates = fresh_news[: rt_cfg["max_news_candidates"]]
-    # Balance YouTube and Bilibili representation so one platform never crowds out the other
-    yt_videos = [v for v in fresh_videos if "youtube" in v.get("platform", "").lower()]
-    bili_videos = [v for v in fresh_videos if "youtube" not in v.get("platform", "").lower()]
-    half = max(1, rt_cfg["max_video_candidates"] // 2)
-    video_candidates: list[dict[str, Any]] = []
-    for pair in zip(yt_videos[:half], bili_videos[:half]):
-        video_candidates.extend(pair)
-    rem = rt_cfg["max_video_candidates"] - len(video_candidates)
-    if rem > 0:
-        leftovers = yt_videos[half:] + bili_videos[half:]
-        video_candidates.extend(leftovers[:rem])
+    video_candidates = balance_video_candidates(fresh_videos, rt_cfg["max_video_candidates"])
     print(
         f"      去重过滤 {dropped_news + dropped_videos} 条 -> "
         f"送入智能体候选池: 资讯 {len(news_candidates)} 条 + 视频 {len(video_candidates)} 条"

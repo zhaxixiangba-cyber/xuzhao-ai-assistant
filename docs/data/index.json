@@ -1,0 +1,11 @@
+[
+  {
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24 15:19:18 CST",
+    "summary": "开源电脑操作 Agent 集中爆发，多款 OpenAI SkyDive 替代品涌现，同时 DeepSeek 等开源模型在 Agent 任务上成本优势显著。Anthropic 模型安",
+    "raw_total": 159,
+    "selected_total": 13,
+    "top_topic": "单卡Qwen4跑出100ms电脑操作Agent，FlashCUA实测",
+    "file": "data/2026-12-24.json"
+  }
+]

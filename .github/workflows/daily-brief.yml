@@ -1,0 +1,61 @@
+name: Daily AI Briefing (24H Assistant)
+
+on:
+  schedule:
+    # 每天北京时间 07:00 自动运行（UTC 23:00）
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      no_push:
+        description: "仅生成简报不发送邮件（测试时可勾选）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 24H AI Learning & Creation Assistant
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_FROM_NAME: ${{ secrets.EMAIL_FROM_NAME }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ "${{ inputs.no_push }}" = "true" ]; then
+            python main.py --no-push
+          else
+            python main.py
+          fi
+
+      - name: Commit daily briefing data & archive
+        run: |
+          git config user.name "xuzhao-ai-assistant[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/ output/ data/seen_items.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATE_CN=$(TZ="Asia/Shanghai" date +"%Y-%m-%d")
+          git commit -m "chore(brief): daily AI briefing ${DATE_CN}"
+          git push

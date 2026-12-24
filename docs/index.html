@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>序造 · 24H AI 学习与创作助理简报</title>
+  <style>
+    :root {
+      --bg: #0a0c10;
+      --bg-elevated: #12151c;
+      --bg-card: #161a23;
+      --bg-card-hover: #1c212d;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f3f1ec;
+      --text-secondary: #a5adba;
+      --text-muted: #6f7785;
+      --amber: #e5a93b;
+      --amber-soft: rgba(229, 169, 59, 0.14);
+      --vermilion: #d95d39;
+      --vermilion-soft: rgba(217, 93, 57, 0.15);
+      --emerald: #38b27a;
+      --emerald-soft: rgba(56, 178, 122, 0.14);
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --radius: 12px;
+      --mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+      --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background:
+        radial-gradient(1200px 600px at 12% -10%, rgba(229, 169, 59, 0.08), transparent 60%),
+        radial-gradient(900px 500px at 88% -15%, rgba(217, 93, 57, 0.06), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .shell {
+      max-width: 1640px;
+      margin: 0 auto;
+      padding: 20px 32px 56px;
+    }
+
+    /* Top Control Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: rgba(18, 21, 28, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      position: sticky;
+      top: 14px;
+      z-index: 30;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--amber), var(--vermilion));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: #0b0d10;
+      letter-spacing: -0.02em;
+    }
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .brand-sub {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: var(--mono);
+    }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 0 rgba(56, 178, 122, 0.7);
+      animation: pulse 2.2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(56, 178, 122, 0.65); }
+      70% { box-shadow: 0 0 0 8px rgba(56, 178, 122, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(56, 178, 122, 0); }
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      background: var(--bg-card-hover);
+      color: var(--amber);
+      box-shadow: inset 0 0 0 1px rgba(229, 169, 59, 0.28);
+    }
+
+    .date-select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-family: var(--mono);
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .mode-pill {
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    /* Hero Strip */
+    .hero {
+      margin-top: 20px;
+      padding: 24px 28px;
+      background: linear-gradient(135deg, rgba(22, 26, 35, 0.96), rgba(16, 19, 26, 0.94));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .hero-quote {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .hero-quote span {
+      color: var(--amber);
+    }
+    .hero-summary {
+      font-size: 14px;
+      color: var(--text-secondary);
+      max-width: 780px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .kpi {
+      background: rgba(10, 12, 16, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .kpi-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .kpi-value {
+      font-family: var(--mono);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .kpi-value.amber { color: var(--amber); }
+    .kpi-value.emerald { color: var(--emerald); }
+    .kpi-sub {
+      font-size: 11px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      font-family: var(--mono);
+    }
+
+    /* Main Widescreen 2-Column Workspace */
+    .workspace {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1.38fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+    .panel + .panel { margin-top: 20px; }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .panel-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .panel-index {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--amber);
+      background: var(--amber-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .panel-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* News Cards */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .news-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+    .news-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+    .news-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-secondary);
+    }
+    .badge.amber { background: var(--amber-soft); color: var(--amber); }
+    .badge.emerald { background: var(--emerald-soft); color: var(--emerald); }
+    .badge.cyan { background: var(--cyan-soft); color: var(--cyan); }
+    .badge.red { background: var(--red-soft); color: #f87171; }
+    .badge.vermilion { background: var(--vermilion-soft); color: #f48c6b; }
+
+    .score-pill {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--amber);
+      background: rgba(229, 169, 59, 0.12);
+      border: 1px solid rgba(229, 169, 59, 0.25);
+      padding: 2px 8px;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+    .news-title {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--text);
+      margin-bottom: 6px;
+      display: inline-block;
+    }
+    .news-title:hover { color: var(--amber); }
+    .news-summary {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+    .insight-line {
+      font-size: 13px;
+      color: #e7d7b4;
+      background: rgba(229, 169, 59, 0.07);
+      border-left: 2px solid var(--amber);
+      padding: 6px 10px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    /* Hot AI Videos Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .video-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .video-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+    .video-thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, #1b202c, #0f131b);
+      overflow: hidden;
+    }
+    .video-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .video-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 8px 10px;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.86));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: #f3f1ec;
+    }
+    .video-body {
+      padding: 13px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+    }
+    .video-title {
+      font-size: 14px;
+      font-weight: 650;
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .video-title:hover { color: var(--amber); }
+    .video-note {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+    .video-note strong { color: var(--text); font-weight: 600; }
+
+    /* Right Column: Topics & Draft Script */
+    .topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .topic-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      transition: border-color 0.15s ease;
+    }
+    .topic-card.top-pick {
+      border-color: rgba(229, 169, 59, 0.4);
+      background: linear-gradient(180deg, rgba(229, 169, 59, 0.08), rgba(22, 26, 35, 0.96));
+    }
+    .topic-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .topic-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+    .topic-detail {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+    .topic-detail strong { color: #d8dee9; }
+
+    /* Draft Script Panel */
+    .script-header-box {
+      background: rgba(10, 12, 16, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 14px;
+    }
+    .script-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .script-subtitle-callout {
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--vermilion-soft);
+      border: 1px solid rgba(217, 93, 57, 0.32);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #ffd8ca;
+    }
+    .copy-btn {
+      border: 1px solid rgba(229, 169, 59, 0.45);
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .copy-btn:hover {
+      background: var(--amber);
+      color: #0a0c10;
+    }
+
+    .segment-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .segment {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .seg-time {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 5px;
+    }
+    .seg-visual {
+      font-size: 12.5px;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+    .seg-voice {
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .cta-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      background: var(--emerald-soft);
+      border: 1px solid rgba(56, 178, 122, 0.28);
+      border-radius: 10px;
+      font-size: 13px;
+      color: #c8f2de;
+    }
+
+    /* Funnel / Denoise Comparison View (Video Act 2 Showcase) */
+    .hidden { display: none !important; }
+    .funnel-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .raw-item {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .raw-item:last-child { border-bottom: none; }
+    .dropped-card {
+      background: rgba(239, 68, 68, 0.06);
+      border: 1px solid rgba(239, 68, 68, 0.22);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .dropped-reason {
+      font-size: 12.5px;
+      color: #fca5a5;
+      margin-top: 4px;
+    }
+
+    /* Source Health Grid */
+    .source-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .source-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 80px 20px;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 1180px) {
+      .hero, .workspace, .funnel-grid { grid-template-columns: 1fr; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .source-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .shell { padding: 14px; }
+      .video-grid, .source-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">序</div>
+        <div>
+          <div class="brand-title">序造 · AI 每日学习与创作助理</div>
+          <div class="brand-sub">
+            <span class="pulse-dot"></span>
+            <span id="metaTime">24H CLOUD AGENT · 加载中...</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="overview">总览简报</button>
+          <button class="tab-btn" data-tab="funnel">AI 降噪对比</button>
+          <button class="tab-btn" data-tab="sources">数据源监控</button>
+        </div>
+        <select id="dateSelect" class="date-select" aria-label="选择简报日期"></select>
+        <div id="modePill" class="mode-pill">--</div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="hero-quote">「每天早上醒来，<span>我的 AI 助理</span>已经替我完成了这些工作。」</div>
+        <p id="dailySummary" class="hero-summary">正在读取今日 AI 创作简报数据...</p>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">全网采集</div>
+          <div id="kpiRaw" class="kpi-value">--</div>
+          <div id="kpiRawSub" class="kpi-sub">资讯 + 视频</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">AI 降噪过滤</div>
+          <div id="kpiFilter" class="kpi-value amber">--</div>
+          <div id="kpiFilterSub" class="kpi-sub">精选 -- 条</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">创作交付</div>
+          <div id="kpiCreative" class="kpi-value emerald">3 + 1</div>
+          <div class="kpi-sub">选题卡 + 初版脚本</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">单日运行成本</div>
+          <div id="kpiCost" class="kpi-value">--</div>
+          <div id="kpiCostSub" class="kpi-sub">耗时 --s</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 1: Overview -->
+    <main id="tab-overview" class="workspace">
+      <div>
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span class="panel-index">01</span>今日值得关注的 AI 行业动态</div>
+            <div id="newsMeta" class="panel-meta">--</div>
+          </div>
+          <div id="newsList" class="news-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span class="panel-index">02</span>最新最火 AI 短视频拆解（YouTube / B站）</div>
+            <div id="videoMeta" class="panel-meta">--</div>
+          </div>
+          <div id="videoGrid" class="video-grid"></div>
+        </section>
+      </div>
+
+      <div>
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span class="panel-index">03</span>今日推荐内容选题</div>
+            <div class="panel-meta">结合《序造》定位生成</div>
+          </div>
+          <div id="topicList" class="topic-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span class="panel-index">04</span>Top 1 横屏初版脚本</div>
+            <button id="copyScriptBtn" class="copy-btn">一键复制脚本</button>
+          </div>
+          <div id="scriptContainer"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Tab 2: Denoise Funnel Comparison -->
+    <section id="tab-funnel" class="funnel-grid hidden">
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title"><span class="panel-index">RAW</span>原始采集候选池（未过滤）</div>
+          <div id="rawPoolMeta" class="panel-meta">--</div>
+        </div>
+        <div id="rawPoolList"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title"><span class="panel-index">AI</span>智能体淘汰样本与降噪理由</div>
+          <div class="panel-meta">只留高信息密度信号</div>
+        </div>
+        <div id="droppedList"></div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Source Health -->
+    <section id="tab-sources" class="source-grid hidden"></section>
+  </div>
+
+  <script>
+    const esc = (s) => String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+
+    let currentBrief = null;
+
+    function scriptToMarkdown(script) {
+      if (!script) return "";
+      const lines = [
+        `# ${script.title || ""}`,
+        script.alt_titles?.length ? `备选标题：${script.alt_titles.join(" / ")}` : "",
+        `预计时长：${script.duration_estimate || ""}`,
+        `开场字幕：「${script.opening_subtitle || ""}」`,
+        "",
+      ];
+      (script.segments || []).forEach((seg) => {
+        lines.push(`## ${seg.time || ""}`);
+        lines.push(`【画面】${seg.visual || ""}`);
+        lines.push(`【口播】${seg.voiceover || ""}`);
+        lines.push("");
+      });
+      if (script.cta) lines.push(`【结尾互动】${script.cta}`);
+      return lines.filter((x) => x !== undefined).join("\n").trim();
+    }
+
+    function renderBrief(data) {
+      currentBrief = data;
+      const meta = data.meta || {};
+      const stats = data.stats || {};
+
+      document.getElementById("metaTime").textContent =
+        `24H CLOUD AGENT · ${meta.generated_at || meta.date || ""}`;
+      document.getElementById("modePill").textContent = meta.mode || "agent";
+      document.getElementById("dailySummary").textContent = data.daily_summary || "";
+
+      document.getElementById("kpiRaw").textContent = `${stats.raw_total ?? 0} 条`;
+      document.getElementById("kpiRawSub").textContent =
+        `资讯 ${stats.raw_news ?? 0} · 视频 ${stats.raw_videos ?? 0}`;
+      document.getElementById("kpiFilter").textContent = `${stats.filter_rate_pct ?? 0}%`;
+      document.getElementById("kpiFilterSub").textContent =
+        `精选 ${(stats.selected_news ?? 0) + (stats.selected_videos ?? 0)} 条`;
+      document.getElementById("kpiCreative").textContent = `${stats.topics_count ?? 3} + 1`;
+      document.getElementById("kpiCost").textContent = `¥${Number(stats.estimated_cost_cny || 0).toFixed(3)}`;
+      document.getElementById("kpiCostSub").textContent =
+        `耗时 ${stats.elapsed_sec ?? 0}s · ${(stats.usage?.total_tokens ?? 0).toLocaleString()} tok`;
+
+      // 01 News
+      const news = data.curated_news || [];
+      document.getElementById("newsMeta").textContent = `精选 ${news.length} / ${stats.raw_news ?? 0} 条`;
+      document.getElementById("newsList").innerHTML = news.map((item) => `
+        <article class="news-card">
+          <div class="news-top">
+            <div class="badges">
+              <span class="badge amber">${esc(item.category || "AI")}</span>
+              <span class="badge">${esc(item.source || "")}</span>
+              ${item.metrics_text ? `<span class="badge">${esc(item.metrics_text)}</span>` : ""}
+            </div>
+            <span class="score-pill">${Number(item.score || 0).toFixed(1)} / 10</span>
+          </div>
+          <a class="news-title" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">
+            ${esc(item.title_zh || item.title)} ↗
+          </a>
+          <p class="news-summary">${esc(item.summary)}</p>
+          ${item.why_it_matters ? `<div class="insight-line">值得关注：${esc(item.why_it_matters)}</div>` : ""}
+        </article>
+      `).join("") || `<div class="empty-state">暂无精选资讯</div>`;
+
+      // 02 Videos
+      const videos = data.curated_videos || [];
+      document.getElementById("videoMeta").textContent = `精选 ${videos.length} / ${stats.raw_videos ?? 0} 条`;
+      document.getElementById("videoGrid").innerHTML = videos.map((v) => {
+        const isYT = String(v.platform || "").toLowerCase().includes("youtube");
+        const platClass = isYT ? "red" : "cyan";
+        return `
+          <article class="video-card">
+            <a class="video-thumb" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
+              ${v.thumbnail ? `<img src="${esc(v.thumbnail)}" alt="${esc(v.title_zh || v.title)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.display='none'" />` : ""}
+              <div class="video-overlay">
+                <span class="badge ${platClass}">${esc(v.platform || "Video")}</span>
+                <span>${esc(v.metrics_text || "")}</span>
+              </div>
+            </a>
+            <div class="video-body">
+              <div class="news-top" style="margin-bottom:0">
+                <span class="badge">${esc(v.author || "")}</span>
+                <span class="score-pill">${Number(v.score || 0).toFixed(1)}</span>
+              </div>
+              <a class="video-title" href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">
+                ${esc(v.title_zh || v.title)}
+              </a>
+              <div class="video-note"><strong>爆点：</strong>${esc(v.viral_hook)}</div>
+              <div class="video-note"><strong>借鉴：</strong>${esc(v.takeaway)}</div>
+            </div>
+          </article>
+        `;
+      }).join("") || `<div class="empty-state">暂无精选视频</div>`;
+
+      // 03 Topics
+      const topics = data.topics || [];
+      document.getElementById("topicList").innerHTML = topics.map((t, idx) => `
+        <article class="topic-card ${idx === 0 ? "top-pick" : ""}">
+          <div class="topic-head">
+            <div class="topic-title">${idx === 0 ? "★ " : `${idx + 1}. `}${esc(t.title)}</div>
+            <span class="score-pill">${Number(t.priority || 0).toFixed(1)}</span>
+          </div>
+          <div class="badges" style="margin-bottom:6px">
+            ${idx === 0 ? `<span class="badge amber">已自动生成初版脚本</span>` : ""}
+            <span class="badge">${esc(t.format || "横屏视频")}</span>
+          </div>
+          <div class="topic-detail"><strong>0-3秒钩子：</strong>${esc(t.hook)}</div>
+          <div class="topic-detail"><strong>核心看点：</strong>${esc(t.angle)}</div>
+          <div class="topic-detail"><strong>目标受众：</strong>${esc(t.target_audience)}</div>
+        </article>
+      `).join("");
+
+      // 04 Draft Script
+      const script = data.draft_script || {};
+      const segs = script.segments || [];
+      document.getElementById("scriptContainer").innerHTML = script.title ? `
+        <div class="script-header-box">
+          <div class="script-title">${esc(script.title)}</div>
+          <div class="badges">
+            <span class="badge emerald">${esc(script.duration_estimate || "横屏 1920×1080")}</span>
+            ${(script.alt_titles || []).map((a) => `<span class="badge">备选：${esc(a)}</span>`).join("")}
+          </div>
+          ${script.opening_subtitle ? `<div class="script-subtitle-callout">开场字幕：「${esc(script.opening_subtitle)}」</div>` : ""}
+        </div>
+        <div class="segment-list">
+          ${segs.map((s) => `
+            <div class="segment">
+              <div class="seg-time">${esc(s.time)}</div>
+              <div class="seg-visual">画面：${esc(s.visual)}</div>
+              <div class="seg-voice">${esc(s.voiceover)}</div>
+            </div>
+          `).join("")}
+        </div>
+        ${script.cta ? `<div class="cta-box"><strong>评论区转化引导：</strong>${esc(script.cta)}</div>` : ""}
+      ` : `<div class="empty-state">暂无脚本</div>`;
+
+      // Funnel Tab
+      const rawNews = data.raw_preview?.news || [];
+      const rawVideos = data.raw_preview?.videos || [];
+      document.getElementById("rawPoolMeta").textContent = `展示 ${rawNews.length + rawVideos.length} / ${stats.raw_total ?? 0} 条样本`;
+      document.getElementById("rawPoolList").innerHTML = [
+        ...rawNews.map((n) => `
+          <div class="raw-item">
+            <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>
+            <span class="badge">${esc(n.source)}</span>
+          </div>`),
+        ...rawVideos.map((v) => `
+          <div class="raw-item">
+            <a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">[${esc(v.platform)}] ${esc(v.title)}</a>
+            <span class="badge cyan">${esc(v.metrics_text || v.author)}</span>
+          </div>`),
+      ].join("");
+
+      const dropped = data.dropped_samples || [];
+      document.getElementById("droppedList").innerHTML = dropped.map((d) => `
+        <div class="dropped-card">
+          <div class="badges" style="margin-bottom:6px">
+            <span class="badge red">已过滤</span>
+            <span class="badge">${esc(d.source || "")}</span>
+          </div>
+          <div style="font-size:13.5px;font-weight:600">${esc(d.title)}</div>
+          <div class="dropped-reason">淘汰理由：${esc(d.reason)}</div>
+        </div>
+      `).join("") || `<div class="empty-state">暂无淘汰样本记录</div>`;
+
+      // Sources Tab
+      const sources = data.source_status || [];
+      document.getElementById("tab-sources").innerHTML = sources.map((s) => `
+        <div class="source-card">
+          <div>
+            <div style="font-weight:600;font-size:14px">${esc(s.source)}</div>
+            <div style="font-size:12px;color:var(--text-muted);font-family:var(--mono)">
+              ${esc(s.bucket)} ${s.error ? `· ${esc(s.error.slice(0, 60))}` : ""}
+            </div>
+          </div>
+          <span class="badge ${s.ok ? "emerald" : "red"}">
+            ${s.ok ? `正常 · ${s.count} 条` : "异常"}
+          </span>
+        </div>
+      `).join("");
+    }
+
+    async function loadBrief(fileUrl) {
+      const res = await fetch(fileUrl + "?t=" + Date.now());
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      renderBrief(await res.json());
+    }
+
+    async function init() {
+      const sel = document.getElementById("dateSelect");
+      try {
+        const idxRes = await fetch("data/index.json?t=" + Date.now());
+        if (idxRes.ok) {
+          const list = await idxRes.json();
+          sel.innerHTML = list.map((it) => `<option value="${esc(it.file)}">${esc(it.date)}</option>`).join("");
+          sel.addEventListener("change", () => loadBrief(sel.value));
+          if (list.length) {
+            await loadBrief(list[0].file);
+            return;
+          }
+        }
+      } catch (_) {}
+      try {
+        sel.innerHTML = `<option value="data/latest.json">最新简报</option>`;
+        await loadBrief("data/latest.json");
+      } catch (err) {
+        document.getElementById("dailySummary").textContent =
+          "未找到简报数据，请先运行 python main.py 生成 docs/data/latest.json，并通过本地静态服务或 GitHub Pages 打开本页。";
+      }
+    }
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const target = btn.dataset.tab;
+        ["overview", "funnel", "sources"].forEach((id) => {
+          document.getElementById(`tab-${id}`).classList.toggle("hidden", id !== target);
+        });
+      });
+    });
+
+    document.getElementById("copyScriptBtn").addEventListener("click", async () => {
+      if (!currentBrief?.draft_script) return;
+      const md = scriptToMarkdown(currentBrief.draft_script);
+      const btn = document.getElementById("copyScriptBtn");
+      try {
+        await navigator.clipboard.writeText(md);
+        btn.textContent = "已复制脚本 ✓";
+        setTimeout(() => (btn.textContent = "一键复制脚本"), 1800);
+      } catch (_) {
+        btn.textContent = "复制失败，请手动选区";
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>

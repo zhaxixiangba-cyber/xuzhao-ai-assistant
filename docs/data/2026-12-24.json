@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-24",
-    "generated_at": "2026-12-24 22:20:12 CST",
+    "generated_at": "2026-12-24 22:24:05 CST",
     "mode": "llm:deepseek-chat",
     "account": "序造",
     "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
@@ -10,127 +10,127 @@
     "raw_news": 93,
     "raw_videos": 13,
     "raw_total": 106,
-    "dedup_dropped": 1,
-    "candidate_total": 58,
+    "dedup_dropped": 39,
+    "candidate_total": 59,
     "selected_news": 8,
     "selected_videos": 6,
     "filter_rate_pct": 86.8,
     "topics_count": 3,
-    "elapsed_sec": 175.1,
+    "elapsed_sec": 24.4,
     "usage": {
-      "prompt_tokens": 7430,
-      "completion_tokens": 3634,
-      "total_tokens": 11064
+      "prompt_tokens": 7539,
+      "completion_tokens": 4058,
+      "total_tokens": 11597
     },
-    "estimated_cost_cny": 0.0439,
+    "estimated_cost_cny": 0.0475,
     "sources_ok": 25,
     "sources_total": 26
   },
-  "daily_summary": "今日最值得动手实测的是纯 Rust 的 3D 建模引擎 sculta（1.2MB，带 CLI 与 MCP）和 Three.js/Canvas 代码复刻 100+ 爆款视频风格的 explainer-video，两者都能直接接入《序造》的 3D 与代码视频工作流。",
+  "daily_summary": "今日最值得实测的是纯Rust 3D建模引擎sculta（1.2MB、B-rep、CLI+MCP）与Three.js/Canvas复刻100+爆款频道视觉风格的explainer-video，两者分别代表AI Agent原生3D工具链和零成本代码视频生产的新范式。",
   "curated_news": [
     {
-      "id": "N3",
+      "id": "N1",
       "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles",
-      "title_zh": "sculta：1.2MB 纯 Rust 3D 建模引擎，带 MCP",
+      "title_zh": "sculta：1.2MB纯Rust 3D建模引擎，Agent原生替代Blender",
       "url": "https://github.com/wrong-nebula/sculta",
       "source": "GitHub · 3D与游戏开发",
       "category": "三维模型",
       "metrics_text": "★ 3.7万",
       "published_at": "2026-12-24T04:58:10Z",
-      "score": 9.1,
-      "summary": "纯 Rust 实现的 1.2MB 3D 建模引擎，支持 B-rep 建模、CLI 和 MCP 服务器，定位为 headless Blender 的独立替代。",
-      "why_it_matters": "可直接作为 AI 智能体驱动的轻量 3D 建模后端，适合《序造》演示 MCP 自动化建模与渲染管线。"
+      "score": 9.2,
+      "summary": "纯Rust编写的轻量级3D建模引擎，支持B-rep建模、CLI和MCP服务器，可作为无头Blender的独立替代方案，近期Star达3.7万。",
+      "why_it_matters": "为AI Agent提供极简、可编程的3D建模后端，适合在自动化建模管线中替代笨重的Blender进程。"
     },
     {
-      "id": "N4",
+      "id": "N2",
       "title": "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",
-      "title_zh": "explainer-video：纯代码复刻 100+ 爆款视频风格",
+      "title_zh": "explainer-video：用Three.js/Canvas复刻100+爆款频道视觉风格",
       "url": "https://github.com/doorlessai/explainer-video",
       "source": "GitHub · 代码与AI视频",
       "category": "代码视频",
-      "metrics_text": "★ 6,058",
+      "metrics_text": "★ 6,061",
       "published_at": "2026-12-24T02:51:44Z",
-      "score": 8.9,
-      "summary": "用纯 Three.js 与 Canvas 代码复刻 Vox、Kurzgesagt、Fern、3Blue1Brown 等 100+ 病毒式 3D/动画频道的视觉风格，零 AI 视频成本。",
-      "why_it_matters": "为《序造》代码视频赛道提供可直接套用的风格模板库，降低科普短视频的视觉制作门槛。"
+      "score": 9.0,
+      "summary": "纯Three.js和Canvas代码复刻Vox、Kurzgesagt、Fern、3Blue1Brown等100+病毒式YouTube 3D/动画频道的视觉风格，零AI视频成本。",
+      "why_it_matters": "提供可直接套用的代码视频风格模板库，大幅降低《序造》制作高质感科普短视频的门槛。"
     },
     {
-      "id": "N19",
-      "title": "Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
-      "title_zh": "bob：单文件 1.16MB 的 AI 智能体 3D 渲染引擎",
-      "url": "https://github.com/Bndrwe/bob",
-      "source": "GitHub · 智能体开发",
-      "category": "三维模型",
-      "metrics_text": "★ 3,732",
-      "published_at": "2026-12-24T00:36:11Z",
-      "score": 8.7,
-      "summary": "面向 AI 智能体的 3D 建模、灯光与渲染引擎，单文件 1.16MB 且无依赖，Python 实现。",
-      "why_it_matters": "极简部署即可让 Agent 完成 3D 场景生成与渲染，适合《序造》做轻量 3D 自动化工作流实测。"
-    },
-    {
-      "id": "N26",
+      "id": "N14",
       "title": "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
-      "title_zh": "rust-blender-mcp：Rust 版 Blender MCP，快 20 倍",
+      "title_zh": "rust-blender-mcp：Rust版Blender MCP，工具调用快20倍",
       "url": "https://github.com/EL4CTEO/rust-blender-mcp",
       "source": "GitHub · 3D与游戏开发",
       "category": "三维模型",
       "metrics_text": "★ 1,729",
       "published_at": "2026-12-23T00:39:37Z",
-      "score": 8.6,
-      "summary": "用 Rust 重写的 Blender MCP 服务器，工具调用速度提升 20 倍。",
-      "why_it_matters": "直接加速 Blender 与 AI 智能体的交互，适合《序造》演示 MCP 自动化建模的工程落地。"
+      "score": 8.7,
+      "summary": "用Rust重写的Blender MCP服务器，宣称工具调用速度提升20倍，近期Star 1,729。",
+      "why_it_matters": "显著加速Blender自动化建模与渲染的Agent交互，适合高频迭代的3D内容生产管线。"
     },
     {
-      "id": "N22",
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templ",
-      "title_zh": "opentv：开源短剧与动态漫画模板工作流",
-      "url": "https://github.com/nexu-io/opentv",
-      "source": "GitHub · 智能体开发",
-      "category": "AI视频制作",
-      "metrics_text": "★ 2,430",
-      "published_at": "2026-12-24T13:39:30Z",
-      "score": 8.4,
-      "summary": "开源 Higgsfield/LibTV 替代品，提供 200+ 爆款短剧与动态漫画模板，支持一键 remix 工作流，适配 20+ 编程智能体。",
-      "why_it_matters": "为《序造》AI 视频制作提供可复用的模板化工作流，适合实测短剧与动态漫画的自动化生产。"
-    },
-    {
-      "id": "N23",
-      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measu",
-      "title_zh": "blender-anything：手机拍摄实景还原为 Blender 模型",
-      "url": "https://github.com/TiElixir/blender-anything",
+      "id": "N16",
+      "title": "anomalyco/baku: Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscr",
+      "title_zh": "baku：Agent优先的无头Blender，JS版bpy API",
+      "url": "https://github.com/anomalyco/baku",
       "source": "GitHub · 3D与游戏开发",
       "category": "三维模型",
-      "metrics_text": "★ 2,137",
-      "published_at": "2026-12-24T08:01:12Z",
+      "metrics_text": "★ 1,495",
+      "published_at": "2026-12-24T14:18:58Z",
+      "score": 8.5,
+      "summary": "提供热守护进程、CLI+MCP，并用JavaScript（Psychoscript）实现bpy API，无需Python即可驱动无头Blender。",
+      "why_it_matters": "让前端/JS开发者也能用熟悉的语言自动化Blender，拓宽3D创作的技术栈选择。"
+    },
+    {
+      "id": "N11",
+      "title": "sfumato-ai/tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRA",
+      "title_zh": "tela：MiniMax-H3裸金属C++/CUDA推理引擎，比ComfyUI快81%",
+      "url": "https://github.com/sfumato-ai/tela",
+      "source": "GitHub · 代码与AI视频",
+      "category": "AI视频制作",
+      "metrics_text": "★ 2,924",
+      "published_at": "2026-12-24T12:53:31Z",
       "score": 8.3,
-      "summary": "一个 Agent Skill，用手机拍摄实景后测量并还原到 Blender 中，按真实尺寸建模并标注猜测。",
-      "why_it_matters": "展示 AI 智能体与 Blender 结合做实景重建的实用路径，适合《序造》3D 自动化建模选题。"
+      "summary": "针对MiniMax-H3的C++20/CUDA推理引擎，3GB显存流式加载，支持4-16MP静态图，比ComfyUI快81%。",
+      "why_it_matters": "为本地AI视频/图像生成提供高性能推理后端，适合追求低延迟、低显存的创作环境。"
     },
     {
-      "id": "N28",
-      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio ",
-      "title_zh": "nb3-pixel-character-craft：像素 2D 游戏角色生成技能",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "source": "GitHub · 3D与游戏开发",
-      "category": "游戏开发",
-      "metrics_text": "★ 1,664",
-      "published_at": "2026-12-18T11:12:10Z",
-      "score": 8.1,
-      "summary": "开源 Nano Banana 3 Agent Skill，生成真像素风 2D 游戏角色精灵，含 12 套风格模板与 CC0 双骨骼 IK 八方向/四方向动画。",
-      "why_it_matters": "可直接用于《序造》游戏开发赛道的像素角色原型生成与动画管线演示。"
-    },
-    {
-      "id": "N18",
-      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agent",
-      "title_zh": "omega：长时运行自改进多智能体框架",
-      "url": "https://github.com/future-agi/omega",
-      "source": "GitHub · 智能体开发",
-      "category": "智能体开发",
-      "metrics_text": "★ 3,808",
-      "published_at": "2026-12-24T12:36:17Z",
+      "id": "N9",
+      "title": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latenc",
+      "title_zh": "tailremote：0.5MB超低延迟远程桌面，基于Tailscale",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "source": "GitHub · 代码与AI视频",
+      "category": "实用工具开发",
+      "metrics_text": "★ 1.6万",
+      "published_at": "2026-12-21T16:55:03Z",
       "score": 8.0,
-      "summary": "开源 TypeScript 框架，面向长时运行、自改进的自主 AI 智能体与智能体团队，Apache-2.0 协议。",
-      "why_it_matters": "为《序造》智能体开发赛道提供可实测的多智能体编排与长任务工程框架。"
+      "summary": "0.5MB原生主机（macOS/Windows/Linux），通过Tailscale和局域网实现超低延迟、流畅的远程桌面控制。",
+      "why_it_matters": "轻量级远程协作工具，适合远程操控渲染机或开发机，提升团队异地协作效率。"
+    },
+    {
+      "id": "N40",
+      "title": "Smear Lab: One-frame motion smears without stretching the face",
+      "title_zh": "Smear Lab：Blender开源插件，一键生成单帧运动模糊",
+      "url": "https://www.blendernation.com/2026/12/23/smear-lab-one-frame-motion-smears-without-stretching-the-face/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "score": 7.8,
+      "summary": "免费开源Blender插件，可创建可编辑的单帧运动拖影，同时保持角色关键部位清晰可读。",
+      "why_it_matters": "为动画和游戏过场提供快速运动模糊方案，增强动作镜头的冲击力且无需复杂合成。"
+    },
+    {
+      "id": "N36",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "title_zh": "北大团队推出科研Personal Agent Fili，开源RSI4S-Bench",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "category": "智能体开发",
+      "metrics_text": "量子位",
+      "published_at": "2026-12-24T09:07:01+00:00",
+      "score": 7.5,
+      "summary": "北大系团队发布科研Personal Agent Fili，覆盖论文追踪到实验台全流程，并开源RSI4S-Bench用于递归自我改进评测。",
+      "why_it_matters": "展示Agent在垂直科研场景的工程化落地，其递归自我改进思路可借鉴到自动化工作流开发。"
     }
   ],
   "curated_videos": [
@@ -138,222 +138,210 @@
       "id": "V2",
       "platform": "B站",
       "title": "以防你不知道，GPT-6.3 Astra 电影级还原了爱丁堡老城区",
-      "title_zh": "GPT-6.3 Astra 用 Blender 重建爱丁堡老城区",
+      "title_zh": "GPT-6.3 Astra用Python在Blender重建爱丁堡老城",
       "url": "https://www.bilibili.com/video/BV18LyPz9EeR",
       "author": "w1379",
       "thumbnail": "https://i1.hdslb.com/bfs/archive/6a663ed120ec153a3d72db179f9e465b07f8f2c7.jpg",
       "metrics_text": "69.7万 播放 · 1.9万 赞 · 344 弹幕",
-      "views": 696961,
+      "views": 696983,
       "published_at": "2026-12-12T08:54:55+00:00",
-      "score": 9.2,
-      "viral_hook": "用 Python 在 Blender 5.2 中重建爱丁堡老城区，14 个镜头共用同一套 821 万面可编辑三维场景，封面同桥重渲染。",
-      "takeaway": "《序造》可借鉴其“同一场景多镜头复用”的代码化 3D 制作流程，用于三维模型与代码视频结合的长视频。"
+      "score": 9.3,
+      "viral_hook": "3秒钩子：开场直接展示电影级爱丁堡老城航拍，随即切到Blender视口揭示全片由Python代码生成；视觉奇观在于821万多边形、683个材质的同一可编辑场景贯穿14个镜头，形成“AI写代码造城”的强烈反差；节奏上先放成片再拆解制作链路，满足技术人群的揭秘欲。",
+      "takeaway": "可复刻工作流：用OpenStreetMap获取街道轮廓+苏格兰公共LiDAR数据，通过Python脚本在Blender中程序化生成建筑与材质，同一场景多机位渲染。序造可切入“代码驱动3D城市重建”的保姆级教程，突出开源数据与脚本可复现性。"
     },
     {
       "id": "V1",
       "platform": "YouTube",
-      "title": "Computers have 11 years left to learn how to count...",
-      "title_zh": "计算机只剩 11 年学会数数",
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
-      "author": "Fireship",
-      "thumbnail": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
-      "metrics_text": "228.7万 播放",
-      "views": 2286763,
-      "published_at": "2026-12-18T17:06:49+00:00",
-      "score": 8.5,
-      "viral_hook": "Fireship 用 2038 年时间戳危机做钩子，快速演示免费编码智能体 Freebuff 的实测片段。",
-      "takeaway": "可借鉴其“时间节点+工具实测”的短视频结构，用于《序造》智能体开发赛道的工具测评。"
+      "title": "AI News: We Got A Flood of New AI This Week!",
+      "title_zh": "AI新闻：本周AI新品大爆发",
+      "url": "https://www.youtube.com/watch?v=shv234jzvXY",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i4.ytimg.com/vi/shv234jzvXY/hqdefault.jpg",
+      "metrics_text": "15.9万 播放",
+      "views": 159059,
+      "published_at": "2026-12-18T19:09:21+00:00",
+      "score": 8.2,
+      "viral_hook": "3秒钩子：Matt Wolfe以高能语速抛出“这周AI新品多到泛滥”，配合快速剪辑的产品截图；视觉奇观是密集的新工具轮播，制造信息过载的兴奋感；节奏采用“快节奏盘点+单个亮点演示”的经典新闻汇总结构，适合碎片化观看。",
+      "takeaway": "可复刻工作流：用即梦/可灵生成产品演示片段，结合剪映自动字幕和快剪模板，批量产出AI工具周报。序造可做“AI新闻短视频自动化生产流水线”拆解，强调从信息采集到成片的代码化流程。"
+    },
+    {
+      "id": "V3",
+      "platform": "YouTube",
+      "title": "I Asked Claude Opus 5.6 to Impress Me...",
+      "title_zh": "我让Claude Opus 5.6惊艳我",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
+      "metrics_text": "13.9万 播放",
+      "views": 139347,
+      "published_at": "2026-12-22T06:20:38+00:00",
+      "score": 7.9,
+      "viral_hook": "3秒钩子：直接抛出挑战“让Claude Opus 5.6 impress me”，激发观众好奇；视觉奇观是模型生成的各种创意输出（代码、设计、文案）快速切换；节奏为“挑战-测试-结果”的测评结构，情绪从怀疑到惊叹。",
+      "takeaway": "可复刻工作流：用Claude Code或Cursor设计多轮创意任务，录屏关键生成过程，配合代码高亮和结果对比。序造可聚焦“Agent创意编程实战”，展示如何用提示词工程驱动模型产出可运行作品。"
     },
     {
       "id": "V4",
       "platform": "YouTube",
-      "title": "Did Anthropic just kill Rust?",
-      "title_zh": "Anthropic 刚刚杀死了 Rust？",
-      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
-      "author": "Fireship",
-      "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
-      "metrics_text": "185.8万 播放",
-      "views": 1858398,
-      "published_at": "2026-12-21T20:12:46+00:00",
-      "score": 8.2,
-      "viral_hook": "用争议性标题切入 AI 代码审查工具 Greptile 的实测演示，节奏紧凑。",
-      "takeaway": "《序造》可参考其“争议钩子+工具实测”的代码视频结构，用于实用工具开发赛道。"
+      "title": "Claude 5.6 Is Here! Let's Test It Live",
+      "title_zh": "Claude 5.6来了！现场实测",
+      "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i2.ytimg.com/vi/e_MSUMAZ3B0/hqdefault.jpg",
+      "metrics_text": "2.9万 播放",
+      "views": 29489,
+      "published_at": "2026-12-22T02:06:45+00:00",
+      "score": 7.6,
+      "viral_hook": "3秒钩子：直播感开场“Claude 5.6刚发布，我们立刻测试”，营造时效性和真实感；视觉奇观是实时交互中的意外输出和即时反馈；节奏为无脚本的探索式直播剪辑，保留真实反应和停顿，增强可信度。",
+      "takeaway": "可复刻工作流：用OBS录制实时测试过程，后期加速无效片段并添加关键标注。序造可做“AI模型首发实测直播剪辑指南”，强调如何把长直播剪成高信息密度的短视频。"
+    },
+    {
+      "id": "V5",
+      "platform": "YouTube Shorts",
+      "title": "This video actually fooled me…",
+      "title_zh": "这个视频真的骗到我了…",
+      "url": "https://www.youtube.com/shorts/xgPeFszRqwY",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i1.ytimg.com/vi/xgPeFszRqwY/hqdefault.jpg",
+      "metrics_text": "2.0万 播放",
+      "views": 19533,
+      "published_at": "2026-12-19T14:00:09+00:00",
+      "score": 7.2,
+      "viral_hook": "3秒钩子：以“这个视频骗到我了”制造悬念，配合AI生成视频的逼真画面；视觉奇观是深度伪造或AI生成内容的以假乱真；节奏短平快，先展示欺骗性画面再揭示真相，形成反转。",
+      "takeaway": "可复刻工作流：用Runway/可灵生成高拟真片段，通过对比剪辑揭示AI生成痕迹。序造可切入“AI视频防骗与鉴伪”实操，教观众识别生成破绽并反向用于创作。"
     },
     {
       "id": "V7",
-      "platform": "YouTube",
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "title_zh": "OpenAI 刚丢下百万美元数学炸弹",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "author": "Two Minute Papers",
-      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "metrics_text": "10.6万 播放",
-      "views": 106088,
-      "published_at": "2026-12-22T17:09:08+00:00",
-      "score": 7.9,
-      "viral_hook": "Two Minute Papers 用论文开源代码演示数学推理突破，视觉化呈现核心结果。",
-      "takeaway": "可借鉴其“论文+开源代码可视化”的科普结构，用于《序造》代码视频赛道的技术解读。"
-    },
-    {
-      "id": "V11",
       "platform": "YouTube Shorts",
       "title": "ChatGPT Controlled My Computer With a Finger Snap",
-      "title_zh": "ChatGPT 用响指控制了我的电脑",
+      "title_zh": "ChatGPT用响指控制我的电脑",
       "url": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
       "author": "Matt Wolfe",
       "thumbnail": "https://i4.ytimg.com/vi/gPHHwIfr_7Y/hqdefault.jpg",
       "metrics_text": "1.3万 播放",
-      "views": 12688,
+      "views": 12686,
       "published_at": "2026-12-17T21:39:05+00:00",
-      "score": 7.6,
-      "viral_hook": "Shorts 用响指触发电脑控制的视觉奇观，强演示性钩子。",
-      "takeaway": "《序造》可借鉴其“一句话指令+屏幕操作”的演示节奏，用于智能体开发赛道的 computer-use 实测。"
-    },
-    {
-      "id": "V13",
-      "platform": "YouTube Shorts",
-      "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
-      "title_zh": "我在最差旅行周实测 AI 旅行代理",
-      "url": "https://www.youtube.com/shorts/q91oImliFYw",
-      "author": "Matt Wolfe",
-      "thumbnail": "https://i2.ytimg.com/vi/q91oImliFYw/hqdefault.jpg",
-      "metrics_text": "4,738 播放",
-      "views": 4738,
-      "published_at": "2026-12-23T15:00:26+00:00",
-      "score": 7.4,
-      "viral_hook": "用 CES 拉斯维加斯最差旅行周做真实场景测试，突出 AI 旅行代理的实用与翻车点。",
-      "takeaway": "可借鉴其“真实场景压力测试”的测评结构，用于《序造》实用工具开发赛道的产品实测。"
+      "score": 7.0,
+      "viral_hook": "3秒钩子：响指声效配合电脑屏幕自动操作，制造“魔法般”的视觉奇观；反差在于用简单手势触发复杂自动化；节奏为“演示-原理-复现”的短平快结构，适合Shorts传播。",
+      "takeaway": "可复刻工作流：结合AutoHotkey或Python脚本监听音频/手势，调用ChatGPT API执行系统操作。序造可做“语音/手势控制电脑的Agent自动化”教程，突出低成本硬件与代码实现。"
     }
   ],
   "dropped_samples": [
     {
+      "id": "N3",
+      "kind": "news",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "source": "Hacker News",
+      "reason": "大厂模型降智争议，无落地工具或代码演示"
+    },
+    {
       "id": "N7",
       "kind": "news",
-      "title": "Tell HN: Claude is stopping my everything",
+      "title": "Claude Opus 5.6 requires data retention by default",
       "source": "Hacker News",
-      "reason": "Claude 使用争议讨论，非落地工具或代码演示"
+      "reason": "数据保留政策口水战，非技术实操内容"
     },
     {
-      "id": "N13",
-      "kind": "news",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "source": "Hacker News",
-      "reason": "大厂价格与政策八卦，无技术实测价值"
-    },
-    {
-      "id": "N40",
+      "id": "N27",
       "kind": "news",
       "title": "Global Games Market Value Stands at $216.9B, GTA 6 Is the Biggest Title of 2026 & More",
       "source": "80 Level",
-      "reason": "游戏市场估值与销量八卦，非开发工具"
+      "reason": "游戏市场估值八卦，无开发技术价值"
     },
     {
-      "id": "V3",
-      "kind": "video",
-      "title": "Anthropic's best model now comes with a very long naughty list...",
-      "source": "YouTube",
-      "reason": "Anthropic 模型安全清单口水战，无实测代码"
+      "id": "N45",
+      "kind": "news",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI News",
+      "reason": "OpenAI安全案例公关通稿，无实测代码"
     },
     {
-      "id": "V5",
-      "kind": "video",
-      "title": "AI News: We Got A Flood of New AI This Week!",
-      "source": "YouTube",
-      "reason": "泛 AI 新闻合集，缺乏六大赛道具体工具演示"
-    },
-    {
-      "id": "V10",
+      "id": "V6",
       "kind": "video",
       "title": "This 3D-Printed “Arm” Is Freakishly Strong",
       "source": "YouTube Shorts",
-      "reason": "3D 打印手臂泛科普，与六大赛道无关"
+      "reason": "3D打印手臂泛科普，与六大赛道无关"
+    },
+    {
+      "id": "V8",
+      "kind": "video",
+      "title": "This Robot Bird Launched Itself Out of Water",
+      "source": "YouTube Shorts",
+      "reason": "机器人鸟娱乐短片，无制作链路拆解价值"
     }
   ],
   "topics": [
     {
-      "title": "1.2MB纯Rust建模引擎sculta：MCP驱动3D建模实测",
+      "title": "用sculta纯Rust引擎+MCP，让Claude Code自动建3D模型",
       "priority": 9.4,
-      "format": "【三维模型】横屏实战 120秒",
-      "angle": "从零安装sculta，通过MCP服务器让AI智能体用自然语言生成B-rep模型，对比Blender headless的启动时间与内存占用，展示生成的STL/OBJ文件在Blender中渲染的最终效果。",
-      "hook": "1.2MB的Rust引擎，没有GUI，靠MCP让AI直接建出可编辑的3D模型。",
-      "target_audience": "需要轻量级3D建模后端、探索AI智能体驱动CAD流程的开发者与3D技术美术。",
-      "source_basis": "N3 sculta：1.2MB纯Rust 3D建模引擎，带MCP"
+      "format": "【三维模型】工作流拆解 120秒",
+      "angle": "从零搭建sculta的MCP服务，在Claude Code里用自然语言描述生成B-rep模型，导出STL并对比Blender无头模式的启动与调用开销。全程展示CLI命令、MCP工具调用日志和模型视口，最后给出适用边界：适合参数化零件与批量变体，不适合高精度雕刻。",
+      "hook": "0-3秒：Claude Code里一句“生成一个带倒角的法兰盘”，终端立刻返回B-rep模型并渲染出实体，字幕“1.2MB引擎，不用开Blender”。",
+      "target_audience": "需要把3D建模接入Agent自动化管线的开发者、技术美术和独立工具作者。",
+      "source_basis": "N1 sculta（纯Rust 3D建模引擎，CLI+MCP，Star 3.7万）"
     },
     {
-      "title": "纯代码复刻Vox/Kurzgesagt风格：explainer-video实测",
+      "title": "Three.js复刻Vox/Kurzgesagt风格：代码视频零AI成本实测",
       "priority": 9.1,
       "format": "【代码视频】横屏实战 110秒",
-      "angle": "克隆explainer-video仓库，挑选Vox和Kurzgesagt两个风格模板，替换文案与数据，用Three.js/Canvas渲染出10秒片段，统计代码行数、渲染耗时与零AI视频成本。",
-      "hook": "不拍一帧素材，纯Three.js代码复刻Vox的视觉风格，10秒成片渲染耗时47秒。",
-      "target_audience": "想低成本制作科普短视频、偏好代码控制视觉的创作者与前端开发者。",
-      "source_basis": "N4 explainer-video：纯代码复刻100+爆款视频风格"
+      "angle": "用explainer-video模板库中的Vox风格场景，从空项目到渲染出10秒解说片段，演示Canvas+Three.js的图层结构、时间轴驱动和字幕同步。实测渲染耗时、包体积与AI视频方案的成本对比，并坦白模板库的定制上限。",
+      "hook": "0-3秒：成片画面直接播放——Vox式纸张纹理+地图动画，随即切到代码编辑器，字幕“没有用任何AI视频模型”。",
+      "target_audience": "想低成本批量生产科普/解说视频的创作者、前端开发者和独立内容团队。",
+      "source_basis": "N2 explainer-video（Three.js/Canvas复刻100+爆款频道视觉风格）"
     },
     {
-      "title": "Rust版Blender MCP快20倍？自动化建模管线实测",
+      "title": "Rust版Blender MCP实测：工具调用快20倍是真是假",
       "priority": 8.7,
-      "format": "【智能体开发】横屏实战 120秒",
-      "angle": "部署rust-blender-mcp，用同一组建模指令（创建阵列立方体、应用材质、渲染）分别跑原版Python MCP和Rust版，记录工具调用延迟与总耗时，展示Agent自动完成建模渲染的完整日志。",
-      "hook": "同一个Blender建模指令，Rust版MCP比Python版快20倍，实测延迟从3.2秒降到0.16秒。",
-      "target_audience": "正在搭建AI智能体+Blender自动化管线的开发者与3D工作流工程师。",
-      "source_basis": "N26 rust-blender-mcp：Rust版Blender MCP，快20倍"
+      "format": "【智能体开发】横屏实测 120秒",
+      "angle": "在同一台机器上对比rust-blender-mcp与官方Python版Blender MCP的10次连续工具调用延迟，记录每次调用耗时、失败重试和Agent端到端完成时间。展示Rust版的热守护进程与CLI调用方式，并说明“快20倍”在什么负载下成立、什么情况下不成立。",
+      "hook": "0-3秒：分屏计时器同时跑两个MCP，Rust版先返回结果，字幕“官方版还在等Python启动”。",
+      "target_audience": "高频迭代3D自动化管线的Agent开发者、Blender技术向用户。",
+      "source_basis": "N14 rust-blender-mcp（Rust重写Blender MCP，宣称快20倍，Star 1,729）"
     }
   ],
   "draft_script": {
-    "title": "1.2MB纯Rust建模引擎sculta：MCP驱动3D建模实测",
+    "title": "用sculta纯Rust引擎+MCP，让Claude Code自动建3D模型",
     "alt_titles": [
-      "没有GUI的3D引擎，靠MCP让AI建出可编辑模型",
-      "sculta实测：1.2MB的Rust引擎如何接入AI建模管线"
+      "1.2MB的3D引擎，接上MCP后Agent能直接建模",
+      "不用开Blender：sculta + Claude Code 自动生成B-rep模型"
     ],
-    "duration_estimate": "115-130 秒（横屏 1920×1080）",
-    "opening_subtitle": "1.2MB Rust引擎 · MCP驱动建模",
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "1.2MB引擎，不用开Blender",
     "segments": [
       {
         "time": "00:00 - 00:12",
-        "visual": "快速剪辑：终端里sculta二进制文件大小显示1.2MB → MCP服务器启动日志 → AI对话窗口输入“创建一个带倒角的齿轮” → 3D视图旋转展示生成的齿轮模型 → 叠加字幕“B-rep可编辑 · 无GUI”。",
-        "voiceover": "这是一个1.2MB的纯Rust 3D建模引擎，没有图形界面。我通过MCP服务器，让AI用一句话建出了这个可编辑的B-rep齿轮。接下来拆解整个流程和实测数据。"
+        "visual": "Claude Code终端界面特写：输入“生成一个带倒角的法兰盘，外径80mm，内孔40mm，6个M6螺栓孔”，回车后MCP工具调用日志滚动，右侧同步显示sculta渲染出的实体模型。最后定格在模型旋转视图。",
+        "voiceover": "先看结果。我在Claude Code里用一句话描述法兰盘，sculta通过MCP直接返回B-rep模型，全程没有打开Blender。这个引擎本体只有1.2MB，纯Rust写的。接下来拆解怎么接上。"
       },
       {
         "time": "00:12 - 00:35",
-        "visual": "屏幕录制：终端执行cargo install sculta，展示安装耗时与二进制大小；打开sculta MCP配置，粘贴到Claude Desktop的mcp配置文件中；重启后工具列表出现sculta的建模工具。",
-        "voiceover": "安装很简单，cargo install之后得到一个1.2MB的可执行文件。把它注册到Claude Desktop的MCP配置里，重启后就能看到sculta提供的建模工具列表。整个过程不到两分钟。"
+        "visual": "录屏：终端执行sculta的安装与初始化命令，展示MCP配置文件（JSON）片段，重点高亮command和args字段。然后切到Claude Code的MCP工具列表，显示sculta提供的建模工具。",
+        "voiceover": "第一步，装sculta的CLI，按官方文档初始化。第二步，在Claude Code的MCP配置里加上sculta服务，command指向它的可执行文件。重启会话后，工具列表里就能看到建模、布尔、导出这些工具。配置本身不复杂，关键是让Agent知道每个工具的参数。"
       },
       {
-        "time": "00:35 - 01:05",
-        "visual": "分屏：左侧AI对话窗口，输入“创建一个长宽高100x60x20mm的盒子，在顶面中心挖一个直径30mm的通孔，导出STL”；右侧终端实时输出sculta的B-rep操作日志；随后Blender自动导入STL并渲染，展示带孔盒子的线框与实体视图。",
-        "voiceover": "我让AI做一个带通孔的盒子。sculta在后台执行B-rep布尔运算，日志里能看到每一步的几何操作。导出STL后，Blender自动导入并渲染，模型尺寸和孔位都符合要求。这里的关键是B-rep保留了可编辑的拓扑，不是三角网格。"
+        "time": "00:35 - 01:00",
+        "visual": "分屏：左侧Claude Code对话，右侧sculta视口。Agent依次调用创建圆柱、挖孔、阵列螺栓孔、倒角，每一步视口同步更新。中间插入一次Agent调用失败后的重试日志，展示错误信息。",
+        "voiceover": "现在让Agent做法兰盘。它会先建外圆柱，再挖内孔，然后阵列六个螺栓孔，最后倒角。这里有个真实细节：第一次阵列参数写错了，工具返回错误，Agent读报错后自己修正重试。整个过程[待实测]秒，调用了[待实测]次工具。"
       },
       {
-        "time": "01:05 - 01:25",
-        "visual": "对比表格动画：左侧sculta，右侧Blender headless。列出启动时间（sculta 0.08s vs Blender 2.1s）、内存占用（sculta 12MB vs Blender 380MB）、安装体积（1.2MB vs 300MB+）。下方小字标注测试环境：M1 MacBook Pro，冷启动。",
-        "voiceover": "实测数据：冷启动sculta只要0.08秒，内存占用12MB；同样任务用Blender headless启动要2.1秒，内存380MB。对于只需要几何建模和导出的自动化管线，sculta的轻量优势很明显。"
+        "time": "01:00 - 01:25",
+        "visual": "终端执行导出STL命令，文件管理器显示生成文件。随后切到对比画面：同一台机器上启动无头Blender并执行简单脚本的耗时计时器，与sculta CLI单次调用耗时并排显示。",
+        "voiceover": "模型可以导出STL，直接进切片或渲染管线。我们测了启动开销：sculta CLI单次调用[待实测]秒，无头Blender启动加执行简单脚本[待实测]秒。差距主要来自进程启动和依赖加载，不是建模算法本身。所以高频小任务用sculta更轻，复杂场景还是得回Blender。"
       },
       {
-        "time": "01:25 - 01:40",
-        "visual": "画面切到sculta的局限：终端尝试执行复杂曲面放样，返回“not implemented”错误；再展示渲染环节，sculta本身不渲染，需要导出到Blender或bob引擎。字幕标注“边界：复杂曲面待完善 · 无内置渲染”。",
-        "voiceover": "坦率讲边界：sculta目前对复杂曲面放样的支持还不完整，我测试的放样操作直接返回未实现。另外它没有内置渲染器，最终出图还得靠Blender或bob这类引擎。它定位是建模后端，不是全流程替代。"
+        "time": "01:25 - 01:45",
+        "visual": "展示sculta的局限：尝试生成一个有机曲面或高细节雕刻模型，视口显示结果粗糙或工具不支持。字幕列出适用/不适用场景。",
+        "voiceover": "边界要说清楚。sculta强在参数化零件、布尔和批量变体，B-rep适合工程件。但有机曲面、高精度雕刻、复杂材质节点，它目前接不住。另外MCP工具的参数需要Agent理解，描述越模糊，重试越多。"
       },
       {
-        "time": "01:40 - 01:55",
-        "visual": "回到开头的齿轮模型，叠加字幕“MCP配置模板已整理”，画面下方出现评论区引导文字：“你希望sculta优先补哪个建模功能？”",
-        "voiceover": "如果你也在搭AI驱动的3D自动化管线，sculta值得放进工具箱。评论区告诉我，你希望它优先补曲面建模还是内置渲染？下期我测bob引擎的单文件渲染。"
+        "time": "01:45 - 02:00",
+        "visual": "回到成片模型旋转展示，屏幕下方出现评论区引导文字。",
+        "voiceover": "如果你也在把3D建模接进Agent管线，评论区说说你卡在哪一步：是MCP配置、工具参数，还是导出格式。下期可以拆rust-blender-mcp的实测对比。"
       }
     ],
-    "cta": "评论区聊聊：你现在的3D自动化管线里，建模和渲染分别用什么工具？sculta这类轻量后端你会用在哪个环节？"
+    "cta": "评论区告诉我：你更想看到sculta的MCP配置模板，还是rust-blender-mcp与官方版的延迟对比实测？留下你的使用场景，我按需求排下一期。"
   },
   "raw_preview": {
     "news": [
-      {
-        "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
-        "source": "GitHub · 智能体开发",
-        "metrics_text": "★ 4.2万",
-        "url": "https://github.com/walidboulanouar/freefall"
-      },
-      {
-        "title": "lymvista/DeskDive: Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms ca",
-        "source": "GitHub · 智能体开发",
-        "metrics_text": "★ 6,036",
-        "url": "https://github.com/lymvista/DeskDive"
-      },
       {
         "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles",
         "source": "GitHub · 3D与游戏开发",
@@ -363,7 +351,7 @@
       {
         "title": "doorlessai/explainer-video: Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt,",
         "source": "GitHub · 代码与AI视频",
-        "metrics_text": "★ 6,058",
+        "metrics_text": "★ 6,061",
         "url": "https://github.com/doorlessai/explainer-video"
       },
       {
@@ -377,12 +365,6 @@
         "source": "Hacker News",
         "metrics_text": "589 pts · 186 评论",
         "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
-      },
-      {
-        "title": "Tell HN: Claude is stopping my everything",
-        "source": "Hacker News",
-        "metrics_text": "1615 pts · 729 评论",
-        "url": "https://news.ycombinator.com/item?id=51019938"
       },
       {
         "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
@@ -403,34 +385,10 @@
         "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
       },
       {
-        "title": "Ask HN: Where did you move to from Claude Code",
-        "source": "Hacker News",
-        "metrics_text": "1383 pts · 552 评论",
-        "url": "https://news.ycombinator.com/item?id=51002896"
-      },
-      {
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "source": "Hacker News",
-        "metrics_text": "1756 pts · 523 评论",
-        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-      },
-      {
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "source": "Hacker News",
-        "metrics_text": "1231 pts · 657 评论",
-        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-      },
-      {
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "source": "Hacker News",
         "metrics_text": "718 pts · 119 评论",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-      },
-      {
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "source": "Hacker News",
-        "metrics_text": "943 pts · 269 评论",
-        "url": "https://commontraces.org/"
       },
       {
         "title": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latenc",
@@ -445,31 +403,73 @@
         "url": "https://huggingface.co/papers/2612.32044"
       },
       {
-        "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agent",
-        "source": "GitHub · 智能体开发",
-        "metrics_text": "★ 3,808",
-        "url": "https://github.com/future-agi/omega"
-      },
-      {
-        "title": "Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependenc",
-        "source": "GitHub · 智能体开发",
-        "metrics_text": "★ 3,732",
-        "url": "https://github.com/Bndrwe/bob"
-      },
-      {
         "title": "sfumato-ai/tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRA",
         "source": "GitHub · 代码与AI视频",
         "metrics_text": "★ 2,924",
         "url": "https://github.com/sfumato-ai/tela"
+      },
+      {
+        "title": "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all the annoying limits. Realistic results, fast g",
+        "source": "GitHub · 代码与AI视频",
+        "metrics_text": "★ 1,938",
+        "url": "https://github.com/IA-pour-adultes/ai-best-video-tool"
+      },
+      {
+        "title": "kukuvm/kuku-remote: KuKu Remote — Open code. Your nodes. Smooth control.",
+        "source": "GitHub · 代码与AI视频",
+        "metrics_text": "★ 1,763",
+        "url": "https://github.com/kukuvm/kuku-remote"
+      },
+      {
+        "title": "EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
+        "source": "GitHub · 3D与游戏开发",
+        "metrics_text": "★ 1,729",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+      },
+      {
+        "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings",
+        "source": "GitHub · 3D与游戏开发",
+        "metrics_text": "★ 1,766",
+        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning"
+      },
+      {
+        "title": "anomalyco/baku: Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscr",
+        "source": "GitHub · 3D与游戏开发",
+        "metrics_text": "★ 1,495",
+        "url": "https://github.com/anomalyco/baku"
+      },
+      {
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 10 upvotes",
+        "url": "https://huggingface.co/papers/2612.38888"
+      },
+      {
+        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.39690"
+      },
+      {
+        "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.39322"
+      },
+      {
+        "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.33904"
       }
     ],
     "videos": [
       {
-        "title": "Computers have 11 years left to learn how to count...",
+        "title": "AI News: We Got A Flood of New AI This Week!",
         "platform": "YouTube",
-        "author": "Fireship",
-        "metrics_text": "228.7万 播放",
-        "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+        "author": "Matt Wolfe",
+        "metrics_text": "15.9万 播放",
+        "url": "https://www.youtube.com/watch?v=shv234jzvXY"
       },
       {
         "title": "以防你不知道，GPT-6.3 Astra 电影级还原了爱丁堡老城区",
@@ -479,39 +479,11 @@
         "url": "https://www.bilibili.com/video/BV18LyPz9EeR"
       },
       {
-        "title": "Anthropic's best model now comes with a very long naughty list...",
-        "platform": "YouTube",
-        "author": "Fireship",
-        "metrics_text": "214.8万 播放",
-        "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
-      },
-      {
-        "title": "Did Anthropic just kill Rust?",
-        "platform": "YouTube",
-        "author": "Fireship",
-        "metrics_text": "185.8万 播放",
-        "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
-      },
-      {
-        "title": "AI News: We Got A Flood of New AI This Week!",
-        "platform": "YouTube",
-        "author": "Matt Wolfe",
-        "metrics_text": "15.9万 播放",
-        "url": "https://www.youtube.com/watch?v=shv234jzvXY"
-      },
-      {
         "title": "I Asked Claude Opus 5.6 to Impress Me...",
         "platform": "YouTube",
         "author": "Matt Wolfe",
         "metrics_text": "13.9万 播放",
         "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
-      },
-      {
-        "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-        "platform": "YouTube",
-        "author": "Two Minute Papers",
-        "metrics_text": "10.6万 播放",
-        "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
       },
       {
         "title": "Claude 5.6 Is Here! Let's Test It Live",
@@ -547,6 +519,13 @@
         "author": "Matt Wolfe",
         "metrics_text": "9,002 播放",
         "url": "https://www.youtube.com/shorts/kvvBeUA2fDU"
+      },
+      {
+        "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "4,747 播放",
+        "url": "https://www.youtube.com/shorts/q91oImliFYw"
       }
     ]
   },

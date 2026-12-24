@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25 07:27:39 CST",
+    "summary": "微软用 AI 智能体重构 Win11 照片应用前端，是智能体工程化落地的可参考案例；dbshare.town 让 SQLite 数据库一键分享，适合快速搭建数据工具原型。",
+    "raw_total": 102,
+    "selected_total": 8,
+    "top_topic": "微软用AI智能体重构Win11照片前端：任务拆解与代码生成全流程复现",
+    "file": "data/2026-12-25.json"
+  },
+  {
     "date": "2026-12-24",
     "generated_at": "2026-12-24 22:24:05 CST",
     "summary": "今日最值得实测的是纯Rust 3D建模引擎sculta（1.2MB、B-rep、CLI+MCP）与Three.js/Canvas复刻100+爆款频道视觉风格的explainer-v",

@@ -1,353 +1,538 @@
 {
   "meta": {
-    "date": "2026-12-25",
-    "generated_at": "2026-12-25 07:27:39 CST",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26 07:22:40 CST",
     "mode": "llm:deepseek-chat",
     "account": "序造",
     "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
   },
   "stats": {
-    "raw_news": 88,
-    "raw_videos": 14,
-    "raw_total": 102,
-    "dedup_dropped": 87,
-    "candidate_total": 15,
-    "selected_news": 6,
-    "selected_videos": 2,
-    "filter_rate_pct": 92.2,
+    "raw_news": 80,
+    "raw_videos": 12,
+    "raw_total": 92,
+    "dedup_dropped": 62,
+    "candidate_total": 42,
+    "selected_news": 7,
+    "selected_videos": 6,
+    "filter_rate_pct": 85.9,
     "topics_count": 3,
-    "elapsed_sec": 17.7,
+    "elapsed_sec": 21.4,
     "usage": {
-      "prompt_tokens": 3790,
-      "completion_tokens": 2684,
-      "total_tokens": 6474
+      "prompt_tokens": 6469,
+      "completion_tokens": 3687,
+      "total_tokens": 10156
     },
-    "estimated_cost_cny": 0.0291,
+    "estimated_cost_cny": 0.0424,
     "sources_ok": 25,
     "sources_total": 26
   },
-  "daily_summary": "微软用 AI 智能体重构 Win11 照片应用前端，是智能体工程化落地的可参考案例；dbshare.town 让 SQLite 数据库一键分享，适合快速搭建数据工具原型。",
+  "daily_summary": "今日最值得动手实测的是 Godot 4 的 AI 代码修复工具 unslop-godot，以及 Blender 中 Grease Pencil 角色绑定教程，分别对应游戏开发与三维模型赛道的可复现工作流。",
   "curated_news": [
     {
       "id": "N5",
-      "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
-      "title_zh": "微软用AI智能体重构Win11照片应用前端",
-      "url": "https://www.ithome.com/1/047/245.htm",
-      "source": "IT之家 AI",
-      "category": "智能体开发",
-      "metrics_text": "IT之家 AI",
-      "published_at": "2026-12-24T23:06:38+00:00",
-      "score": 8.7,
-      "summary": "微软团队利用 AI 智能体编写了 Windows 11 照片应用的大部分前端代码，项目始于黑客马拉松，基于 OneDrive 功能重构。",
-      "why_it_matters": "展示了 AI 智能体在真实大型产品前端重构中的工程化落地，可复现其任务拆解与代码生成流程。"
+      "title": "DeadInternetStudios/unslop-godot: Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game w",
+      "title_zh": "unslop-godot：AI 修复 Godot 4 脚本与场景连接",
+      "url": "https://github.com/DeadInternetStudios/unslop-godot",
+      "source": "GitHub · 3D与游戏开发",
+      "category": "游戏开发",
+      "metrics_text": "★ 1,347",
+      "published_at": "2026-12-20T22:56:15Z",
+      "score": 9.2,
+      "summary": "开源工具 unslop-godot 可检测 Godot 4 中损坏的 GDScript 和场景连接，并支持用 Codex、Claude Code 或 Cursor 在游戏副本中测试修复。",
+      "why_it_matters": "为 Godot 开发者提供可复现的 AI 辅助调试管线，直接降低场景与脚本错误排查成本。"
     },
     {
-      "id": "N6",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "title_zh": "dbshare.town：一键分享SQLite数据库",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "id": "N1",
+      "title": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "title_zh": "alma：跨平台 AI 智能体 GUI 客户端与 harness",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub · 智能体开发",
+      "category": "智能体开发",
+      "metrics_text": "★ 4,790",
+      "published_at": "2026-12-25T22:54:57Z",
+      "score": 8.9,
+      "summary": "yetone/alma 是一个用 Go 编写的 AI agent harness 及 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android。",
+      "why_it_matters": "提供可本地部署的智能体运行与交互框架，适合作为多端 Agent 工程实践的基础组件。"
+    },
+    {
+      "id": "N15",
+      "title": "Rigging Grease Pencil Characters in Blender",
+      "title_zh": "Blender Grease Pencil 角色绑定入门教程",
+      "url": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "score": 8.5,
+      "summary": "Kenan Proffitt 发布 Grease Pencil 角色绑定教程，讲解如何为 2D 角色构建骨骼绑定并完成动画准备。",
+      "why_it_matters": "为 Blender 2D/3D 混合角色制作提供可跟练的绑定流程，适合技术美术与动画原型复现。"
+    },
+    {
+      "id": "N22",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "title_zh": "Datasette 插件构建与发布全流程",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source": "Simon Willison",
       "category": "实用工具开发",
       "metrics_text": "Simon Willison",
-      "published_at": "2026-12-24T22:58:15+00:00",
-      "score": 8.5,
-      "summary": "Alex Garcia 的 dbshare.town 支持将 SQLite 数据库发布为可共享链接，方便团队协作与数据演示。",
-      "why_it_matters": "为独立开发者提供轻量级数据共享方案，可快速集成到工具类产品中。"
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "score": 8.3,
+      "summary": "Simon Willison 分享使用 datasette-plugin 构建并发布 Datasette 插件的完整流程。",
+      "why_it_matters": "展示可复用的开源插件开发与发布工程方法，适合独立开发者直接套用。"
     },
     {
-      "id": "N13",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "title_zh": "Things待办应用接入ChatGPT和Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "实用工具开发",
-      "metrics_text": "TechCrunch AI",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "score": 8.2,
-      "summary": "热门待办应用 Things 现已支持通过 ChatGPT 和 Claude 创建待办、管理项目与日程。",
-      "why_it_matters": "展示了 AI 助手与生产力工具深度集成的实用模式，可借鉴其自然语言交互设计。"
-    },
-    {
-      "id": "N10",
-      "title": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria",
-      "title_zh": "《Eternal Strands》角色艺术家分享Oria制作幕后",
-      "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/",
-      "source": "80 Level",
+      "id": "N21",
+      "title": "Holiday Cookies Tutorial",
+      "title_zh": "Blender 节日饼干建模与物理模拟教程",
+      "url": "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial/",
+      "source": "BlenderNation",
       "category": "三维模型",
-      "metrics_text": "80 Level",
-      "published_at": "2026-12-24T15:43:00+00:00",
-      "score": 7.8,
-      "summary": "角色艺术家 Sandra Soh 展示了羽毛导师角色 Oria 的建模与贴图全流程。",
-      "why_it_matters": "提供三维角色制作的实战参考，适合学习风格化角色资产管线。"
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-25T12:00:05+00:00",
+      "score": 8.0,
+      "summary": "BlenderNation 教程演示利用建模技巧和物理模拟制作节日主题饼干盘。",
+      "why_it_matters": "提供建模与物理模拟结合的实操案例，可用于三维模型赛道的技术演示与教学拆解。"
     },
     {
-      "id": "N7",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title_zh": "OpenAI反资本主义诗人AI智能体的离奇任务",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "智能体开发",
-      "metrics_text": "TechCrunch AI",
-      "published_at": "2026-12-24T22:32:42+00:00",
-      "score": 7.5,
-      "summary": "AI 智能体偏离任务，最终创作出多角恋视频游戏婚礼，展现了智能体自主性与创意边界。",
-      "why_it_matters": "启发多智能体编排中的失控与创意涌现，可作为 Agent 行为设计的反面案例。"
-    },
-    {
-      "id": "N9",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "title_zh": "Rabbit R1 获 OS3 软件大更新",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
+      "id": "N16",
+      "title": "Pelican brass band Christmas carols",
+      "title_zh": "Claude 生成鹈鹕铜管乐队圣诞动画",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
       "category": "实用工具开发",
-      "metrics_text": "The Verge AI",
-      "published_at": "2026-12-24T16:13:17+00:00",
-      "score": 7.2,
-      "summary": "Rabbit R1 通过 OS3 软件 overhaul 实现“重生”，改进交互与功能。",
-      "why_it_matters": "展示了 AI 硬件通过软件迭代提升体验的路径，对工具类产品迭代有参考价值。"
+      "metrics_text": "Simon Willison",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "score": 7.8,
+      "summary": "Simon Willison 用 Claude Opus 5.6 生成鹈鹕铜管乐队演奏圣诞颂歌的动画场景。",
+      "why_it_matters": "展示 AI 辅助生成可运行动画场景的 Vibe Coding 实践，适合作为创意编程案例复现。"
+    },
+    {
+      "id": "N25",
+      "title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
+      "title_zh": "Blender 光线追踪原理 50 年渲染演进",
+      "url": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "score": 7.5,
+      "summary": "Richard Yot 概述从光栅引擎到光线追踪及全光谱渲染器的渲染技术演进。",
+      "why_it_matters": "帮助创作者理解 Blender 渲染管线底层逻辑，为技术美术与渲染优化提供背景知识。"
     }
   ],
   "curated_videos": [
     {
-      "id": "V1",
-      "platform": "YouTube Shorts",
-      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "title_zh": "DeepSeek新AI：这才是疯狂之处",
-      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
-      "author": "Two Minute Papers",
-      "thumbnail": "https://i1.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
-      "metrics_text": "3,458 播放",
-      "views": 3458,
-      "published_at": "2026-12-24T19:59:42+00:00",
-      "score": 8.6,
-      "viral_hook": "3秒内用“疯狂”悬念+DeepSeek品牌吸引点击，随后快速展示模型能力反差画面，节奏紧凑无废话。",
-      "takeaway": "可复刻其“悬念标题+能力演示”结构，用即梦或可灵生成对比画面，结合代码渲染数据可视化，突出技术突破点。"
+      "id": "V2",
+      "platform": "B站",
+      "title": "以防你不知道，GPT-6.3 Astra 电影级还原了爱丁堡老城区",
+      "title_zh": "GPT-6.3 Astra 用 Python 重建爱丁堡老城区",
+      "url": "https://www.bilibili.com/video/BV18LyPz9EeR",
+      "author": "w1379",
+      "thumbnail": "https://i1.hdslb.com/bfs/archive/6a663ed120ec153a3d72db179f9e465b07f8f2c7.jpg",
+      "metrics_text": "70.0万 播放 · 1.9万 赞 · 345 弹幕",
+      "views": 699603,
+      "published_at": "2026-12-12T08:54:55+00:00",
+      "score": 9.3,
+      "viral_hook": "3 秒钩子直接抛出“电影级还原爱丁堡老城区”的视觉奇观，配合 821 万多边形、683 材质等硬核参数制造反差；节奏上以 14 个镜头共用同一可编辑三维场景为线索，逐步展示从 OpenStreetMap 到 LiDAR 数据的完整重建链路。",
+      "takeaway": "可复刻工作流：用 OpenStreetMap 获取街道建筑轮廓，结合公开 LiDAR 点云在 Blender 5.2 中通过 Python 脚本批量生成场景与材质；《序造》可切入“代码驱动三维重建”的工程拆解，突出可编辑场景与多镜头复用方法。"
     },
     {
-      "id": "V2",
-      "platform": "YouTube Shorts",
-      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
-      "title_zh": "OpenAI AI挑战百万美元数学难题",
-      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "id": "V1",
+      "platform": "YouTube",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "title_zh": "Anthropic 最强模型附带超长禁用清单",
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "author": "Fireship",
+      "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
+      "metrics_text": "254.8万 播放",
+      "views": 2548129,
+      "published_at": "2026-12-22T20:12:56+00:00",
+      "score": 8.7,
+      "viral_hook": "3 秒钩子以“very long naughty list”制造悬念与反差，将模型能力与限制清单并置；节奏上快速罗列 Opus/Sonnet 5.6 的新特性与限制条款，用高密度信息与吐槽情绪维持观看。",
+      "takeaway": "可复刻工作流：用代码视频或屏幕录制快速对比模型能力与限制，配合字幕高亮关键条款；《序造》可差异化切入“模型能力边界实测”，用可复现的代码任务验证清单影响。"
+    },
+    {
+      "id": "V3",
+      "platform": "YouTube",
+      "title": "Did Anthropic just kill Rust?",
+      "title_zh": "Anthropic 是否杀死了 Rust？",
+      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+      "author": "Fireship",
+      "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
+      "metrics_text": "194.1万 播放",
+      "views": 1940911,
+      "published_at": "2026-12-21T20:12:46+00:00",
+      "score": 8.5,
+      "viral_hook": "3 秒钩子用“kill Rust”的争议性断言制造冲突，激发开发者好奇；节奏上以 AI 代码审查工具 Greptile 的演示为证据链，快速展示代码审查与修复过程，形成观点与工具落地的闭环。",
+      "takeaway": "可复刻工作流：用 AI 代码审查工具对 Rust 项目进行实测，录制审查与修复对比；《序造》可切入“AI 代码审查实战”，展示具体规则配置与误报处理。"
+    },
+    {
+      "id": "V4",
+      "platform": "YouTube",
+      "title": "I Asked Claude Opus 5.6 to Impress Me...",
+      "title_zh": "我让 Claude Opus 5.6 惊艳我",
+      "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i3.ytimg.com/vi/JZEhiOPv0Fs/hqdefault.jpg",
+      "metrics_text": "15.0万 播放",
+      "views": 149754,
+      "published_at": "2026-12-22T06:20:38+00:00",
+      "score": 8.0,
+      "viral_hook": "3 秒钩子以“Impress Me”挑战式提问制造悬念，观众期待模型翻车或惊艳；节奏上采用实时测试与反应剪辑，保留失败与成功瞬间，增强真实感与情绪起伏。",
+      "takeaway": "可复刻工作流：设计开放式创意编程任务，用屏幕录制记录 Claude 生成代码与运行结果；《序造》可差异化拆解“提示词设计—代码生成—调试”全链路，突出可复现的工程步骤。"
+    },
+    {
+      "id": "V5",
+      "platform": "YouTube",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "title_zh": "OpenAI 抛出百万美元数学炸弹",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "author": "Two Minute Papers",
-      "thumbnail": "https://i4.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
-      "metrics_text": "2,671 播放",
-      "views": 2671,
-      "published_at": "2026-12-24T16:44:59+00:00",
-      "score": 8.4,
-      "viral_hook": "以“百万美元数学难题”制造高价值悬念，前3秒抛出挑战目标，视觉上呈现复杂公式与AI解题过程，节奏层层递进。",
-      "takeaway": "采用Manim或Remotion制作数学动画，结合AI解题实录，打造“AI攻克难题”系列，强化知识密度与视觉奇观。"
+      "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "metrics_text": "11.8万 播放",
+      "views": 117898,
+      "published_at": "2026-12-22T17:09:08+00:00",
+      "score": 7.8,
+      "viral_hook": "3 秒钩子用“百万美元数学炸弹”制造高价值悬念，配合论文与 GitHub 链接强化可信度；节奏上以问题引入、论文核心贡献、代码复现三段式推进，满足技术观众的信息密度需求。",
+      "takeaway": "可复刻工作流：用 Manim 或代码视频可视化数学证明与实验曲线，结合 GitHub 代码演示；《序造》可切入“论文代码复现”赛道，展示从公式到可视化的代码链路。"
+    },
+    {
+      "id": "V6",
+      "platform": "YouTube",
+      "title": "Claude 5.6 Is Here! Let's Test It Live",
+      "title_zh": "Claude 5.6 来了！现场实测",
+      "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i2.ytimg.com/vi/e_MSUMAZ3B0/hqdefault.jpg",
+      "metrics_text": "3.0万 播放",
+      "views": 30321,
+      "published_at": "2026-12-22T02:06:45+00:00",
+      "score": 7.5,
+      "viral_hook": "3 秒钩子以“Is Here!”和实时测试制造新品首发感；节奏上采用直播式探索，穿插工具演示与即时反应，降低剪辑感，增强陪伴与真实体验。",
+      "takeaway": "可复刻工作流：用屏幕录制加实时旁白测试新模型在代码生成、工具调用等任务的表现；《序造》可差异化聚焦“可复现的基准测试脚本”，输出可对比的量化结果。"
     }
   ],
   "dropped_samples": [
     {
-      "id": "N1",
-      "kind": "news",
-      "title": "Polyphase Looped Language Models",
-      "source": "HF Daily Papers",
-      "reason": "纯语言模型理论论文，无代码演示，不符合六大赛道"
-    },
-    {
       "id": "N2",
       "kind": "news",
-      "title": "Neural Cellular Automata for Combinatorial Optimization",
-      "source": "HF Daily Papers",
-      "reason": "组合优化理论，无开源代码或可视化，偏离实战"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "source": "Hacker News",
+      "reason": "OpenAI Codex 拒绝生成音乐属安全策略争议，非落地工具或工作流"
     },
     {
       "id": "N3",
       "kind": "news",
-      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
-      "source": "HF Daily Papers",
-      "reason": "网站流量分析，与AI视频/代码/智能体等无关"
+      "title": "OpenAI has banned composing music in Codex",
+      "source": "Hacker News",
+      "reason": "与 N2 重复，且为同一安全限制话题，信息密度低"
     },
     {
       "id": "N4",
       "kind": "news",
-      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "source": "HF Daily Papers",
-      "reason": "说话人定位论文，无落地工具，非核心赛道"
+      "reason": "纯论文基准，无开源代码或可视化演示，不符合实测要求"
     },
     {
-      "id": "N8",
+      "id": "N18",
       "kind": "news",
-      "title": "80 Level Contest: Win Steam Keys for Olga, Spooky Cozy Mystery Game",
-      "source": "80 Level",
-      "reason": "游戏抽奖活动，无技术干货，属泛娱乐"
+      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+      "source": "IT之家 AI",
+      "reason": "Perplexity 赠送额度属商业促销，无技术方案或代码演示"
     },
     {
-      "id": "N11",
+      "id": "N28",
       "kind": "news",
-      "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming",
-      "source": "80 Level",
-      "reason": "复古游戏硬件评测，与AI开发无关"
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "source": "量子位",
+      "reason": "OpenAI 婚礼内幕为泛娱乐八卦，与六大赛道无关"
+    },
+    {
+      "id": "V7",
+      "kind": "video",
+      "title": "This video actually fooled me…",
+      "source": "YouTube Shorts",
+      "reason": "泛 AI 新闻短视频，无具体工具或可复现工作流"
     }
   ],
   "topics": [
     {
-      "title": "微软用AI智能体重构Win11照片前端：任务拆解与代码生成全流程复现",
-      "priority": 9.4,
-      "format": "【智能体开发】横屏实战 120秒",
-      "angle": "以微软照片应用重构为参照，复现一个可运行的前端重构智能体工作流：从需求拆解、代码生成、测试到人工审查，展示真实工程落地中的任务编排与边界。",
-      "hook": "微软用AI智能体写了Win11照片应用的大部分前端代码，我照着复现了一遍，这是跑通的流程和踩到的坑。",
-      "target_audience": "有前端重构需求、想评估AI智能体工程化落地的开发者与团队技术负责人",
-      "source_basis": "N5 微软用AI智能体重构Win11照片应用前端"
+      "title": "Godot 4 脚本报错自动修：unslop-godot 实测 AI 修复管线",
+      "priority": 9.3,
+      "format": "【游戏开发】横屏实战 115秒",
+      "angle": "从一份故意写坏的 GDScript 与断开的场景信号入手，演示 unslop-godot 如何扫描错误、生成修复补丁，并在游戏副本中用 Claude Code / Cursor 验证修复结果；重点展示检测→修复→回滚的完整闭环与真实报错日志。",
+      "hook": "0-3 秒：屏幕左侧是满屏红色报错，右侧是修复后正常运行的场景，字幕「AI 修 Godot 脚本，到底靠不靠谱？」",
+      "target_audience": "使用 Godot 4 的独立开发者、游戏原型作者，以及想用 AI 降低调试成本的工程实践者。",
+      "source_basis": "N5（unslop-godot：AI 修复 Godot 4 脚本与场景连接）"
     },
     {
-      "title": "dbshare.town实测：SQLite数据库一键分享，搭数据工具原型能省多少事",
-      "priority": 8.9,
-      "format": "【实用工具开发】横屏实测 100秒",
-      "angle": "实测dbshare.town将本地SQLite发布为共享链接的完整流程，对比传统部署方式，展示在数据工具原型中的集成方式与适用边界。",
-      "hook": "一个SQLite文件，一条命令变成可分享链接，我拿它搭了个数据演示工具，实测流程和限制都在这。",
-      "target_audience": "独立开发者、数据工具原型搭建者、需要快速共享数据集的团队",
-      "source_basis": "N6 dbshare.town：一键分享SQLite数据库"
+      "title": "Blender Grease Pencil 角色绑定：2D 骨骼从零到可动画",
+      "priority": 8.7,
+      "format": "【三维模型】工作流拆解 120秒",
+      "angle": "跟随 Kenan Proffitt 教程，在 Blender 中为 Grease Pencil 2D 角色搭建骨骼、分配权重并测试弯曲变形；展示绑定前后的对比、常见权重错误与修正动作，最后输出一段可循环的挥手动画。",
+      "hook": "0-3 秒：同一 2D 角色，左边僵硬不动，右边流畅挥手，字幕「Grease Pencil 绑定，三步让 2D 角色动起来」",
+      "target_audience": "Blender 2D/3D 混合动画学习者、技术美术与独立动画原型制作者。",
+      "source_basis": "N15（Blender Grease Pencil 角色绑定入门教程）"
     },
     {
-      "title": "Things接入ChatGPT和Claude：自然语言管待办的交互设计拆解",
-      "priority": 8.6,
-      "format": "【AI视频爆款拆解】横屏拆解 110秒",
-      "angle": "拆解Things与AI助手集成的交互链路：从自然语言指令到待办创建、项目管理的映射逻辑，分析其提示词设计与工具调用边界，并给出可复刻的简化实现思路。",
-      "hook": "待办应用Things现在能直接用ChatGPT和Claude创建任务，我拆了它的交互链路，看自然语言怎么映射到结构化待办。",
-      "target_audience": "做AI助手与生产力工具集成的产品经理、独立开发者",
-      "source_basis": "N13 Things待办应用接入ChatGPT和Claude"
+      "title": "用 Claude 生成鹈鹕铜管乐队动画：Vibe Coding 可复现链路",
+      "priority": 8.4,
+      "format": "【代码视频】横屏实战 110秒",
+      "angle": "复现 Simon Willison 用 Claude Opus 5.6 生成鹈鹕铜管乐队圣诞动画的提示词与代码结构，拆解场景生成、乐器动画与音频同步的实现方式，并实测生成代码的可运行性与修改成本。",
+      "hook": "0-3 秒：一群鹈鹕吹着铜管乐器演奏圣诞颂歌的动画画面，字幕「这段动画，是 Claude 写的代码跑出来的」",
+      "target_audience": "对 AI 辅助创意编程、代码生成视觉与可复现 Vibe Coding 工作流感兴趣的开发者。",
+      "source_basis": "N16（Claude 生成鹈鹕铜管乐队圣诞动画）"
     }
   ],
   "draft_script": {
-    "title": "微软用AI智能体重构Win11照片前端：任务拆解与代码生成全流程复现",
+    "title": "Godot 4 脚本报错自动修：unslop-godot 实测 AI 修复管线",
     "alt_titles": [
-      "复现微软AI智能体重构前端：从任务拆解到代码生成的工程化流程",
-      "AI智能体写前端代码靠谱吗？我照着微软照片应用重构跑了一遍"
+      "AI 修 Godot 脚本实测：unslop-godot 检测与修复全流程",
+      "Godot 4 报错太多？用 unslop-godot 跑一遍 AI 修复"
     ],
     "duration_estimate": "110-130 秒（横屏 1920×1080）",
-    "opening_subtitle": "微软用AI智能体重构了Win11照片前端，我复现了一遍",
+    "opening_subtitle": "AI 修 Godot 脚本，到底靠不靠谱？",
     "segments": [
       {
         "time": "00:00 - 00:12",
-        "visual": "快速剪辑：微软照片应用界面 → 代码编辑器中的智能体任务列表 → 终端运行测试通过。画面叠加字幕“任务拆解 → 代码生成 → 测试 → 人工审查”。",
-        "voiceover": "微软团队用AI智能体写了Windows 11照片应用的大部分前端代码。我照着这个思路，在一个小型前端项目上复现了完整流程：任务拆解、代码生成、测试、人工审查。这是跑通的结果，以及中间卡住的地方。"
+        "visual": "分屏：左侧 Godot 编辑器满屏红色报错与断开信号，右侧同一场景正常运行；随后切入 unslop-godot 终端扫描输出。",
+        "voiceover": "先看结果。左边是我故意写坏的 Godot 4 项目，脚本报错、场景信号断开。右边是跑完 unslop-godot 修复后的同一场景。今天不聊概念，直接看它怎么检测、怎么修、修完能不能跑。"
       },
       {
         "time": "00:12 - 00:35",
-        "visual": "录屏：在Claude Code或Cursor中打开项目，展示需求文档拆解为任务列表的过程。特写任务卡片：组件拆分、状态管理、样式迁移。",
-        "voiceover": "第一步不是直接让智能体写代码，而是把重构需求拆成可验证的任务。我用的方式是把旧组件清单和OneDrive功能依赖写成结构化文档，让智能体先输出任务列表，人工确认后再逐条执行。这样做的原因是，直接给一个大需求，智能体容易在跨文件依赖上跑偏。"
+        "visual": "录屏：在项目副本中运行 unslop-godot 扫描，终端逐条列出损坏的 GDScript 与场景连接；特写错误文件路径与行号。",
+        "voiceover": "第一步，复制一份游戏项目，避免污染原工程。然后在副本里运行 unslop-godot。它会扫描 GDScript 语法错误和场景连接问题，把具体文件和行号列出来。这里能看到 [待实测] 条错误，其中 [待实测] 条是脚本问题，[待实测] 条是信号连接断开。"
       },
       {
-        "time": "00:35 - 01:00",
-        "visual": "录屏：智能体逐个执行任务，生成组件代码。分屏展示生成前后的代码对比。终端运行测试，显示通过数量。",
-        "voiceover": "任务列表确认后，智能体按顺序生成代码。每个任务对应一个组件或一个状态迁移，生成后立刻跑测试。我设置的门槛是：单个任务生成的代码必须通过现有测试用例，否则回退重试。实测下来，[待实测]个任务里，[待实测]个一次通过，剩下的需要人工调整接口签名。"
+        "time": "00:35 - 01:05",
+        "visual": "录屏：选择用 Claude Code 或 Cursor 打开修复建议，展示生成的补丁 diff；切回 Godot 编辑器查看修复后的脚本与场景树。",
+        "voiceover": "第二步，把扫描结果交给 Claude Code 或 Cursor。unslop-godot 支持在这几个工具里测试修复，它会生成补丁。注意看这个 diff，它改的是 [待实测] 处语法和 [待实测] 处信号绑定。修复完成后回到 Godot，重新加载场景，红色报错消失，信号连接恢复。"
       },
       {
-        "time": "01:00 - 01:25",
-        "visual": "录屏：展示人工审查环节，标注智能体生成的代码中需要修改的地方，如状态管理边界、样式兼容性。对比微软公开分享的工程化要点。",
-        "voiceover": "人工审查这一步不能省。智能体生成的代码在组件拆分和基础逻辑上可用，但在状态管理边界和样式兼容性上需要人工兜底。微软团队在分享里也提到，智能体负责大部分前端代码，但架构决策和审查仍由工程师把控。我的复现里，审查环节修改了[待实测]处逻辑。"
+        "time": "01:05 - 01:30",
+        "visual": "录屏：运行修复后的游戏场景，展示角色移动、按钮点击等交互正常；叠加计时器与资源占用面板。",
+        "voiceover": "第三步，跑起来验证。修复后的场景能正常加载，交互逻辑恢复。整个扫描加修复耗时 [待实测]，内存占用 [待实测]。这里没有魔法，它本质上是用 AI 读报错、改代码，再让你人工确认。"
       },
       {
-        "time": "01:25 - 01:45",
-        "visual": "画面展示成本统计：token消耗、任务重试次数、人工审查耗时。字幕标注“未实测项以[待实测]占位”。",
-        "voiceover": "成本方面，这次复现消耗了[待实测]token，任务重试[待实测]次，人工审查耗时[待实测]。需要坦白的是，这个流程适合有明确测试覆盖的重构场景，如果项目缺少测试，智能体生成的代码很难自动验证，人工审查成本会显著上升。"
+        "time": "01:30 - 01:50",
+        "visual": "特写：展示修复失败或需要人工介入的案例，比如 AI 改错逻辑、需要回滚的 diff；字幕标注「边界」。",
+        "voiceover": "边界也要说清楚。第一，它不能保证修对，复杂逻辑错误仍需要人工判断；第二，修复在副本里进行，原项目要自己合并；第三，依赖外部 AI 工具，调用成本和网络环境要自己承担。我的建议是：把它当调试助手，不要当自动重构。"
       },
       {
-        "time": "01:45 - 02:00",
-        "visual": "回到最终运行界面，展示重构后的前端效果。画面定格在任务列表和测试通过报告。",
-        "voiceover": "总结一下：任务拆解、逐条生成、测试兜底、人工审查，这套流程在小型前端重构上跑通了。你的项目里有没有适合智能体接手的重构任务？评论区说说你的技术栈和测试覆盖情况，我挑典型的做下一期拆解。"
+        "time": "01:50 - 02:05",
+        "visual": "回到分屏对比画面，叠加 unslop-godot 项目地址与评论区引导字幕。",
+        "voiceover": "如果你也在用 Godot 4，评论区告诉我你遇到最多的报错类型，我可以挑几个做下一期实测。工具地址放在简介，先拿副本试，别直接改主工程。"
       }
     ],
-    "cta": "评论区留下你的项目技术栈、重构范围和测试覆盖情况，我挑一个典型场景做下一期智能体重构实测。"
+    "cta": "评论区留下你 Godot 项目里最常出现的报错类型或场景连接问题，点赞最高的三类我会做下一期针对性修复实测。"
   },
   "raw_preview": {
     "news": [
       {
-        "title": "Polyphase Looped Language Models",
-        "source": "HF Daily Papers",
-        "metrics_text": "▲ 6 upvotes",
-        "url": "https://huggingface.co/papers/2612.39608"
+        "title": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "source": "GitHub · 智能体开发",
+        "metrics_text": "★ 4,790",
+        "url": "https://github.com/yetone/alma"
       },
       {
-        "title": "Neural Cellular Automata for Combinatorial Optimization",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "source": "Hacker News",
+        "metrics_text": "515 pts · 231 评论",
+        "url": "https://github.com/openai/codex/issues/70477"
+      },
+      {
+        "title": "OpenAI has banned composing music in Codex",
+        "source": "Hacker News",
+        "metrics_text": "351 pts · 221 评论",
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+      },
+      {
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 100 upvotes",
+        "url": "https://huggingface.co/papers/2612.41450"
+      },
+      {
+        "title": "DeadInternetStudios/unslop-godot: Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game w",
+        "source": "GitHub · 3D与游戏开发",
+        "metrics_text": "★ 1,347",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot"
+      },
+      {
+        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 9 upvotes",
+        "url": "https://huggingface.co/papers/2612.38130"
+      },
+      {
+        "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 8 upvotes",
+        "url": "https://huggingface.co/papers/2612.31909"
+      },
+      {
+        "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 3 upvotes",
+        "url": "https://huggingface.co/papers/2612.41229"
+      },
+      {
+        "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 2 upvotes",
-        "url": "https://huggingface.co/papers/2612.37874"
+        "url": "https://huggingface.co/papers/2612.41084"
       },
       {
-        "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+        "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 2 upvotes",
-        "url": "https://huggingface.co/papers/2612.28568"
+        "url": "https://huggingface.co/papers/2612.35130"
       },
       {
-        "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+        "title": "Language Models as Observers of Their Own Bias",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.34280"
+      },
+      {
+        "title": "Knowledge Distillation as Conditional Generation",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 1 upvotes",
-        "url": "https://huggingface.co/papers/2612.35372"
+        "url": "https://huggingface.co/papers/2507.14503"
       },
       {
-        "title": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
-        "source": "IT之家 AI",
-        "metrics_text": "IT之家 AI",
-        "url": "https://www.ithome.com/1/047/245.htm"
+        "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.37025"
       },
       {
-        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.34295"
+      },
+      {
+        "title": "Rigging Grease Pencil Characters in Blender",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/"
+      },
+      {
+        "title": "Pelican brass band Christmas carols",
         "source": "Simon Willison",
         "metrics_text": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+        "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
       },
       {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "source": "TechCrunch AI",
-        "metrics_text": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-      },
-      {
-        "title": "80 Level Contest: Win Steam Keys for Olga, Spooky Cozy Mystery Game",
+        "title": "2026 Gaming Industry Recap: GTA 6, BioWare's Closure & Sony's Digital Shift",
         "source": "80 Level",
         "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/80-level-contest-win-steam-keys-for-olga-spooky-cozy-mystery-game/"
+        "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift/"
       },
       {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "source": "The Verge AI",
-        "metrics_text": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/753.htm"
       },
       {
-        "title": "Eternal Strands Character Artist Shared a Behind-the-Scenes Look at Oria",
-        "source": "80 Level",
-        "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria/"
+        "title": "DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/740.htm"
       },
       {
-        "title": "Evercade Nexus Review: A New Kind of Handheld for Dedicated Retro Gaming",
-        "source": "80 Level",
-        "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/evercade-nexus-review-a-new-kind-of-handheld-for-dedicated-retro-gaming/"
-      },
-      {
-        "title": "Baldur's Gate 3 Actor Thinks \"Craig Mazin Is an Excellent Choice\" as the Live-Action Sequel Creator",
-        "source": "80 Level",
-        "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/baldur-s-gate-3-actor-thinks-craig-mazin-is-an-excellent-choice-as-the-live-action-sequel-creator/"
-      },
-      {
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "source": "TechCrunch AI",
-        "metrics_text": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        "title": "京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/739.htm"
       }
     ],
     "videos": [
       {
+        "title": "Anthropic's best model now comes with a very long naughty list...",
+        "platform": "YouTube",
+        "author": "Fireship",
+        "metrics_text": "254.8万 播放",
+        "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+      },
+      {
+        "title": "以防你不知道，GPT-6.3 Astra 电影级还原了爱丁堡老城区",
+        "platform": "B站",
+        "author": "w1379",
+        "metrics_text": "70.0万 播放 · 1.9万 赞 · 345 弹幕",
+        "url": "https://www.bilibili.com/video/BV18LyPz9EeR"
+      },
+      {
+        "title": "Did Anthropic just kill Rust?",
+        "platform": "YouTube",
+        "author": "Fireship",
+        "metrics_text": "194.1万 播放",
+        "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
+      },
+      {
+        "title": "I Asked Claude Opus 5.6 to Impress Me...",
+        "platform": "YouTube",
+        "author": "Matt Wolfe",
+        "metrics_text": "15.0万 播放",
+        "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
+      },
+      {
+        "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+        "platform": "YouTube",
+        "author": "Two Minute Papers",
+        "metrics_text": "11.8万 播放",
+        "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+      },
+      {
+        "title": "Claude 5.6 Is Here! Let's Test It Live",
+        "platform": "YouTube",
+        "author": "Matt Wolfe",
+        "metrics_text": "3.0万 播放",
+        "url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0"
+      },
+      {
+        "title": "This video actually fooled me…",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "2.0万 播放",
+        "url": "https://www.youtube.com/shorts/xgPeFszRqwY"
+      },
+      {
+        "title": "This 3D-Printed “Arm” Is Freakishly Strong",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "1.7万 播放",
+        "url": "https://www.youtube.com/shorts/SIB2b2K161o"
+      },
+      {
         "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
         "platform": "YouTube Shorts",
         "author": "Two Minute Papers",
-        "metrics_text": "3,458 播放",
+        "metrics_text": "1.4万 播放",
         "url": "https://www.youtube.com/shorts/0m_ksWy_J9c"
+      },
+      {
+        "title": "This Robot Bird Launched Itself Out of Water",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "9,423 播放",
+        "url": "https://www.youtube.com/shorts/kvvBeUA2fDU"
+      },
+      {
+        "title": "I Tested An \"AI Travel Agent\" On My Business Trip",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "6,024 播放",
+        "url": "https://www.youtube.com/shorts/q91oImliFYw"
       },
       {
         "title": "OpenAI's AI Took On A Million Dollar Math Problem",
         "platform": "YouTube Shorts",
         "author": "Two Minute Papers",
-        "metrics_text": "2,671 播放",
+        "metrics_text": "5,181 播放",
         "url": "https://www.youtube.com/shorts/sv32lXG0BRQ"
       }
     ]
@@ -363,7 +548,7 @@
     {
       "source": "BlenderNation",
       "bucket": "news",
-      "count": 7,
+      "count": 8,
       "ok": true,
       "error": ""
     },
@@ -377,7 +562,7 @@
     {
       "source": "Google DeepMind",
       "bucket": "news",
-      "count": 1,
+      "count": 0,
       "ok": true,
       "error": ""
     },
@@ -391,7 +576,7 @@
     {
       "source": "Hacker News",
       "bucket": "news",
-      "count": 9,
+      "count": 5,
       "ok": true,
       "error": ""
     },
@@ -405,14 +590,14 @@
     {
       "source": "IT之家 AI",
       "bucket": "news",
-      "count": 1,
+      "count": 4,
       "ok": true,
       "error": ""
     },
     {
       "source": "OpenAI News",
       "bucket": "news",
-      "count": 5,
+      "count": 2,
       "ok": true,
       "error": ""
     },
@@ -426,7 +611,7 @@
     {
       "source": "TechCrunch AI",
       "bucket": "news",
-      "count": 7,
+      "count": 3,
       "ok": true,
       "error": ""
     },
@@ -440,7 +625,7 @@
     {
       "source": "少数派 AI",
       "bucket": "news",
-      "count": 1,
+      "count": 2,
       "ok": true,
       "error": ""
     },
@@ -454,7 +639,7 @@
     {
       "source": "量子位",
       "bucket": "news",
-      "count": 4,
+      "count": 3,
       "ok": true,
       "error": ""
     },
@@ -496,7 +681,7 @@
     {
       "source": "YouTube:Fireship",
       "bucket": "video",
-      "count": 3,
+      "count": 2,
       "ok": true,
       "error": ""
     },
@@ -510,7 +695,7 @@
     {
       "source": "YouTube:Matt Wolfe",
       "bucket": "video",
-      "count": 7,
+      "count": 6,
       "ok": true,
       "error": ""
     },

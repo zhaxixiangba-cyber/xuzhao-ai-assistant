@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26 07:22:40 CST",
+    "summary": "今日最值得动手实测的是 Godot 4 的 AI 代码修复工具 unslop-godot，以及 Blender 中 Grease Pencil 角色绑定教程，分别对应游戏开发与三维",
+    "raw_total": 92,
+    "selected_total": 13,
+    "top_topic": "Godot 4 脚本报错自动修：unslop-godot 实测 AI 修复管线",
+    "file": "data/2026-12-26.json"
+  },
+  {
     "date": "2026-12-25",
     "generated_at": "2026-12-25 07:27:39 CST",
     "summary": "微软用 AI 智能体重构 Win11 照片应用前端，是智能体工程化落地的可参考案例；dbshare.town 让 SQLite 数据库一键分享，适合快速搭建数据工具原型。",

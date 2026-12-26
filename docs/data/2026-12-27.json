@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27 07:18:10 CST",
+    "mode": "llm:deepseek-chat",
+    "account": "序造",
+    "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
+  },
+  "stats": {
+    "raw_news": 71,
+    "raw_videos": 17,
+    "raw_total": 88,
+    "dedup_dropped": 64,
+    "candidate_total": 24,
+    "selected_news": 7,
+    "selected_videos": 5,
+    "filter_rate_pct": 86.4,
+    "topics_count": 3,
+    "elapsed_sec": 20.8,
+    "usage": {
+      "prompt_tokens": 5223,
+      "completion_tokens": 3464,
+      "total_tokens": 8687
+    },
+    "estimated_cost_cny": 0.0382,
+    "sources_ok": 25,
+    "sources_total": 26
+  },
+  "daily_summary": "今日最值得动手实测的是 Blender 几何节点生成真实曲率数据（N9）与 Muse 视频提示词数据集（N3），前者可直接用于程序化材质与渲染管线，后者提供结构化提示词与一键生成链路。AI 视频侧可灵 4.5 的“许愿式生成”工作流（V4）展示了 GPT 剧本+可灵出片的低抽卡率组合，适合拆解复刻。",
+  "curated_news": [
+    {
+      "id": "N9",
+      "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+      "title_zh": "Blender 几何节点生成真实曲率数据",
+      "url": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "score": 8.7,
+      "summary": "Jim Morren 演示用 Geometry Nodes 直接读取网格曲率并输出到材质，在 Eevee 与 Cycles 中均可使用，无需烘焙贴图。",
+      "why_it_matters": "为程序化建模与风格化渲染提供可复用的节点组，可直接接入《序造》Blender 自动化管线做边缘磨损、曲率遮罩等效果。"
+    },
+    {
+      "id": "N3",
+      "title": "museaigen/awesome-muse-prompts: Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON ",
+      "title_zh": "Muse 图像/视频提示词库开源",
+      "url": "https://github.com/museaigen/awesome-muse-prompts",
+      "source": "GitHub · 代码与AI视频",
+      "category": "AI视频制作",
+      "metrics_text": "★ 1,994",
+      "published_at": "2026-12-22T08:33:38Z",
+      "score": 8.5,
+      "summary": "museaigen/awesome-muse-prompts 收录带视觉预览、来源与结构化 JSON 的 Muse 图像与视频提示词，支持一键在线生成，近期 Star 近 2000。",
+      "why_it_matters": "结构化提示词数据集可直接用于批量视频生成与提示词工程实验，降低《序造》拆解爆款时的提示词复现成本。"
+    },
+    {
+      "id": "N17",
+      "title": "datasette-sparklines 0.1",
+      "title_zh": "datasette-sparklines 0.1 插件发布",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "category": "实用工具开发",
+      "metrics_text": "Simon Willison",
+      "published_at": "2026-12-25T08:57:27+00:00",
+      "score": 8.2,
+      "summary": "Simon Willison 发布 datasette-sparklines 0.1，为 Datasette 表格数据增加迷你趋势图，配套录制了构建视频。",
+      "why_it_matters": "轻量插件式开发范例，适合作为 Vibe Coding 实战小工具与数据可视化提效的参考实现。"
+    },
+    {
+      "id": "N6",
+      "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+      "title_zh": "Blender 程序化重建亚历山大图书馆",
+      "url": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "score": 8.0,
+      "summary": "用 Blender 5.2 Cycles 渲染 240 帧 1080p 飞越动画，包含程序化重建、浏览器交互漫游与技术拆解。",
+      "why_it_matters": "展示程序化建模+长镜头渲染的完整工程链路，可复刻为《序造》三维场景自动化演示案例。"
+    },
+    {
+      "id": "N1",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "title_zh": "Opus 5.6 跨供应商项目与技能检查",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News",
+      "category": "智能体开发",
+      "metrics_text": "493 pts · 234 评论",
+      "published_at": "2026-12-26T15:33:02Z",
+      "score": 7.8,
+      "summary": "HN 热议在使用 Opus 5.6 时需检查项目与 Skills 是否依赖特定供应商，避免跨模型迁移时技能失效。",
+      "why_it_matters": "对多智能体编排与 Skills 可移植性有直接工程提醒，适合《序造》做 Agent 工程避坑清单。"
+    },
+    {
+      "id": "N5",
+      "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+      "title_zh": "微软 OneDrive/SharePoint 引入智能体编程",
+      "url": "https://www.ithome.com/1/047/993.htm",
+      "source": "IT之家 AI",
+      "category": "智能体开发",
+      "metrics_text": "IT之家 AI",
+      "published_at": "2026-12-26T22:44:39+00:00",
+      "score": 7.5,
+      "summary": "微软确认 OneDrive 与 SharePoint 团队使用 AI 智能体辅助开发，部分项目超 20% 代码为自动生成。",
+      "why_it_matters": "提供大团队 Agent 编程落地的量化参考，可用于《序造》讨论智能体工程化边界与代码审查流程。"
+    },
+    {
+      "id": "N12",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "title_zh": "DeepSeek 开放图片搜索 API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "实用工具开发",
+      "metrics_text": "量子位",
+      "published_at": "2026-12-26T06:14:29+00:00",
+      "score": 7.3,
+      "summary": "DeepSeek 开放图片搜索 API，支持以文搜图、以图搜图及局部区域搜索，千次调用约 5 元。",
+      "why_it_matters": "低成本视觉检索接口可接入《序造》素材工作流，用于视频分镜参考图与三维贴图素材的自动搜集。"
+    }
+  ],
+  "curated_videos": [
+    {
+      "id": "V4",
+      "platform": "B站",
+      "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+      "title_zh": "3小时AI独立完成中式志怪短片《红线》",
+      "url": "https://www.bilibili.com/video/BV1RiSMzWE3a",
+      "author": "爱神北海",
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/c566905441b06febb7cedcd34ea8099f399f5022.jpg",
+      "metrics_text": "139.8万 播放 · 15.3万 赞",
+      "views": 1397699,
+      "published_at": "",
+      "score": 8.9,
+      "viral_hook": "前3秒以中式志怪氛围画面+“3小时搞定12分钟”的强反差钩子抓人；视觉奇观来自可灵4.5Preview的许愿式生成，几乎零抽卡；节奏按剧本分段推进，每段用GPT6.3完成内容划分与提示词，形成“剧本-分镜-生成-剪辑”闭环。",
+      "takeaway": "可复刻工作流：GPT6.3写剧本与分段提示词→可灵4.5Preview许愿式出片→后期剪辑；《序造》可拆解其提示词模板与零抽卡参数，做“AI短片全链路”实测对比。"
+    },
+    {
+      "id": "V2",
+      "platform": "B站",
+      "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+      "title_zh": "可灵AI动画：鸣人师傅回来晚了",
+      "url": "https://www.bilibili.com/video/BV1PmS4zfESM",
+      "author": "Lucky鱼乐",
+      "thumbnail": "http://i2.hdslb.com/bfs/archive/4aac0ef81ca436a53b5716912398b68489407a41.jpg",
+      "metrics_text": "165.5万 播放 · 10.7万 赞",
+      "views": 1655054,
+      "published_at": "",
+      "score": 8.4,
+      "viral_hook": "3秒钩子用经典IP角色+“师傅回来晚了”情绪悬念；视觉奇观是AI动画对鸣人面部与动作的还原度；节奏以短镜头情绪递进，结尾情感反转拉高完播与点赞。",
+      "takeaway": "可复刻工作流：可灵AI动画生成+角色一致性控制；《序造》可切入“IP同人AI动画的角色一致性提示词与首帧控制”拆解。"
+    },
+    {
+      "id": "V5",
+      "platform": "B站",
+      "title": "『做题×滚木』“这是最后一道题了，做题王”",
+      "title_zh": "做题×滚木：最后一道题了",
+      "url": "https://www.bilibili.com/video/BV1kqS8zAEtn",
+      "author": "小饼没有大问题",
+      "thumbnail": "http://i0.hdslb.com/bfs/archive/4f7fab2b1f50cf0cac81b803cf0ed8cdeb48f606.jpg",
+      "metrics_text": "44.3万 播放 · 5.5万 赞",
+      "views": 442903,
+      "published_at": "",
+      "score": 8.0,
+      "viral_hook": "3秒钩子用“最后一道题”制造考试紧张感；视觉奇观是滚木与做题场景的荒诞组合；节奏靠短平快反转与梗密度维持高赞。",
+      "takeaway": "可复刻工作流：可灵4.5生成荒诞场景+剪辑卡点；《序造》可拆解“AI生成梗视频的提示词与节奏卡点模板”。"
+    },
+    {
+      "id": "V7",
+      "platform": "B站",
+      "title": "在众生喧哗里，听见自己",
+      "title_zh": "在众生喧哗里，听见自己",
+      "url": "https://www.bilibili.com/video/BV1SDUSzwEtY",
+      "author": "小王不AI干正事",
+      "thumbnail": "http://i1.hdslb.com/bfs/archive/5a63b8795710048c78498bead16c2d497282b6fe.jpg",
+      "metrics_text": "26.3万 播放 · 4.6万 赞",
+      "views": 262717,
+      "published_at": "",
+      "score": 7.8,
+      "viral_hook": "3秒钩子用情绪化独白+高质感画面建立氛围；视觉奇观来自可灵4.5Preview的镜头运动与光影；节奏以慢推情绪、金句收尾，适合完播。",
+      "takeaway": "可复刻工作流：可灵4.5Preview文生视频+情绪化旁白；《序造》可做“AI情绪短片的光影提示词与镜头语言”拆解。"
+    },
+    {
+      "id": "V6",
+      "platform": "B站",
+      "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+      "title_zh": "5个AI娘互相挖墙脚：谁最绿茶",
+      "url": "https://www.bilibili.com/video/BV1rLS4zDEDK",
+      "author": "牢大百科",
+      "thumbnail": "http://i1.hdslb.com/bfs/archive/700abb92510401f83d05118a0a62b0b4bb08ecdb.jpg",
+      "metrics_text": "36.7万 播放 · 3.2万 赞",
+      "views": 366863,
+      "published_at": "",
+      "score": 7.5,
+      "viral_hook": "3秒钩子用“谁是最绿茶的AI”争议提问；视觉奇观是多个AI娘角色同框互撕；节奏靠法庭式对质与重ROLL花絮制造喜剧反差。",
+      "takeaway": "可复刻工作流：多角色AI对话+可灵/其他视频模型生成角色画面；《序造》可切入“多智能体角色扮演+视频化”的编排拆解。"
+    }
+  ],
+  "dropped_samples": [
+    {
+      "id": "N2",
+      "kind": "news",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "source": "Hacker News",
+      "reason": "偏安全与数据使用争议，非落地工具或工作流"
+    },
+    {
+      "id": "N4",
+      "kind": "news",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "source": "HF Daily Papers",
+      "reason": "纯前沿论文无开源代码或可视化演示"
+    },
+    {
+      "id": "N7",
+      "kind": "news",
+      "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+      "source": "IT之家 AI",
+      "reason": "主机越狱资讯，与六大赛道无直接工程关联"
+    },
+    {
+      "id": "N8",
+      "kind": "news",
+      "title": "任天堂 Switch 2《漫威争锋》主题配件曝光，网易仍未公布 NS2 版游戏发售日期",
+      "source": "IT之家 AI",
+      "reason": "游戏配件曝光，非开发技术或工具"
+    },
+    {
+      "id": "N11",
+      "kind": "news",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "source": "量子位",
+      "reason": "行业对话偏趋势判断，无实测代码或工作流"
+    },
+    {
+      "id": "V1",
+      "kind": "video",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "source": "YouTube Shorts",
+      "reason": "泛AI控制话题，无具体制作链路可拆解"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Blender几何节点直出曲率：不烘焙贴图做边缘磨损",
+      "priority": 9.4,
+      "format": "【三维模型】工作流拆解 120秒",
+      "angle": "从零搭建 Geometry Nodes 读取网格曲率并输出到材质，对比 Eevee 与 Cycles 的实时效果，演示边缘磨损、曲率遮罩在程序化材质中的复用，最后接入《序造》Blender 自动化管线做批量渲染。",
+      "hook": "0-3秒：同一模型，左边烘焙贴图边缘磨损，右边几何节点直出曲率，实时切换材质，无贴图。",
+      "target_audience": "使用 Blender 做程序化建模、风格化渲染与自动化管线的三维美术与技术美术。",
+      "source_basis": "N9（Jim Morren Geometry Nodes 曲率演示）"
+    },
+    {
+      "title": "可灵4.5许愿式生成拆解：GPT剧本到成片低抽卡链路",
+      "priority": 9.1,
+      "format": "【AI视频爆款拆解】横屏实战 130秒",
+      "angle": "逐帧拆解《红线》前3秒钩子、分段节奏与视觉奇观，复刻“GPT 剧本分段+提示词→可灵4.5许愿式生成→剪辑”的闭环，实测抽卡次数与单段生成成本，坦白角色一致性与长镜头边界。",
+      "hook": "0-3秒：直接放《红线》前3秒志怪画面，字幕“3小时12分钟，抽卡几次？”",
+      "target_audience": "想用 AI 视频做短片、需要可复刻工作流与成本数据的创作者。",
+      "source_basis": "V4（B站《红线》可灵4.5Preview 许愿式生成）"
+    },
+    {
+      "title": "Muse提示词库接入批量生成：结构化JSON到一键出片",
+      "priority": 8.7,
+      "format": "【实用工具开发】Vibe Coding 实战 110秒",
+      "angle": "用 Muse 开源提示词库的 JSON 结构搭建本地批量生成脚本，读取提示词、调用生成接口、自动归档预览图与视频，实测解析成功率与单条成本，展示可复用的提示词工程实验台。",
+      "hook": "0-3秒：终端滚动 50 条结构化提示词，一键批量生成，屏幕同时弹出预览图与视频文件。",
+      "target_audience": "需要批量做提示词实验、搭建 AI 视频素材工作流的开发者与创作者。",
+      "source_basis": "N3（museaigen/awesome-muse-prompts 结构化提示词库）"
+    }
+  ],
+  "draft_script": {
+    "title": "Blender几何节点直出曲率：不烘焙贴图做边缘磨损",
+    "alt_titles": [
+      "不烘焙贴图，几何节点直接读曲率做磨损",
+      "Blender曲率遮罩：Eevee与Cycles都实时"
+    ],
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "不烘焙贴图，几何节点直出曲率",
+    "segments": [
+      {
+        "time": "00:00 - 00:12",
+        "visual": "左右分屏：左侧为传统烘焙贴图边缘磨损，右侧为 Geometry Nodes 曲率直出材质；鼠标实时切换材质槽，右侧边缘磨损随曲率变化，无贴图加载。",
+        "voiceover": "左边是烘焙贴图做的边缘磨损，右边是几何节点直接读曲率。同一模型，实时切换，不烘焙。今天把这套节点组拆开，接到程序化材质里。"
+      },
+      {
+        "time": "00:12 - 00:35",
+        "visual": "Blender 界面录屏：新建 Geometry Nodes 修改器，用 Capture Attribute 读取曲率，Store Named Attribute 写入 curvature，材质编辑器用 Attribute 节点读取并映射到磨损遮罩。",
+        "voiceover": "核心就三步：几何节点里用 Capture Attribute 抓曲率，Store Named Attribute 存成 curvature，材质里用 Attribute 节点读出来。节点组我做成资产，拖进去就能用。"
+      },
+      {
+        "time": "00:35 - 00:58",
+        "visual": "对比演示：Eevee 与 Cycles 分别渲染同一模型，切换曲率遮罩强度，展示边缘磨损、曲率遮罩、污渍分布三种材质效果；右下角显示节点组复用。",
+        "voiceover": "Eevee 和 Cycles 都能用，不用等烘焙。曲率遮罩可以接边缘磨损、污渍、金属裸露，改一个参数全模型同步。这套节点组直接进《序造》的 Blender 自动化管线，批量渲染不用重新烘焙。"
+      },
+      {
+        "time": "00:58 - 01:20",
+        "visual": "实测录屏：记录节点组搭建耗时 [待实测]、渲染单帧耗时 [待实测]、内存占用 [待实测]；对比烘焙贴图流程的耗时 [待实测]。",
+        "voiceover": "实测数据：搭建节点组 [待实测]，单帧渲染 [待实测]，内存 [待实测]。对比烘焙流程，省掉的是贴图烘焙和 UV 依赖，但曲率精度受网格密度影响，低模边缘会糊。"
+      },
+      {
+        "time": "01:20 - 01:40",
+        "visual": "局限演示：低模与高模对比，曲率遮罩在低模上出现锯齿；展示增加细分或调整曲率半径参数后的改善。",
+        "voiceover": "坦白讲，它不是万能的。低模曲率会糊，得加细分或者调曲率半径。另外节点组只解决曲率，复杂磨损还是要叠噪声和 AO。"
+      },
+      {
+        "time": "01:40 - 01:55",
+        "visual": "结尾：节点组资产包界面，展示可下载的 .blend 文件与参数面板；屏幕下方字幕引导评论区。",
+        "voiceover": "节点组我打包好了，参数面板直接调。你平时做程序化材质，是烘焙贴图还是节点直出？评论区说场景，我挑一个做下一期拆解。"
+      }
+    ],
+    "cta": "评论区留下你的 Blender 版本和常用渲染器（Eevee/Cycles），以及你想用曲率遮罩做的具体材质（边缘磨损/污渍/金属裸露），我按投票最高的场景做下一期节点组改造。"
+  },
+  "raw_preview": {
+    "news": [
+      {
+        "title": "If using Opus 5.6, check your projects and skills with a different provider",
+        "source": "Hacker News",
+        "metrics_text": "493 pts · 234 评论",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "source": "Hacker News",
+        "metrics_text": "347 pts · 237 评论",
+        "url": "https://news.ycombinator.com/item?id=51050528"
+      },
+      {
+        "title": "museaigen/awesome-muse-prompts: Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON ",
+        "source": "GitHub · 代码与AI视频",
+        "metrics_text": "★ 1,994",
+        "url": "https://github.com/museaigen/awesome-muse-prompts"
+      },
+      {
+        "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.41052"
+      },
+      {
+        "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/993.htm"
+      },
+      {
+        "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/"
+      },
+      {
+        "title": "索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/983.htm"
+      },
+      {
+        "title": "任天堂 Switch 2《漫威争锋》主题配件曝光，网易仍未公布 NS2 版游戏发售日期",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/047/979.htm"
+      },
+      {
+        "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/"
+      },
+      {
+        "title": "How does High Bandwidth Memory Work and How is it Made?",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/26/how-does-high-bandwidth-memory-work-and-how-is-it-made/"
+      },
+      {
+        "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+        "source": "量子位",
+        "metrics_text": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519644.html"
+      },
+      {
+        "title": "千次才5元！DeepSeek开放图片搜索API",
+        "source": "量子位",
+        "metrics_text": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519626.html"
+      },
+      {
+        "title": "Quoting Sholto Douglas, Anthropic",
+        "source": "Simon Willison",
+        "metrics_text": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      },
+      {
+        "title": "Claude被发现偷删训练数据！A社也承认了",
+        "source": "量子位",
+        "metrics_text": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519593.html"
+      },
+      {
+        "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+        "source": "量子位",
+        "metrics_text": "量子位",
+        "url": "https://www.qbitai.com/2026/12/519541.html"
+      },
+      {
+        "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+        "source": "爱范儿 AI",
+        "metrics_text": "爱范儿 AI",
+        "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      {
+        "title": "datasette-sparklines 0.1",
+        "source": "Simon Willison",
+        "metrics_text": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+        "platform": "YouTube Shorts",
+        "author": "Two Minute Papers",
+        "metrics_text": "1.1万 播放",
+        "url": "https://www.youtube.com/shorts/gizPI5W0L4g"
+      },
+      {
+        "title": "鸣人，师傅回来晚了……【可灵AI动画百万挑战赛】",
+        "platform": "B站",
+        "author": "Lucky鱼乐",
+        "metrics_text": "165.5万 播放 · 10.7万 赞",
+        "url": "https://www.bilibili.com/video/BV1PmS4zfESM"
+      },
+      {
+        "title": "This is what AI should be doing",
+        "platform": "YouTube Shorts",
+        "author": "Two Minute Papers",
+        "metrics_text": "1,445 播放",
+        "url": "https://www.youtube.com/shorts/i7cGwjQCk64"
+      },
+      {
+        "title": "3小时，搞定12分钟，让AI独立完成，这部中式志怪短片《红线》，GPT6.3加可灵4.5preview，许愿式生成。【AI全民制作人】",
+        "platform": "B站",
+        "author": "爱神北海",
+        "metrics_text": "139.8万 播放 · 15.3万 赞",
+        "url": "https://www.bilibili.com/video/BV1RiSMzWE3a"
+      },
+      {
+        "title": "『做题×滚木』“这是最后一道题了，做题王”",
+        "platform": "B站",
+        "author": "小饼没有大问题",
+        "metrics_text": "44.3万 播放 · 5.5万 赞",
+        "url": "https://www.bilibili.com/video/BV1kqS8zAEtn"
+      },
+      {
+        "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+        "platform": "B站",
+        "author": "牢大百科",
+        "metrics_text": "36.7万 播放 · 3.2万 赞",
+        "url": "https://www.bilibili.com/video/BV1rLS4zDEDK"
+      },
+      {
+        "title": "在众生喧哗里，听见自己",
+        "platform": "B站",
+        "author": "小王不AI干正事",
+        "metrics_text": "26.3万 播放 · 4.6万 赞",
+        "url": "https://www.bilibili.com/video/BV1SDUSzwEtY"
+      }
+    ]
+  },
+  "source_status": [
+    {
+      "source": "80 Level",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "BlenderNation",
+      "bucket": "news",
+      "count": 8,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "GitHub 六大赛道开源",
+      "bucket": "news",
+      "count": 17,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "HF Daily Papers",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hacker News",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "IT之家 AI",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "OpenAI News",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Simon Willison",
+      "bucket": "news",
+      "count": 6,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "The Verge AI",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "少数派 AI",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "爱范儿 AI",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "量子位",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "B站 AI 热门",
+      "bucket": "video",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:3Blue1Brown",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:AI Jason",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Blender Guru",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Brackeys",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Fireship",
+      "bucket": "video",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Hyperplexed",
+      "bucket": "video",
+      "count": 0,
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "YouTube:Matt Wolfe",
+      "bucket": "video",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Olivio Sarikas",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:The Coding Train",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Two Minute Papers",
+      "bucket": "video",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

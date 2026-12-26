@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27 07:18:10 CST",
+    "summary": "今日最值得动手实测的是 Blender 几何节点生成真实曲率数据（N9）与 Muse 视频提示词数据集（N3），前者可直接用于程序化材质与渲染管线，后者提供结构化提示词与一键生成链",
+    "raw_total": 88,
+    "selected_total": 12,
+    "top_topic": "Blender几何节点直出曲率：不烘焙贴图做边缘磨损",
+    "file": "data/2026-12-27.json"
+  },
+  {
     "date": "2026-12-26",
     "generated_at": "2026-12-26 07:22:40 CST",
     "summary": "今日最值得动手实测的是 Godot 4 的 AI 代码修复工具 unslop-godot，以及 Blender 中 Grease Pencil 角色绑定教程，分别对应游戏开发与三维",

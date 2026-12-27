@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28 07:19:20 CST",
+    "summary": "今日最值得动手的是用 NB3 Agent Skill 零绘画基础生成像素游戏角色，以及用 Blood 单文件无头浏览器把 Playwright/MCP 自动化塞进一个脚本。三维侧 ",
+    "raw_total": 78,
+    "selected_total": 12,
+    "top_topic": "NB3像素角色Skill实测：零手绘批量产出游戏资产",
+    "file": "data/2026-12-28.json"
+  },
+  {
     "date": "2026-12-27",
     "generated_at": "2026-12-27 07:18:10 CST",
     "summary": "今日最值得动手实测的是 Blender 几何节点生成真实曲率数据（N9）与 Muse 视频提示词数据集（N3），前者可直接用于程序化材质与渲染管线，后者提供结构化提示词与一键生成链",

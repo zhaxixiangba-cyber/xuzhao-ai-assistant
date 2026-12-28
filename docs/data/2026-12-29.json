@@ -1,0 +1,629 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29 07:28:59 CST",
+    "mode": "llm:deepseek-chat",
+    "account": "序造",
+    "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
+  },
+  "stats": {
+    "raw_news": 68,
+    "raw_videos": 14,
+    "raw_total": 82,
+    "dedup_dropped": 44,
+    "candidate_total": 38,
+    "selected_news": 8,
+    "selected_videos": 3,
+    "filter_rate_pct": 86.6,
+    "topics_count": 3,
+    "elapsed_sec": 18.4,
+    "usage": {
+      "prompt_tokens": 5611,
+      "completion_tokens": 3018,
+      "total_tokens": 8629
+    },
+    "estimated_cost_cny": 0.0354,
+    "sources_ok": 25,
+    "sources_total": 26
+  },
+  "daily_summary": "今日最值得动手实测的是 Three.js 黏土动画（N3）与 Claude Opus 5.6 视频生成实测（N28），前者提供代码驱动视觉的完整可复刻路径，后者展示 AI 视频制作中“AI 味”控制的具体操作。",
+  "curated_news": [
+    {
+      "id": "N3",
+      "title": "Claymation with Three.js",
+      "title_zh": "Three.js 黏土动画：代码生成视觉新玩法",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "category": "代码视频",
+      "metrics_text": "532 pts · 95 评论",
+      "published_at": "2026-12-28T16:52:49Z",
+      "score": 9.2,
+      "summary": "HN 热议项目用 Three.js 实现黏土动画风格渲染，包含材质、光照与动画循环的完整代码示例。",
+      "why_it_matters": "可直接复刻为代码视频制作模板，用于科普短片或创意视觉的快速原型。"
+    },
+    {
+      "id": "N28",
+      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "title_zh": "实测 Claude Opus 5.6 生成“AI 味”视频",
+      "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿 AI",
+      "category": "AI视频制作",
+      "metrics_text": "爱范儿 AI",
+      "published_at": "2026-12-28T11:50:33+00:00",
+      "score": 8.9,
+      "summary": "爱范儿用 Claude Opus 5.6 生成一条刻意强化“AI 味”的短视频，展示提示词与生成链路。",
+      "why_it_matters": "提供 AI 视频制作中风格控制与爆款钩子设计的实测参考，可拆解其提示词结构。"
+    },
+    {
+      "id": "N11",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "title_zh": "BenchSage：从自然语言构建可执行 Agent 基准",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "source": "HF Daily Papers",
+      "category": "智能体开发",
+      "metrics_text": "▲ 3 upvotes",
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "score": 8.7,
+      "summary": "论文提出从纯语言请求自动生成可执行 Agent 评测环境的方法，降低手工构建成本。",
+      "why_it_matters": "为智能体开发提供可复用的评测框架，适合工程化验证多智能体工作流。"
+    },
+    {
+      "id": "N31",
+      "title": "The 1 Idea That Makes Blender Simulation Zones Click",
+      "title_zh": "Blender 几何节点模拟区教程：一个概念讲透",
+      "url": "https://www.blendernation.com/2026/12/28/the-1-idea-that-makes-blender-simulation-zones-click/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-28T08:00:00+00:00",
+      "score": 8.5,
+      "summary": "Richard Yot 用短教程拆解 Blender 几何节点中 Simulation Zones 的核心逻辑与用法。",
+      "why_it_matters": "可直接用于 Blender Python 自动化建模与程序化动画管线，提升三维内容生产效率。"
+    },
+    {
+      "id": "N20",
+      "title": "This Fan Project Finally Lets You Play the Original Final Fantasy VI in HD-2D",
+      "title_zh": "粉丝项目让《最终幻想6》HD-2D 化",
+      "url": "https://80.lv/articles/this-fan-project-finally-lets-you-play-the-original-final-fantasy-vi-in-hd-2d/",
+      "source": "80 Level",
+      "category": "游戏开发",
+      "metrics_text": "80 Level",
+      "published_at": "2026-12-28T19:43:00+00:00",
+      "score": 8.3,
+      "summary": "非官方 PC 播放器在原始 SNES 游戏上叠加新渲染器，将场景重建为 HD-2D 风格 3D 立体模型。",
+      "why_it_matters": "展示经典游戏视觉重制的技术路径，可借鉴到独立游戏原型与技术美术管线。"
+    },
+    {
+      "id": "N30",
+      "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+      "title_zh": "强烈推荐开启 ChatGPT 这个功能，提前感受 AGI",
+      "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿 AI",
+      "category": "实用工具开发",
+      "metrics_text": "爱范儿 AI",
+      "published_at": "2026-12-28T08:18:22+00:00",
+      "score": 8.0,
+      "summary": "爱范儿实测 ChatGPT 某项个性化功能，展示其理解用户偏好并主动适配的交互体验。",
+      "why_it_matters": "为 Vibe Coding 实战软件提供 AI 助手集成与用户体验设计参考。"
+    },
+    {
+      "id": "N24",
+      "title": "Dandelion animation",
+      "title_zh": "蒲公英种子物理动画：十秒飞行模拟",
+      "url": "https://www.blendernation.com/2026/12/28/dandelion-animation/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "score": 7.8,
+      "summary": "Nacho Herranz 基于真实物理模拟制作蒲公英种子十秒飞行动画，展示 Blender 物理与渲染流程。",
+      "why_it_matters": "可作为三维模型与程序化动画的参考案例，用于自然现象可视化短片。"
+    },
+    {
+      "id": "N27",
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "title_zh": "腾讯混元发布物理世界智能体 Hypa",
+      "url": "https://www.ithome.com/1/048/787.htm",
+      "source": "IT之家 AI",
+      "category": "智能体开发",
+      "metrics_text": "IT之家 AI",
+      "published_at": "2026-12-28T14:47:01+00:00",
+      "score": 7.6,
+      "summary": "基于 Hy4 基座训练 Hy4-Hypa 模型，将通用 AI 智能体从数字世界拓展至机器人操作。",
+      "why_it_matters": "展示智能体在物理世界落地的工程思路，对多智能体编排与自动化工作流有启发。"
+    }
+  ],
+  "curated_videos": [
+    {
+      "id": "V2",
+      "platform": "B站",
+      "title": "简单！ 爆款 桌面短片，一个 AI 就能做出来！",
+      "title_zh": "一个 AI 做出爆款桌面短片",
+      "url": "https://www.bilibili.com/video/BV18iSLzqEcK",
+      "author": "痕继痕迹",
+      "thumbnail": "https://i0.hdslb.com/bfs/archive/54418b758cb0b767832a193d25883e817a02b7d7.jpg",
+      "metrics_text": "22.3万 播放 · 1.9万 赞 · 149 弹幕",
+      "views": 223233,
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "score": 9.0,
+      "viral_hook": "前 3 秒直接展示高代入感桌面场景，用“简单！一个 AI 就能做”制造低门槛反差；节奏上先给成品再拆步骤，弹幕密集互动强化爆款感。",
+      "takeaway": "可复刻工作流：WorkBuddy 收集资料 + TapNow 生成素材 + 腾讯音乐搭子配乐；《序造》可切入“AI 视频制作全链路拆解”，突出提示词与素材拼接技巧。"
+    },
+    {
+      "id": "V3",
+      "platform": "YouTube",
+      "title": "A Little AI News, a Lot of Vibe Coding",
+      "title_zh": "AI 新闻与 Vibe Coding 实战",
+      "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i3.ytimg.com/vi/bEwEaXOyqTw/hqdefault.jpg",
+      "metrics_text": "2,795 播放",
+      "views": 2795,
+      "published_at": "2026-12-28T21:29:54+00:00",
+      "score": 8.5,
+      "viral_hook": "以“少量 AI 新闻 + 大量 Vibe Coding”为标题制造预期反差，前 3 秒快速切入代码演示画面，节奏紧凑，用实际编码过程吸引开发者。",
+      "takeaway": "可复刻工作流：用 Cursor/Claude Code 进行 Vibe Coding 实战；《序造》可做“代码视频制作”专题，展示如何用 Remotion 或 Manim 将编码过程可视化。"
+    },
+    {
+      "id": "V1",
+      "platform": "YouTube Shorts",
+      "title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+      "title_zh": "最强 ChatGPT 6.3 Astra 提示词",
+      "url": "https://www.youtube.com/shorts/KlnjMNbRzaQ",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i4.ytimg.com/vi/KlnjMNbRzaQ/hqdefault.jpg",
+      "metrics_text": "8,434 播放",
+      "views": 8434,
+      "published_at": "2026-12-28T15:16:20+00:00",
+      "score": 7.8,
+      "viral_hook": "标题用“最强”+版本号制造权威感，前 3 秒直接列出提示词模板，视觉上以文字卡片快速切换，节奏快、信息密度高。",
+      "takeaway": "可复刻工作流：整理提示词库并配合屏幕录制；《序造》可切入“AI 视频制作中的提示词工程”，拆解如何用提示词控制生成风格。"
+    }
+  ],
+  "dropped_samples": [
+    {
+      "id": "N6",
+      "kind": "news",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "Hacker News",
+      "reason": "大厂安全争议与木马指控，非落地工具或代码演示"
+    },
+    {
+      "id": "N2",
+      "kind": "news",
+      "title": "Time to DeClaude",
+      "source": "Hacker News",
+      "reason": "开发者情绪化讨论，无具体技术方案或可复现工作流"
+    },
+    {
+      "id": "N32",
+      "kind": "news",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "source": "量子位",
+      "reason": "政策与安全护栏口水战，不符合六大赛道"
+    },
+    {
+      "id": "N18",
+      "kind": "news",
+      "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+      "source": "IT之家 AI",
+      "reason": "大厂产品整合八卦，无实测代码或制作链路"
+    },
+    {
+      "id": "N35",
+      "kind": "news",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "source": "量子位",
+      "reason": "科研猜想与药企动态，与六大赛道无关"
+    },
+    {
+      "id": "N8",
+      "kind": "news",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "source": "HF Daily Papers",
+      "reason": "纯学术论文，无开源代码或可视化演示"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Three.js 黏土动画：代码生成视觉的完整复刻路径",
+      "priority": 9.4,
+      "format": "【代码视频】横屏实战 110秒",
+      "angle": "从零搭建 Three.js 黏土动画场景：自定义材质（噪声扰动法线模拟手捏质感）、三点布光、动画循环与后期处理，最终输出可复用的代码模板，并对比不同参数下的渲染耗时与视觉差异。",
+      "hook": "0-3 秒：画面直接展示黏土质感的 3D 角色在呼吸、眨眼，字幕“纯代码生成，无任何建模软件”。",
+      "target_audience": "需要快速制作科普短片、创意视觉原型的代码视频创作者与前端开发者。",
+      "source_basis": "N3（Three.js 黏土动画）"
+    },
+    {
+      "title": "实测 Claude Opus 5.6 生成“AI 味”视频：提示词与链路拆解",
+      "priority": 9.1,
+      "format": "【AI视频爆款拆解】横屏拆解 120秒",
+      "angle": "复刻爱范儿用 Claude Opus 5.6 生成刻意强化“AI 味”的短视频，逐帧拆解其提示词结构（风格词、镜头运动、节奏指令），并对比开启/关闭“AI 味”关键词的生成结果，给出可复用的提示词模板与成本估算。",
+      "hook": "0-3 秒：播放原视频片段，字幕“这条视频的‘AI 味’是故意设计的，拆开提示词看结构”。",
+      "target_audience": "AI 视频创作者、提示词工程师、需要控制生成风格的内容团队。",
+      "source_basis": "N28（Claude Opus 5.6 生成“AI 味”视频）"
+    },
+    {
+      "title": "BenchSage 实测：从自然语言自动构建 Agent 评测环境",
+      "priority": 8.7,
+      "format": "【智能体开发】横屏实战 130秒",
+      "angle": "用 BenchSage 论文方法，从一句自然语言请求自动生成可执行的 Agent 评测环境，演示环境搭建、任务注入、结果验证全流程，并对比手工构建与自动构建的耗时与覆盖率。",
+      "hook": "0-3 秒：屏幕快速切换多个自动生成的评测环境界面，字幕“一句话，生成一套 Agent 评测环境”。",
+      "target_audience": "智能体开发者、AI 工程化团队、需要自动化评测工作流的研究者。",
+      "source_basis": "N11（BenchSage）"
+    }
+  ],
+  "draft_script": {
+    "title": "Three.js 黏土动画：代码生成视觉的完整复刻路径",
+    "alt_titles": [
+      "不用建模软件，纯代码做黏土动画",
+      "Three.js 黏土材质与动画循环实战"
+    ],
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "纯代码生成黏土动画",
+    "segments": [
+      {
+        "time": "00:00 - 00:12",
+        "visual": "全屏展示最终渲染的黏土风格 3D 角色动画（呼吸、眨眼、轻微摇摆），右下角小窗显示代码编辑器滚动。",
+        "voiceover": "这个黏土质感的角色，没有用任何建模软件，全部由 Three.js 代码生成。今天拆解它的材质、光照和动画循环，给你一套可直接复用的模板。"
+      },
+      {
+        "time": "00:12 - 00:35",
+        "visual": "代码编辑器特写：展示自定义 ShaderMaterial 的顶点着色器与片元着色器片段，重点高亮噪声函数扰动法线的部分；右侧分屏显示应用材质前后的模型对比。",
+        "voiceover": "黏土感的核心在材质。我们用 ShaderMaterial 在片元着色器里叠加一层三维噪声，扰动法线方向，模拟手捏的不规则表面。同时降低高光强度，增加漫反射的柔和过渡。"
+      },
+      {
+        "time": "00:35 - 00:55",
+        "visual": "场景编辑器界面：展示三点布光（主光、补光、轮廓光）的参数面板，实时调整强度与色温；画面同步显示角色受光变化。",
+        "voiceover": "光照用经典三点布光：主光从右上方打，补光在左侧降低阴影硬度，轮廓光勾出边缘。色温偏暖，强度控制在 [待实测] 左右，避免过曝。"
+      },
+      {
+        "time": "00:55 - 01:15",
+        "visual": "动画循环代码片段：展示 requestAnimationFrame 中更新角色骨骼旋转与呼吸缩放；时间轴面板显示关键帧曲线。",
+        "voiceover": "动画循环用 requestAnimationFrame 驱动，呼吸用正弦函数缩放胸腔骨骼，眨眼每 [待实测] 秒触发一次。所有运动幅度都做了缓动处理，避免机械感。"
+      },
+      {
+        "time": "01:15 - 01:35",
+        "visual": "性能面板截图：显示不同噪声精度下的帧率与渲染耗时；对比开启/关闭后期处理（如轻微胶片颗粒）的效果。",
+        "voiceover": "实测在 [待实测] 分辨率下，噪声精度设为 [待实测] 时帧率稳定在 [待实测] fps。开启后期处理会增加约 [待实测] 毫秒耗时，但颗粒感能进一步强化黏土质感。"
+      },
+      {
+        "time": "01:35 - 01:50",
+        "visual": "代码仓库页面展示，高亮 README 中的快速开始命令；画面切回最终动画循环播放。",
+        "voiceover": "这套模板已经开源，包含材质、光照、动画循环和后期处理。局限是复杂角色需要手动绑定骨骼，纯代码生成只适合简单几何体。如果你有具体的视觉需求，评论区告诉我场景类型，我挑几个做下一期。"
+      }
+    ],
+    "cta": "评论区留下你想用代码生成的视觉场景（比如科普短片、产品演示、抽象动画），点赞最高的三个，我下期直接出可运行的代码模板。"
+  },
+  "raw_preview": {
+    "news": [
+      {
+        "title": "Check if Claude's trojan ran on your device",
+        "source": "Hacker News",
+        "metrics_text": "455 pts · 150 评论",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      },
+      {
+        "title": "Time to DeClaude",
+        "source": "Hacker News",
+        "metrics_text": "807 pts · 164 评论",
+        "url": "https://de-claude.net/"
+      },
+      {
+        "title": "Claymation with Three.js",
+        "source": "Hacker News",
+        "metrics_text": "532 pts · 95 评论",
+        "url": "https://github.com/fournarin/claymation"
+      },
+      {
+        "title": "SomebodyGPT – Humans Replace AI",
+        "source": "Hacker News",
+        "metrics_text": "372 pts · 175 评论",
+        "url": "https://somebodygpt.com/"
+      },
+      {
+        "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "source": "Hacker News",
+        "metrics_text": "335 pts · 107 评论",
+        "url": "https://news.ycombinator.com/item?id=51080871"
+      },
+      {
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "source": "Hacker News",
+        "metrics_text": "2815 pts · 746 评论",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+      },
+      {
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "source": "Hacker News",
+        "metrics_text": "585 pts · 422 评论",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+      },
+      {
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 13 upvotes",
+        "url": "https://huggingface.co/papers/2612.27098"
+      },
+      {
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 11 upvotes",
+        "url": "https://huggingface.co/papers/2612.37545"
+      },
+      {
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 6 upvotes",
+        "url": "https://huggingface.co/papers/2612.27322"
+      },
+      {
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 3 upvotes",
+        "url": "https://huggingface.co/papers/2612.40707"
+      },
+      {
+        "title": "Motion World Models for Robot Control",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 3 upvotes",
+        "url": "https://huggingface.co/papers/2612.41448"
+      },
+      {
+        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 3 upvotes",
+        "url": "https://huggingface.co/papers/2612.32646"
+      },
+      {
+        "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.40750"
+      },
+      {
+        "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.40160"
+      },
+      {
+        "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.38166"
+      },
+      {
+        "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.40950"
+      },
+      {
+        "title": "ChatGPT 或将进一步整合 Spotify，有望在对话中支持完整歌曲播放",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/048/815.htm"
+      },
+      {
+        "title": "Fit Picky Cats Into a Messy House in This Cozy Puzzle Game",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/fit-picky-cats-into-a-messy-house-in-this-cozy-puzzle-game/"
+      },
+      {
+        "title": "This Fan Project Finally Lets You Play the Original Final Fantasy VI in HD-2D",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/this-fan-project-finally-lets-you-play-the-original-final-fantasy-vi-in-hd-2d/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "8,434 播放",
+        "url": "https://www.youtube.com/shorts/KlnjMNbRzaQ"
+      },
+      {
+        "title": "简单！ 爆款 桌面短片，一个 AI 就能做出来！",
+        "platform": "B站",
+        "author": "痕继痕迹",
+        "metrics_text": "22.3万 播放 · 1.9万 赞 · 149 弹幕",
+        "url": "https://www.bilibili.com/video/BV18iSLzqEcK"
+      },
+      {
+        "title": "A Little AI News, a Lot of Vibe Coding",
+        "platform": "YouTube",
+        "author": "Matt Wolfe",
+        "metrics_text": "2,795 播放",
+        "url": "https://www.youtube.com/watch?v=bEwEaXOyqTw"
+      }
+    ]
+  },
+  "source_status": [
+    {
+      "source": "80 Level",
+      "bucket": "news",
+      "count": 9,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "BlenderNation",
+      "bucket": "news",
+      "count": 8,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "GitHub 六大赛道开源",
+      "bucket": "news",
+      "count": 18,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "HF Daily Papers",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hacker News",
+      "bucket": "news",
+      "count": 9,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "IT之家 AI",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "OpenAI News",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Simon Willison",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "The Verge AI",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "少数派 AI",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "爱范儿 AI",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "量子位",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "B站 AI 热门",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:3Blue1Brown",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:AI Jason",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Blender Guru",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Brackeys",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Fireship",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Hyperplexed",
+      "bucket": "video",
+      "count": 0,
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "YouTube:Matt Wolfe",
+      "bucket": "video",
+      "count": 6,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Olivio Sarikas",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:The Coding Train",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Two Minute Papers",
+      "bucket": "video",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

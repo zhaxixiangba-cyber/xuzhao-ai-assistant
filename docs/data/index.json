@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29 07:28:59 CST",
+    "summary": "今日最值得动手实测的是 Three.js 黏土动画（N3）与 Claude Opus 5.6 视频生成实测（N28），前者提供代码驱动视觉的完整可复刻路径，后者展示 AI 视频制作",
+    "raw_total": 82,
+    "selected_total": 11,
+    "top_topic": "Three.js 黏土动画：代码生成视觉的完整复刻路径",
+    "file": "data/2026-12-29.json"
+  },
+  {
     "date": "2026-12-28",
     "generated_at": "2026-12-28 07:19:20 CST",
     "summary": "今日最值得动手的是用 NB3 Agent Skill 零绘画基础生成像素游戏角色，以及用 Blood 单文件无头浏览器把 Playwright/MCP 自动化塞进一个脚本。三维侧 ",

@@ -1,0 +1,585 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30 07:22:40 CST",
+    "mode": "llm:deepseek-chat",
+    "account": "序造",
+    "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
+  },
+  "stats": {
+    "raw_news": 71,
+    "raw_videos": 10,
+    "raw_total": 81,
+    "dedup_dropped": 46,
+    "candidate_total": 35,
+    "selected_news": 8,
+    "selected_videos": 1,
+    "filter_rate_pct": 88.9,
+    "topics_count": 3,
+    "elapsed_sec": 50.0,
+    "usage": {
+      "prompt_tokens": 5548,
+      "completion_tokens": 3056,
+      "total_tokens": 8604
+    },
+    "estimated_cost_cny": 0.0355,
+    "sources_ok": 24,
+    "sources_total": 26
+  },
+  "daily_summary": "今日最值得动手实测的是开源 Windows 工作室 gflow4ai，它让 Claude/Cursor 等 MCP 智能体直接调用 Google Flow 生成图像与视频；同时 Codex 开始切入 iPhone 应用开发，但苹果仍留有限制，适合做 Vibe Coding 实测。",
+  "curated_news": [
+    {
+      "id": "N5",
+      "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+      "title_zh": "gflow4ai：开源 Windows 工作室让 AI 智能体生成图像视频",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub · 代码与AI视频",
+      "category": "AI视频制作",
+      "metrics_text": "★ 2,062",
+      "published_at": "2026-12-29T10:59:01Z",
+      "score": 9.1,
+      "summary": "开源项目 gflow4ai 提供 Windows 桌面工作室，允许 Claude、ChatGPT、Cursor 或任意 MCP/REST 智能体调用 Google Flow 创建图像和视频。",
+      "why_it_matters": "可直接复刻为“智能体驱动 AI 视频生成”的本地工作流，适合《序造》做 MCP 视频自动化实测。"
+    },
+    {
+      "id": "N27",
+      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "title_zh": "Codex 颠覆 iPhone 应用开发，实测苹果仍留一手",
+      "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿 AI",
+      "category": "实用工具开发",
+      "metrics_text": "爱范儿 AI",
+      "published_at": "2026-12-29T09:15:40+00:00",
+      "score": 8.7,
+      "summary": "爱范儿实测 Codex 生成 iPhone 应用开发流程，发现苹果平台仍存在限制，但已能完成部分原型构建。",
+      "why_it_matters": "为 Vibe Coding 实战软件提供真实边界案例，可拆解“AI 写 iOS 应用”的可行链路与卡点。"
+    },
+    {
+      "id": "N26",
+      "title": "Vespa PX 150 E Engine, Taken Apart and Rebuilt",
+      "title_zh": "Blender 用 Python SDF 重建 Vespa 发动机",
+      "url": "https://www.blendernation.com/2026/12/29/vespa-px-150-e-engine-modeled-with-python-and-distance-fields/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "score": 8.5,
+      "summary": "Massimiliano B. 在 Blender 中用 Python 有符号距离场生成 Vespa PX 150 E 发动机主要零件并完成拆解重建。",
+      "why_it_matters": "展示 Blender Python 程序化建模的硬核管线，可直接复刻为三维模型自动化教程。"
+    },
+    {
+      "id": "N30",
+      "title": "Handmade Beads covers any mesh in beads",
+      "title_zh": "Handmade Beads：一键给任意网格覆盖珠子",
+      "url": "https://www.blendernation.com/2026/12/29/handmade-beads-covers-any-mesh-in-beads/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "score": 8.2,
+      "summary": "Quvix 发布免费 Blender 插件 Handmade Beads，可一键在选中网格上覆盖光泽珠子，并调节珠子大小、覆盖率和颜色。",
+      "why_it_matters": "轻量插件适合做 Blender 自动化建模与风格化材质演示，工程落地门槛低。"
+    },
+    {
+      "id": "N17",
+      "title": "Datasette video advent calendar retrospective",
+      "title_zh": "Datasette 视频 Advent 日历复盘",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "category": "代码视频",
+      "metrics_text": "Simon Willison",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "score": 8.0,
+      "summary": "Simon Willison 复盘 12 月 1 日至 25 日每天发布一条短视频，演示 Datasette 生态工具的新功能。",
+      "why_it_matters": "提供“代码工具功能短视频”的日更结构参考，适合《序造》拆解代码视频选题与节奏。"
+    },
+    {
+      "id": "N22",
+      "title": "Sculpting a Stylized Female Head in Blender",
+      "title_zh": "Blender 风格化女性头部雕刻五集教程",
+      "url": "https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "score": 7.8,
+      "summary": "Ryan King Art 发布五部分 Blender 教程系列，完整演示风格化女性头部角色雕刻流程。",
+      "why_it_matters": "可作为三维模型赛道的基础雕刻工作流素材，适合拆解角色头部建模步骤。"
+    },
+    {
+      "id": "N32",
+      "title": "Explore Endless Procedural World in This Tabletop Roguelike",
+      "title_zh": "桌面 Roguelike 的无限程序化世界",
+      "url": "https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/",
+      "source": "80 Level",
+      "category": "游戏开发",
+      "metrics_text": "80 Level",
+      "published_at": "2026-12-29T03:55:00+00:00",
+      "score": 7.6,
+      "summary": "Candletales 开发者测试时发现模块化废墟可自动连接成废弃城市，形成无限程序化世界。",
+      "why_it_matters": "展示程序化生成在独立游戏中的意外涌现效果，适合做游戏开发技术美术拆解。"
+    },
+    {
+      "id": "N24",
+      "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
+      "title_zh": "UP 主 5 天 AI 制作 103 分钟鬼灭电影",
+      "url": "https://www.ithome.com/1/049/416.htm",
+      "source": "IT之家 AI",
+      "category": "AI视频制作",
+      "metrics_text": "IT之家 AI",
+      "published_at": "2026-12-29T14:00:21+00:00",
+      "score": 7.4,
+      "summary": "UP 主 AIGC 焦千夜用 AI 在 5 天内制作 103 分钟《鬼灭之刃》粉丝电影，播放量数百万后因版权在 YouTube/X 下架。",
+      "why_it_matters": "可作为 AI 长视频制作链路与版权风险的案例拆解，但需聚焦制作流程而非版权口水战。"
+    }
+  ],
+  "curated_videos": [
+    {
+      "id": "V1",
+      "platform": "YouTube Shorts",
+      "title": "Why I have mixed feelings about Anthropic...",
+      "title_zh": "Matt Wolfe 对 Anthropic 的复杂感受",
+      "url": "https://www.youtube.com/shorts/JvNhxEwfWo4",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i3.ytimg.com/vi/JvNhxEwfWo4/hqdefault.jpg",
+      "metrics_text": "5,877 播放",
+      "views": 5877,
+      "published_at": "2026-12-29T19:04:50+00:00",
+      "score": 7.2,
+      "viral_hook": "3 秒内以“mixed feelings about Anthropic”制造情绪反差，配合新闻快剪与个人观点输出，节奏紧凑，靠争议性话题拉停留。",
+      "takeaway": "可复刻为“AI 工具新闻快评”模板：用即梦/可灵生成新闻配图，ComfyUI 做统一视觉包装，但《序造》应把切入点换成可实测工具演示而非情绪评论。"
+    }
+  ],
+  "dropped_samples": [
+    {
+      "id": "N1",
+      "kind": "news",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "source": "Hacker News",
+      "reason": "Claude 法律风险吐槽，偏安全争议非落地工具"
+    },
+    {
+      "id": "N2",
+      "kind": "news",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "Hacker News",
+      "reason": "设备扫描功能移除，属安全护栏口水战"
+    },
+    {
+      "id": "N3",
+      "kind": "news",
+      "title": "Removing a fraud prevention test from Claude",
+      "source": "Hacker News",
+      "reason": "欺诈预防测试移除，与 N2 重复且非技术干货"
+    },
+    {
+      "id": "N23",
+      "kind": "news",
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+      "source": "IT之家 AI",
+      "reason": "谷歌 Gemini 测试环境被入侵，偏大厂安全事件"
+    },
+    {
+      "id": "N25",
+      "kind": "news",
+      "title": "狼蛛电磁微动鼠标昆仑 X5mini 上市：中小手抓握模具，到手价 379 元",
+      "source": "IT之家 AI",
+      "reason": "狼蛛鼠标上市，纯硬件新品与六大赛道无关"
+    },
+    {
+      "id": "N33",
+      "kind": "news",
+      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "source": "爱范儿 AI",
+      "reason": "Claude 安全争议评论，无实测代码或工作流"
+    }
+  ],
+  "topics": [
+    {
+      "title": "gflow4ai 实测：MCP 智能体调用 Google Flow 生成视频",
+      "priority": 9.5,
+      "format": "【智能体开发】横屏实战 120秒",
+      "angle": "在 Windows 上安装 gflow4ai 桌面工作室，配置 MCP 服务，让 Claude/Cursor 等智能体通过自然语言指令调用 Google Flow 生成图像和视频。演示从安装、配置到实际生成一段 5 秒视频的完整链路，并测试生成速度、成功率与成本。",
+      "hook": "0-3 秒：屏幕录制展示 Claude 对话框输入“生成一段海边日落视频”，几秒后 Google Flow 界面自动弹出并开始渲染。",
+      "target_audience": "希望将 AI 视频生成接入自动化工作流的开发者、AI 应用构建者、MCP 工具使用者。",
+      "source_basis": "N5"
+    },
+    {
+      "title": "Blender Python SDF 重建 Vespa 发动机：程序化建模全流程",
+      "priority": 9.2,
+      "format": "【三维模型】工作流拆解 130秒",
+      "angle": "使用 Blender Python 脚本，通过有符号距离场（SDF）定义 Vespa PX 150 E 发动机主要零件的几何形状，并自动生成网格。演示从编写 SDF 函数、布尔运算到生成可渲染模型的完整代码流程，对比传统建模耗时。",
+      "hook": "0-3 秒：Blender 视口快速旋转展示一个由代码生成的发动机模型，字幕“纯 Python 代码，没有手动建模”。",
+      "target_audience": "对程序化建模、Blender Python 自动化、3D 技术美术感兴趣的开发者与设计师。",
+      "source_basis": "N26"
+    },
+    {
+      "title": "Codex 写 iPhone 应用实测：Vibe Coding 的可行链路与苹果限制",
+      "priority": 9.0,
+      "format": "【实用工具开发】横屏实测 110秒",
+      "angle": "使用 Codex 从零生成一个简单的 iPhone 应用原型（如待办清单），记录从需求描述、代码生成到在 Xcode 中编译运行的全过程。重点展示苹果平台对 AI 生成代码的限制（如签名、权限、API 调用），并给出实际可用的工作流建议。",
+      "hook": "0-3 秒：iPhone 模拟器上运行一个由 Codex 生成的待办应用，字幕“AI 写的 iOS 应用，能跑，但苹果留了一手”。",
+      "target_audience": "尝试用 AI 辅助开发移动应用的独立开发者、Vibe Coding 实践者、产品经理。",
+      "source_basis": "N27"
+    }
+  ],
+  "draft_script": {
+    "title": "gflow4ai 实测：MCP 智能体调用 Google Flow 生成视频",
+    "alt_titles": [
+      "让 Claude 直接调用 Google Flow 生成视频：gflow4ai 工作流实测",
+      "MCP 视频自动化：gflow4ai 安装配置与生成测试"
+    ],
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "MCP 智能体直接调用 Google Flow 生成视频",
+    "segments": [
+      {
+        "time": "00:00 - 00:12",
+        "visual": "屏幕录制：Claude 桌面端对话框，输入“生成一段海边日落视频，5秒，1080p”，发送后，右侧自动弹出 Google Flow 网页并开始渲染。画面加速，最终显示生成完成的视频预览。",
+        "voiceover": "这是 Claude 在调用 Google Flow 生成视频。不是模拟，是真实渲染。今天实测开源项目 gflow4ai，让 MCP 智能体直接操作 Google Flow。"
+      },
+      {
+        "time": "00:12 - 00:35",
+        "visual": "Windows 桌面录屏：从 GitHub 下载 gflow4ai 安装包，双击安装，启动后显示配置界面。特写：填入 Google 账号凭据、选择 MCP 服务端口。然后打开 Claude 桌面端设置，添加 MCP 服务器地址。",
+        "voiceover": "gflow4ai 是一个 Windows 桌面工作室，安装后它会启动一个本地 MCP 服务。你只需要在 Claude 或 Cursor 的设置里添加这个 MCP 服务器地址，智能体就能发现可用的工具。配置过程大概[待实测]分钟。"
+      },
+      {
+        "time": "00:35 - 01:05",
+        "visual": "Claude 对话框输入：“用 Google Flow 生成一张赛博朋克城市夜景图，然后基于这张图生成一段 5 秒的推进镜头视频。” 画面切换至 gflow4ai 日志窗口，显示工具调用记录。然后 Google Flow 界面自动打开，依次执行图像生成和视频生成。最终展示生成的视频。",
+        "voiceover": "现在测试一个复合任务：先生成图像，再图生视频。Claude 会依次调用 gflow4ai 提供的工具。注意看日志，每个步骤都有明确的参数和返回。整个流程没有人工干预。生成一段 5 秒视频的耗时是[待实测]，成功率[待实测]。"
+      },
+      {
+        "time": "01:05 - 01:25",
+        "visual": "分屏对比：左侧是手动在 Google Flow 网页操作生成同样视频的录屏，右侧是 MCP 自动流程。字幕显示两者耗时对比（手动[待实测] vs 自动[待实测]）。然后特写 gflow4ai 的配置文件，展示可调整的参数（如并发数、超时时间）。",
+        "voiceover": "和手动操作相比，MCP 自动化的优势在于可编排和可重复。但要注意，gflow4ai 目前只支持 Windows，而且依赖 Google Flow 的网页界面，所以稳定性受网络和页面改版影响。实测中遇到[待实测]次失败，需要重试。"
+      },
+      {
+        "time": "01:25 - 01:45",
+        "visual": "镜头切到开发者视角：展示 gflow4ai 的 GitHub 仓库页面，特写 README 中的限制说明（如仅支持 Windows、需要 Google 账号、非官方 API）。然后画面回到桌面，展示一个简单的 Python 脚本通过 REST API 调用 gflow4ai 生成视频。",
+        "voiceover": "项目也提供了 REST API，方便集成到自己的自动化流水线。但坦白讲，它本质上是对 Google Flow 网页的自动化封装，不是官方 API，所以有账号风险和速率限制。适合实验性项目，不建议直接上生产。"
+      },
+      {
+        "time": "01:45 - 02:00",
+        "visual": "结尾画面：gflow4ai 界面和生成的视频缩略图并列，字幕“工具已开源，链接在简介”。然后弹出评论区引导文字：“你希望 MCP 接入哪个视频工具？”",
+        "voiceover": "如果你也在探索智能体驱动的内容生成，这个项目值得一试。评论区告诉我，你希望下一个接入 MCP 的视频工具是哪个？"
+      }
+    ],
+    "cta": "评论区告诉我：你希望 MCP 智能体接下来接入哪个视频生成工具？是 Runway、可灵，还是本地 ComfyUI？"
+  },
+  "raw_preview": {
+    "news": [
+      {
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "source": "Hacker News",
+        "metrics_text": "874 pts · 391 评论",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+      },
+      {
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "source": "Hacker News",
+        "metrics_text": "621 pts · 241 评论",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "source": "Hacker News",
+        "metrics_text": "1084 pts · 755 评论",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      },
+      {
+        "title": "The Mind of a DeepSeek Engineer",
+        "source": "Hacker News",
+        "metrics_text": "867 pts · 414 评论",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      },
+      {
+        "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor",
+        "source": "GitHub · 代码与AI视频",
+        "metrics_text": "★ 2,062",
+        "url": "https://github.com/andrew-babo/gflow4ai"
+      },
+      {
+        "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 7 upvotes",
+        "url": "https://huggingface.co/papers/2612.44265"
+      },
+      {
+        "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 5 upvotes",
+        "url": "https://huggingface.co/papers/2612.41896"
+      },
+      {
+        "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.44518"
+      },
+      {
+        "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.42984"
+      },
+      {
+        "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.37636"
+      },
+      {
+        "title": "Social Robots and Loneliness: A Meta-Analysis",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.31372"
+      },
+      {
+        "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.21216"
+      },
+      {
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.45073"
+      },
+      {
+        "title": "Contextual Person Search with Extended Identity",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.44197"
+      },
+      {
+        "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.42892"
+      },
+      {
+        "title": "Nearly 100 New Games Launched on Steam Every Day in 2026",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/"
+      },
+      {
+        "title": "Datasette video advent calendar retrospective",
+        "source": "Simon Willison",
+        "metrics_text": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      },
+      {
+        "title": "How Guns of Eschaton Turns a Wild West FPS into a Soulslike Shooter",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/"
+      },
+      {
+        "title": "Reimagining Batman as a Victorian Steampunk Hero in 3D with ZBrush & Substance 3D Painter",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter/"
+      },
+      {
+        "title": "Jon Favreau’s Oswald Series Revives a 100-Year-Old Disney Character in Hand-Drawn 2D",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/jon-favreau-s-oswald-series-revives-a-100-year-old-disney-character-in-hand-drawn-2d/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Why I have mixed feelings about Anthropic...",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "5,877 播放",
+        "url": "https://www.youtube.com/shorts/JvNhxEwfWo4"
+      }
+    ]
+  },
+  "source_status": [
+    {
+      "source": "80 Level",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "BlenderNation",
+      "bucket": "news",
+      "count": 8,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "GitHub 六大赛道开源",
+      "bucket": "news",
+      "count": 18,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "HF Daily Papers",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hacker News",
+      "bucket": "news",
+      "count": 9,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "IT之家 AI",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "OpenAI News",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Simon Willison",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "The Verge AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "少数派 AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "爱范儿 AI",
+      "bucket": "news",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "量子位",
+      "bucket": "news",
+      "count": 0,
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "source": "B站 AI 热门",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:3Blue1Brown",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:AI Jason",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Blender Guru",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Brackeys",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Fireship",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Hyperplexed",
+      "bucket": "video",
+      "count": 0,
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "YouTube:Matt Wolfe",
+      "bucket": "video",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Olivio Sarikas",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:The Coding Train",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Two Minute Papers",
+      "bucket": "video",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

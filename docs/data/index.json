@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30 07:22:40 CST",
+    "summary": "今日最值得动手实测的是开源 Windows 工作室 gflow4ai，它让 Claude/Cursor 等 MCP 智能体直接调用 Google Flow 生成图像与视频；同时 C",
+    "raw_total": 81,
+    "selected_total": 9,
+    "top_topic": "gflow4ai 实测：MCP 智能体调用 Google Flow 生成视频",
+    "file": "data/2026-12-30.json"
+  },
+  {
     "date": "2026-12-29",
     "generated_at": "2026-12-29 07:28:59 CST",
     "summary": "今日最值得动手实测的是 Three.js 黏土动画（N3）与 Claude Opus 5.6 视频生成实测（N28），前者提供代码驱动视觉的完整可复刻路径，后者展示 AI 视频制作",

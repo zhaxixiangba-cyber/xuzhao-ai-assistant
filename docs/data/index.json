@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31 07:25:01 CST",
+    "summary": "今日最值得动手实测的是 LiteLoaderCC 的 Claude Code 桌面插件框架与反检测机制，以及 wet-pixels 的像素风实时 3D 光照 Godot 工具链；两",
+    "raw_total": 90,
+    "selected_total": 11,
+    "top_topic": "实测LiteLoaderCC：给Claude Code加桌面插件与反检测",
+    "file": "data/2026-12-31.json"
+  },
+  {
     "date": "2026-12-30",
     "generated_at": "2026-12-30 07:22:40 CST",
     "summary": "今日最值得动手实测的是开源 Windows 工作室 gflow4ai，它让 Claude/Cursor 等 MCP 智能体直接调用 Google Flow 生成图像与视频；同时 C",

@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01 07:23:14 CST",
+    "summary": "今日最值得动手实测的是 Blender 的 PS1 Look Python 脚本（N24）与 Codex 移动端 Vibe Coding 实战（N25），前者可一键将场景转为复古游",
+    "raw_total": 90,
+    "selected_total": 10,
+    "top_topic": "Blender 一键 PS1 复古渲染：脚本实测与工作流拆解",
+    "file": "data/2027-01-01.json"
+  },
+  {
     "date": "2026-12-31",
     "generated_at": "2026-12-31 07:25:01 CST",
     "summary": "今日最值得动手实测的是 LiteLoaderCC 的 Claude Code 桌面插件框架与反检测机制，以及 wet-pixels 的像素风实时 3D 光照 Godot 工具链；两",

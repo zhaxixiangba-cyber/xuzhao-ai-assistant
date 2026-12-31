@@ -1,0 +1,607 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01 07:23:14 CST",
+    "mode": "llm:deepseek-chat",
+    "account": "序造",
+    "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
+  },
+  "stats": {
+    "raw_news": 78,
+    "raw_videos": 12,
+    "raw_total": 90,
+    "dedup_dropped": 54,
+    "candidate_total": 36,
+    "selected_news": 8,
+    "selected_videos": 2,
+    "filter_rate_pct": 88.9,
+    "topics_count": 3,
+    "elapsed_sec": 18.6,
+    "usage": {
+      "prompt_tokens": 5681,
+      "completion_tokens": 2966,
+      "total_tokens": 8647
+    },
+    "estimated_cost_cny": 0.0351,
+    "sources_ok": 25,
+    "sources_total": 26
+  },
+  "daily_summary": "今日最值得动手实测的是 Blender 的 PS1 Look Python 脚本（N24）与 Codex 移动端 Vibe Coding 实战（N25），前者可一键将场景转为复古游戏渲染，后者展示了手机端复刻 iPod 的完整链路。",
+  "curated_news": [
+    {
+      "id": "N24",
+      "title": "PS1 Look turns Blender scenes into PlayStation-style renders",
+      "title_zh": "Blender PS1 Look 脚本：一键复古游戏渲染",
+      "url": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "score": 9.1,
+      "summary": "Noham677 发布免费 Python 脚本，可将现有 Blender 场景按 PlayStation 1 风格渲染，复用场景相机与灯光。",
+      "why_it_matters": "为三维模型与游戏开发提供低成本复古视觉管线，可直接复刻到《序造》的 Blender 自动化建模与渲染工作流。"
+    },
+    {
+      "id": "N25",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "title_zh": "Codex 移动端实测：iPhone 上复刻 iPod",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿 AI",
+      "category": "实用工具开发",
+      "metrics_text": "爱范儿 AI",
+      "published_at": "2026-12-31T11:05:04+00:00",
+      "score": 8.9,
+      "summary": "爱范儿实测 Codex 应用预览，展示在 iPhone 上通过 Vibe Coding 复刻 iPod 的完整开发过程。",
+      "why_it_matters": "验证了移动端 AI 辅助编程的可行性，为《序造》的 Vibe Coding 实战软件与提效工具提供可复现案例。"
+    },
+    {
+      "id": "N3",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "title_zh": "Shrooms.md：给智能体的娱乐化插件",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "category": "智能体开发",
+      "metrics_text": "696 pts · 187 评论",
+      "published_at": "2026-12-30T16:34:35Z",
+      "score": 8.5,
+      "summary": "HN 热议项目 Shrooms.md 为 AI 智能体提供“娱乐性药物”式交互插件，696 赞。",
+      "why_it_matters": "展示了智能体扩展与 MCP/Skills 生态的创意玩法，可启发《序造》的 Agent 工程与自动化工作流设计。"
+    },
+    {
+      "id": "N8",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "title_zh": "VividWorld：智能体生成可探索 3D 世界",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "source": "HF Daily Papers",
+      "category": "三维模型",
+      "metrics_text": "▲ 2 upvotes",
+      "published_at": "2026-12-28T19:00:00.000Z",
+      "score": 8.3,
+      "summary": "论文提出 VividWorld，利用智能体从文本生成可自由探索的动态 3D 世界，强调长时时空一致性。",
+      "why_it_matters": "为 AI 3D 生成与游戏原型提供新思路，可结合 Blender Python 自动化建模进行复现实验。"
+    },
+    {
+      "id": "N26",
+      "title": "Celtic3d Knotwork designs Celtic knots in Blender for laser engraving",
+      "title_zh": "Celtic3d Knotwork：Blender 凯尔特结插件",
+      "url": "https://www.blendernation.com/2026/12/31/celtic3d-knotwork-designs-celtic-knots-in-blender-for-laser-engraving/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-31T08:00:00+00:00",
+      "score": 8.0,
+      "summary": "Gavin Bain 发布 Celtic3d Knotwork 插件，可在 Blender 中基于点阵生成可编辑的凯尔特结纹样，支持浮雕与编织。",
+      "why_it_matters": "为程序化建模与激光雕刻提供现成工具，适合《序造》的三维模型自动化建模与渲染教程。"
+    },
+    {
+      "id": "N31",
+      "title": "Create Custom Hair Partings With Ease In Blender",
+      "title_zh": "Blender 自定义发缝工具：轻松制作编发",
+      "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+      "source": "80 Level",
+      "category": "三维模型",
+      "metrics_text": "80 Level",
+      "published_at": "2026-12-31T01:00:00+00:00",
+      "score": 7.8,
+      "summary": "Blender 新工具支持自定义发缝，适用于辫子、脏辫、玉米垄等发型制作。",
+      "why_it_matters": "提升角色建模效率，可纳入《序造》的 Blender Python 与 MCP 自动化建模管线。"
+    },
+    {
+      "id": "N34",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title_zh": "Agentic Resource Discovery 1.0 与 Banyan",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "category": "智能体开发",
+      "metrics_text": "Hugging Face Blog",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "score": 7.6,
+      "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 及 Banyan，连接智能体与开放数据资源。",
+      "why_it_matters": "为智能体开发提供标准化资源发现协议，可落地到《序造》的多智能体编排与自动化工作流。"
+    },
+    {
+      "id": "N4",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "title_zh": "从 Vibe Coding 会话中收割 SWE 基准",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "source": "HF Daily Papers",
+      "category": "智能体开发",
+      "metrics_text": "▲ 5 upvotes",
+      "published_at": "2026-12-25T19:00:00.000Z",
+      "score": 7.4,
+      "summary": "论文提出从真实 Vibe Coding 开发会话中提取可复现任务，用于评估编码智能体。",
+      "why_it_matters": "为 Agent 工程提供真实场景评测方法，可指导《序造》的智能体开发与代码视频制作。"
+    }
+  ],
+  "curated_videos": [
+    {
+      "id": "V1",
+      "platform": "YouTube",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "title_zh": "Anthropic 悄悄装到你电脑上的东西",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "author": "Two Minute Papers",
+      "thumbnail": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+      "metrics_text": "12.3万 播放",
+      "views": 123238,
+      "published_at": "2026-12-31T10:15:08+00:00",
+      "score": 8.7,
+      "viral_hook": "3秒钩子用“悄悄装到你电脑上”制造隐私恐慌与好奇；视觉奇观为代码/终端录屏与动画图解交替；节奏结构为“悬念开场→功能拆解→实测演示→结论”，符合技术揭秘类爆款结构。",
+      "takeaway": "可复刻工作流：用即梦/可灵生成悬念开场动画，ComfyUI 合成终端录屏与图解，Remotion 代码渲染节奏卡点；《序造》差异化切入点为“实测该功能对本地开发工作流的影响”，而非复述新闻。"
+    },
+    {
+      "id": "V2",
+      "platform": "YouTube Shorts",
+      "title": "My Biggest 2027 AI Prediction",
+      "title_zh": "我的 2027 年最大 AI 预测",
+      "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i3.ytimg.com/vi/rv4Y7M4uGGs/hqdefault.jpg",
+      "metrics_text": "6,197 播放",
+      "views": 6197,
+      "published_at": "2026-12-31T15:00:08+00:00",
+      "score": 7.9,
+      "viral_hook": "3秒钩子用“最大预测”制造权威感与争议；视觉奇观为快剪新闻画面与大字标题；节奏结构为“预测抛出→三条论据→行动号召”，适合短视频高完播。",
+      "takeaway": "可复刻工作流：用代码视频（Remotion/Manim）制作数据动效与时间线，结合 AI 配音剪辑自动化；《序造》差异化切入点为“用可验证的工具实测支撑预测”，避免空泛观点。"
+    }
+  ],
+  "dropped_samples": [
+    {
+      "id": "N19",
+      "kind": "news",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "source": "IT之家 AI",
+      "reason": "华为昇腾推理提速属大厂硬件公关，无开源代码或可复现工作流"
+    },
+    {
+      "id": "N20",
+      "kind": "news",
+      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "source": "IT之家 AI",
+      "reason": "GTX 1650 开核属硬件改造八卦，与六大赛道无直接落地关联"
+    },
+    {
+      "id": "N22",
+      "kind": "news",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+      "source": "IT之家 AI",
+      "reason": "工信部智能穿戴进网管理属政策监管，非技术工具或开发实战"
+    },
+    {
+      "id": "N23",
+      "kind": "news",
+      "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+      "source": "IT之家 AI",
+      "reason": "AI 文本检测工具翻车属伦理/安全口水战，无实测代码价值"
+    },
+    {
+      "id": "N15",
+      "kind": "news",
+      "title": "Blender Annual Fundaiser: €270,000 Raised!",
+      "source": "BlenderNation",
+      "reason": "Blender 筹款金额属社区财务新闻，无技术或工作流信息"
+    },
+    {
+      "id": "N33",
+      "kind": "news",
+      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "source": "爱范儿 AI",
+      "reason": "早报汇总含融资与安全争议，信息密度低且偏离六大赛道"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Blender 一键 PS1 复古渲染：脚本实测与工作流拆解",
+      "priority": 9.3,
+      "format": "【三维模型】横屏实战 110秒",
+      "angle": "实测 Noham677 的 PS1 Look Python 脚本，演示从默认场景到复古渲染的完整流程：安装脚本、调整参数（分辨率、抖动、顶点吸附）、对比渲染结果，并给出性能开销与适用场景。",
+      "hook": "0-3 秒：Blender 默认场景一键变成 PS1 游戏画面，脚本已开源。",
+      "target_audience": "Blender 用户、独立游戏开发者、复古视觉创作者",
+      "source_basis": "N24"
+    },
+    {
+      "title": "iPhone 上 Vibe Coding 复刻 iPod：Codex 移动端实测",
+      "priority": 9.0,
+      "format": "【实用工具开发】横屏实战 120秒",
+      "angle": "在 iPhone 上用 Codex 应用从零搭建 iPod 经典界面，展示语音/文本提示生成 SwiftUI 代码、实时预览、迭代修改的完整链路，并评估移动端编程的可行性与局限。",
+      "hook": "0-3 秒：在 iPhone 上对着 Codex 说一句话，iPod 界面直接跑起来。",
+      "target_audience": "移动开发者、Vibe Coding 实践者、独立产品开发者",
+      "source_basis": "N25"
+    },
+    {
+      "title": "用智能体从文本生成可探索 3D 世界：VividWorld 复现实验",
+      "priority": 8.7,
+      "format": "【智能体开发】横屏实战 130秒",
+      "angle": "基于 VividWorld 论文思路，用多智能体编排（规划、生成、验证）从文本描述生成可自由探索的 3D 场景，结合 Blender Python 自动化建模，展示长时时空一致性效果与当前局限。",
+      "hook": "0-3 秒：输入一段文字，智能体自动生成可漫游的 3D 世界，全程无人干预。",
+      "target_audience": "AI 智能体开发者、3D 生成研究者、游戏原型设计师",
+      "source_basis": "N8"
+    }
+  ],
+  "draft_script": {
+    "title": "Blender 一键 PS1 复古渲染：脚本实测与工作流拆解",
+    "alt_titles": [
+      "Blender 复古渲染脚本：PS1 风格一键生成",
+      "PS1 Look 脚本实测：Blender 场景秒变复古游戏"
+    ],
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "Blender 一键 PS1 复古渲染",
+    "segments": [
+      {
+        "time": "00:00 - 00:12",
+        "visual": "快速切换：Blender 默认场景 → 应用脚本后 PS1 风格渲染结果（低分辨率、抖动、顶点吸附），画面叠加脚本 GitHub 页面截图。",
+        "voiceover": "这是 Blender 默认场景，这是应用 PS1 Look 脚本后的渲染。脚本由 Noham677 开源，免费。今天实测它怎么用，效果如何，以及有哪些坑。"
+      },
+      {
+        "time": "00:12 - 00:35",
+        "visual": "录屏：打开 Blender，进入 Scripting 工作区，加载脚本文件，点击运行。展示脚本参数面板：分辨率缩放、抖动强度、顶点吸附、纹理过滤。",
+        "voiceover": "安装很简单：下载脚本，在 Blender 的 Scripting 标签页打开，点击运行。脚本会复用当前场景的相机和灯光，自动调整渲染设置。参数面板里可以控制分辨率缩放、抖动强度、顶点吸附和纹理过滤。"
+      },
+      {
+        "time": "00:35 - 01:00",
+        "visual": "录屏：调整参数（分辨率 320x240，抖动开启，顶点吸附 0.1），点击渲染。展示渲染前后对比，侧边栏显示渲染时间与内存占用。",
+        "voiceover": "我拿一个简单场景测试：默认设置下，渲染时间 [待实测] 秒，内存占用 [待实测] MB。把分辨率降到 320x240，开启抖动和顶点吸附，得到更接近 PS1 的观感。注意，脚本不会自动生成低多边形模型，需要场景本身足够简单。"
+      },
+      {
+        "time": "01:00 - 01:25",
+        "visual": "对比画面：左边是脚本渲染结果，右边是手动调整的 PS1 风格。展示脚本的局限：复杂场景出现闪烁、纹理过滤不完美、不支持动画渲染。",
+        "voiceover": "实测发现几个局限：第一，复杂场景下顶点吸附会导致模型撕裂；第二，纹理过滤选项有限，近看有像素块；第三，脚本目前只支持静帧渲染，动画需要手动逐帧。另外，它依赖 Eevee 渲染器，Cycles 下不生效。"
+      },
+      {
+        "time": "01:25 - 01:45",
+        "visual": "展示最终成品：一段 5 秒的复古风格动画（通过逐帧渲染合成），叠加脚本 GitHub 链接和参数配置文件。",
+        "voiceover": "尽管有局限，对于快速出复古风格概念图或独立游戏素材，这个脚本能省下大量手动设置的时间。我把测试用的参数配置放在评论区，需要自取。"
+      },
+      {
+        "time": "01:45 - 01:55",
+        "visual": "画面定格在脚本运行界面，弹出评论区引导文字。",
+        "voiceover": "你打算用这个脚本做什么？是游戏素材还是复古短片？评论区聊聊你的场景，我挑几个做实测。"
+      }
+    ],
+    "cta": "评论区留下你的 Blender 场景类型（如角色、建筑、道具），我会挑三个用 PS1 脚本实测并分享参数配置。"
+  },
+  "raw_preview": {
+    "news": [
+      {
+        "title": "Claude Sift Beacon Evidence",
+        "source": "Hacker News",
+        "metrics_text": "553 pts · 520 评论",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      },
+      {
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "source": "Hacker News",
+        "metrics_text": "1240 pts · 441 评论",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "source": "Hacker News",
+        "metrics_text": "696 pts · 187 评论",
+        "url": "https://github.com/xraymemory/shrooms.md"
+      },
+      {
+        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 5 upvotes",
+        "url": "https://huggingface.co/papers/2611.02440"
+      },
+      {
+        "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 4 upvotes",
+        "url": "https://huggingface.co/papers/2612.47699"
+      },
+      {
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 4 upvotes",
+        "url": "https://huggingface.co/papers/2612.41457"
+      },
+      {
+        "title": "Image Generation Is Not Pixel Reconstruction",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.49053"
+      },
+      {
+        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.46643"
+      },
+      {
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.35352"
+      },
+      {
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.47693"
+      },
+      {
+        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.49042"
+      },
+      {
+        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.44631"
+      },
+      {
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.29415"
+      },
+      {
+        "title": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/"
+      },
+      {
+        "title": "Blender Annual Fundaiser: €270,000 Raised!",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/"
+      },
+      {
+        "title": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/"
+      },
+      {
+        "title": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/"
+      },
+      {
+        "title": "DELIRIUM: Adding animated characters to live footage in Blender",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/"
+      },
+      {
+        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/668.htm"
+      },
+      {
+        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/665.htm"
+      }
+    ],
+    "videos": [
+      {
+        "title": "What Anthropic Just Slipped Onto Your Computer",
+        "platform": "YouTube",
+        "author": "Two Minute Papers",
+        "metrics_text": "12.3万 播放",
+        "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+      },
+      {
+        "title": "My Biggest 2027 AI Prediction",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "6,197 播放",
+        "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs"
+      }
+    ]
+  },
+  "source_status": [
+    {
+      "source": "80 Level",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "BlenderNation",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "GitHub 六大赛道开源",
+      "bucket": "news",
+      "count": 17,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "HF Daily Papers",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hacker News",
+      "bucket": "news",
+      "count": 8,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "IT之家 AI",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "OpenAI News",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Simon Willison",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "The Verge AI",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "少数派 AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "爱范儿 AI",
+      "bucket": "news",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "量子位",
+      "bucket": "news",
+      "count": 4,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "B站 AI 热门",
+      "bucket": "video",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:3Blue1Brown",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:AI Jason",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Blender Guru",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Brackeys",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Fireship",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Hyperplexed",
+      "bucket": "video",
+      "count": 0,
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "YouTube:Matt Wolfe",
+      "bucket": "video",
+      "count": 6,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Olivio Sarikas",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:The Coding Train",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Two Minute Papers",
+      "bucket": "video",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

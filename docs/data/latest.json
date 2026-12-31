@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-31",
-    "generated_at": "2026-12-31 07:25:01 CST",
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01 07:23:14 CST",
     "mode": "llm:deepseek-chat",
     "account": "序造",
     "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
@@ -10,435 +10,413 @@
     "raw_news": 78,
     "raw_videos": 12,
     "raw_total": 90,
-    "dedup_dropped": 48,
-    "candidate_total": 42,
+    "dedup_dropped": 54,
+    "candidate_total": 36,
     "selected_news": 8,
-    "selected_videos": 3,
-    "filter_rate_pct": 87.8,
+    "selected_videos": 2,
+    "filter_rate_pct": 88.9,
     "topics_count": 3,
-    "elapsed_sec": 19.0,
+    "elapsed_sec": 18.6,
     "usage": {
-      "prompt_tokens": 6184,
-      "completion_tokens": 3299,
-      "total_tokens": 9483
+      "prompt_tokens": 5681,
+      "completion_tokens": 2966,
+      "total_tokens": 8647
     },
-    "estimated_cost_cny": 0.0388,
+    "estimated_cost_cny": 0.0351,
     "sources_ok": 25,
     "sources_total": 26
   },
-  "daily_summary": "今日最值得动手实测的是 LiteLoaderCC 的 Claude Code 桌面插件框架与反检测机制，以及 wet-pixels 的像素风实时 3D 光照 Godot 工具链；两者均提供可复现的代码与工作流，适合直接嵌入《序造》的智能体与游戏开发内容。",
+  "daily_summary": "今日最值得动手实测的是 Blender 的 PS1 Look Python 脚本（N24）与 Codex 移动端 Vibe Coding 实战（N25），前者可一键将场景转为复古游戏渲染，后者展示了手机端复刻 iPod 的完整链路。",
   "curated_news": [
     {
-      "id": "N2",
-      "title": "LiteLoaderCC/LiteloaderCC: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "title_zh": "LiteLoaderCC：Claude Code 桌面插件框架",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "source": "GitHub · 智能体开发",
-      "category": "智能体开发",
-      "metrics_text": "★ 3,360",
-      "published_at": "2026-12-30T15:55:27Z",
+      "id": "N24",
+      "title": "PS1 Look turns Blender scenes into PlayStation-style renders",
+      "title_zh": "Blender PS1 Look 脚本：一键复古游戏渲染",
+      "url": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2026-12-31T12:00:00+00:00",
       "score": 9.1,
-      "summary": "轻量级 Claude Code 桌面端插件框架，内置反检测插件，支持 JavaScript 扩展，近期 Star 达 3,360。",
-      "why_it_matters": "为《序造》智能体开发赛道提供可实测的插件化与反检测工程方案，可直接复现桌面端 Agent 扩展。"
+      "summary": "Noham677 发布免费 Python 脚本，可将现有 Blender 场景按 PlayStation 1 风格渲染，复用场景相机与灯光。",
+      "why_it_matters": "为三维模型与游戏开发提供低成本复古视觉管线，可直接复刻到《序造》的 Blender 自动化建模与渲染工作流。"
+    },
+    {
+      "id": "N25",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "title_zh": "Codex 移动端实测：iPhone 上复刻 iPod",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿 AI",
+      "category": "实用工具开发",
+      "metrics_text": "爱范儿 AI",
+      "published_at": "2026-12-31T11:05:04+00:00",
+      "score": 8.9,
+      "summary": "爱范儿实测 Codex 应用预览，展示在 iPhone 上通过 Vibe Coding 复刻 iPod 的完整开发过程。",
+      "why_it_matters": "验证了移动端 AI 辅助编程的可行性，为《序造》的 Vibe Coding 实战软件与提效工具提供可复现案例。"
     },
     {
       "id": "N3",
-      "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
-      "title_zh": "wet-pixels：像素风实时 3D 光照 Godot 工具",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "source": "GitHub · 3D与游戏开发",
-      "category": "游戏开发",
-      "metrics_text": "★ 1,745",
-      "published_at": "2026-12-30T17:56:17Z",
-      "score": 8.9,
-      "summary": "AI agent skill 与 Python 工具包，为任意游戏引擎提供像素风动态光照与天气，支持 Godot 实时 3D 光照。",
-      "why_it_matters": "可直接用于 Godot 像素游戏原型的光照与天气管线，是《序造》游戏开发赛道可复刻的技术美术案例。"
-    },
-    {
-      "id": "N24",
-      "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
-      "title_zh": "字节 TRAE Agent Team 支持本地运行",
-      "url": "https://www.ithome.com/1/050/050.htm",
-      "source": "IT之家 AI",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "title_zh": "Shrooms.md：给智能体的娱乐化插件",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
       "category": "智能体开发",
-      "metrics_text": "IT之家 AI",
-      "published_at": "2026-12-30T14:41:59+00:00",
-      "score": 8.6,
-      "summary": "TRAE Agent Team 支持本地运行，可直接访问本地文件与工具，并连接多台设备实现云端与本地协同。",
-      "why_it_matters": "为多角色 Agent 团队提供本地文件与多机协同的工程落地路径，适合《序造》做智能体工作流实测。"
+      "metrics_text": "696 pts · 187 评论",
+      "published_at": "2026-12-30T16:34:35Z",
+      "score": 8.5,
+      "summary": "HN 热议项目 Shrooms.md 为 AI 智能体提供“娱乐性药物”式交互插件，696 赞。",
+      "why_it_matters": "展示了智能体扩展与 MCP/Skills 生态的创意玩法，可启发《序造》的 Agent 工程与自动化工作流设计。"
     },
     {
-      "id": "N34",
-      "title": "Jarvis",
-      "title_zh": "Jarvis：语音控制 Bambu Studio 建模打印",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "Simon Willison",
-      "category": "实用工具开发",
-      "metrics_text": "Simon Willison",
-      "published_at": "2026-12-30T01:28:11+00:00",
-      "score": 8.4,
-      "summary": "用 OpenAI Skydive 语音控制 Mac 上的 Bambu Studio，口述简单 3D 物体即可建模并发送到打印机。",
-      "why_it_matters": "展示语音 Agent 与 3D 打印软件联动的完整链路，是《序造》实用工具与三维模型交叉赛道的可复现案例。"
-    },
-    {
-      "id": "N14",
-      "title": "Building the World of CHAOSGOD, a Dark Fantasy Short Film",
-      "title_zh": "CHAOSGOD 暗黑奇幻短片场景拆解",
-      "url": "https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/",
-      "source": "80 Level",
+      "id": "N8",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "title_zh": "VividWorld：智能体生成可探索 3D 世界",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "source": "HF Daily Papers",
       "category": "三维模型",
-      "metrics_text": "80 Level",
-      "published_at": "2026-12-30T20:08:00+00:00",
-      "score": 8.2,
-      "summary": "团队结合实体布景与 Unreal Engine 环境制作暗黑奇幻短片，并分享灯光与场景搭建流程。",
-      "why_it_matters": "提供实体与 UE 环境融合的视觉制作拆解，可为《序造》三维模型与 AI 视频赛道提供可复刻的布景与灯光参考。"
+      "metrics_text": "▲ 2 upvotes",
+      "published_at": "2026-12-28T19:00:00.000Z",
+      "score": 8.3,
+      "summary": "论文提出 VividWorld，利用智能体从文本生成可自由探索的动态 3D 世界，强调长时时空一致性。",
+      "why_it_matters": "为 AI 3D 生成与游戏原型提供新思路，可结合 Blender Python 自动化建模进行复现实验。"
     },
     {
-      "id": "N21",
-      "title": "Reevee: A New Renderer Written in Rust and Metal",
-      "title_zh": "Reevee：Rust 与 Metal 新渲染器",
-      "url": "https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/",
+      "id": "N26",
+      "title": "Celtic3d Knotwork designs Celtic knots in Blender for laser engraving",
+      "title_zh": "Celtic3d Knotwork：Blender 凯尔特结插件",
+      "url": "https://www.blendernation.com/2026/12/31/celtic3d-knotwork-designs-celtic-knots-in-blender-for-laser-engraving/",
       "source": "BlenderNation",
       "category": "三维模型",
       "metrics_text": "BlenderNation",
-      "published_at": "2026-12-30T16:00:00+00:00",
+      "published_at": "2026-12-31T08:00:00+00:00",
       "score": 8.0,
-      "summary": "Chris Weiler 用 Rust 和 Metal 编写的新渲染器 Reevee，面向非 Blender 渲染场景。",
-      "why_it_matters": "为《序造》三维模型赛道提供轻量渲染器技术选型与代码级参考，适合做渲染管线对比实测。"
+      "summary": "Gavin Bain 发布 Celtic3d Knotwork 插件，可在 Blender 中基于点阵生成可编辑的凯尔特结纹样，支持浮雕与编织。",
+      "why_it_matters": "为程序化建模与激光雕刻提供现成工具，适合《序造》的三维模型自动化建模与渲染教程。"
     },
     {
       "id": "N31",
-      "title": "Photorealistic Real-Time Lighting in Blender EEVEE",
-      "title_zh": "Blender EEVEE 写实室内灯光教程",
-      "url": "https://www.blendernation.com/2026/12/30/photorealistic-real-time-lighting-in-blender-eevee/",
-      "source": "BlenderNation",
+      "title": "Create Custom Hair Partings With Ease In Blender",
+      "title_zh": "Blender 自定义发缝工具：轻松制作编发",
+      "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+      "source": "80 Level",
       "category": "三维模型",
-      "metrics_text": "BlenderNation",
-      "published_at": "2026-12-30T08:00:00+00:00",
+      "metrics_text": "80 Level",
+      "published_at": "2026-12-31T01:00:00+00:00",
       "score": 7.8,
-      "summary": "Gleb Alexandrov 拆解 Blender EEVEE 电影感室内灯光基础，讲解光衰减与方向塑形。",
-      "why_it_matters": "可直接复现的 EEVEE 灯光工作流，适合《序造》三维模型赛道做快速渲染与视觉质感提升。"
+      "summary": "Blender 新工具支持自定义发缝，适用于辫子、脏辫、玉米垄等发型制作。",
+      "why_it_matters": "提升角色建模效率，可纳入《序造》的 Blender Python 与 MCP 自动化建模管线。"
     },
     {
-      "id": "N30",
-      "title": "New Blender Secrets course: 90s Gamepad Modeling",
-      "title_zh": "Blender Secrets 90 年代手柄建模课",
-      "url": "https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/",
-      "source": "BlenderNation",
-      "category": "三维模型",
-      "metrics_text": "BlenderNation",
-      "published_at": "2026-12-30T12:00:00+00:00",
+      "id": "N34",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title_zh": "Agentic Resource Discovery 1.0 与 Banyan",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "category": "智能体开发",
+      "metrics_text": "Hugging Face Blog",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "score": 7.6,
-      "summary": "课程演示如何将经典手柄的 3D 扫描转化为精确模型与产品渲染。",
-      "why_it_matters": "提供扫描到产品级模型的完整建模流程，可作为《序造》三维模型赛道的实操教学素材。"
+      "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 及 Banyan，连接智能体与开放数据资源。",
+      "why_it_matters": "为智能体开发提供标准化资源发现协议，可落地到《序造》的多智能体编排与自动化工作流。"
+    },
+    {
+      "id": "N4",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "title_zh": "从 Vibe Coding 会话中收割 SWE 基准",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "source": "HF Daily Papers",
+      "category": "智能体开发",
+      "metrics_text": "▲ 5 upvotes",
+      "published_at": "2026-12-25T19:00:00.000Z",
+      "score": 7.4,
+      "summary": "论文提出从真实 Vibe Coding 开发会话中提取可复现任务，用于评估编码智能体。",
+      "why_it_matters": "为 Agent 工程提供真实场景评测方法，可指导《序造》的智能体开发与代码视频制作。"
     }
   ],
   "curated_videos": [
     {
-      "id": "V2",
-      "platform": "B站",
-      "title": "实测MiniMax M4：3D游戏、离线桌宠、纯Rust录屏全跑通，国产 编程 模型到哪一步了？",
-      "title_zh": "实测 MiniMax M4：3D 游戏与离线桌宠全跑通",
-      "url": "https://www.bilibili.com/video/BV1jm1ZzxEXE",
-      "author": "好奇实验室Daily",
-      "thumbnail": "https://i0.hdslb.com/bfs/archive/4289e9cffffdaeca52f9bde7847740eb0ba7a3f8.jpg",
-      "metrics_text": "3.9万 播放 · 901 赞 · 122 弹幕",
-      "views": 38992,
-      "published_at": "2026-12-28T10:30:00+00:00",
-      "score": 9.0,
-      "viral_hook": "3 秒钩子直接抛出“国产编程模型全跑通”的强反差，画面快速切 3D 游戏、离线桌宠、纯 Rust 录屏三个高密度演示，节奏按“实测结果—能力边界—结论”推进，用真实运行画面制造可信度。",
-      "takeaway": "可复刻工作流：用 MiniMax M4 生成 Godot/WebGL 小游戏原型与离线桌宠，配合 Rust 录屏工具做自动化演示；《序造》可切入“国产模型代码生成能力边界实测 + 可复现工程模板”的差异化拆解。"
-    },
-    {
       "id": "V1",
-      "platform": "YouTube Shorts",
-      "title": "I Built A Virtual World to Learn A Language",
-      "title_zh": "用虚拟世界学语言：AI 语音餐厅",
-      "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
-      "author": "Matt Wolfe",
-      "thumbnail": "https://i2.ytimg.com/vi/5Tkm88jI2ZY/hqdefault.jpg",
-      "metrics_text": "1,053 播放",
-      "views": 1053,
-      "published_at": "2026-12-30T22:03:54+00:00",
-      "score": 8.5,
-      "viral_hook": "3 秒钩子用“在墨西哥虚拟餐厅练西班牙语”制造场景反差，视觉奇观是实时语音对话驱动的虚拟餐厅，节奏按“进入场景—点餐对话—即时反馈”推进，情绪点落在 AI 语音自然交互的惊喜感。",
-      "takeaway": "可复刻工作流：用 OpenAI 新语音模型 + 轻量 3D 场景（Three.js/Godot）搭建语音 Agent 交互原型；《序造》可拆解“语音 Agent + 虚拟场景”的实时链路与延迟优化，做智能体开发与游戏开发交叉内容。"
+      "platform": "YouTube",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "title_zh": "Anthropic 悄悄装到你电脑上的东西",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "author": "Two Minute Papers",
+      "thumbnail": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+      "metrics_text": "12.3万 播放",
+      "views": 123238,
+      "published_at": "2026-12-31T10:15:08+00:00",
+      "score": 8.7,
+      "viral_hook": "3秒钩子用“悄悄装到你电脑上”制造隐私恐慌与好奇；视觉奇观为代码/终端录屏与动画图解交替；节奏结构为“悬念开场→功能拆解→实测演示→结论”，符合技术揭秘类爆款结构。",
+      "takeaway": "可复刻工作流：用即梦/可灵生成悬念开场动画，ComfyUI 合成终端录屏与图解，Remotion 代码渲染节奏卡点；《序造》差异化切入点为“实测该功能对本地开发工作流的影响”，而非复述新闻。"
     },
     {
-      "id": "V3",
-      "platform": "YouTube",
-      "title": "AI News + Vibe Coding Games With Chat",
-      "title_zh": "AI 新闻 + Vibe Coding 游戏对聊",
-      "url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+      "id": "V2",
+      "platform": "YouTube Shorts",
+      "title": "My Biggest 2027 AI Prediction",
+      "title_zh": "我的 2027 年最大 AI 预测",
+      "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
       "author": "Matt Wolfe",
-      "thumbnail": "https://i4.ytimg.com/vi/gUOe-SmydV8/hqdefault.jpg",
-      "metrics_text": "311 播放",
-      "views": 311,
-      "published_at": "2026-12-30T23:00:54+00:00",
-      "score": 8.0,
-      "viral_hook": "3 秒钩子以“边聊边写游戏”的 Vibe Coding 形式吸引开发者，视觉奇观是对话式生成游戏代码的实时过程，节奏按“新闻速览—现场编码—游戏试玩”推进，用聊天界面与游戏画面双屏制造信息密度。",
-      "takeaway": "可复刻工作流：用 Claude Code/Cursor 对话式生成 Godot/WebGL 小游戏，配合屏幕录制与剪辑自动化；《序造》可切入“Vibe Coding 游戏原型从 0 到可玩”的完整录屏拆解，突出可复现提示词与工程结构。"
+      "thumbnail": "https://i3.ytimg.com/vi/rv4Y7M4uGGs/hqdefault.jpg",
+      "metrics_text": "6,197 播放",
+      "views": 6197,
+      "published_at": "2026-12-31T15:00:08+00:00",
+      "score": 7.9,
+      "viral_hook": "3秒钩子用“最大预测”制造权威感与争议；视觉奇观为快剪新闻画面与大字标题；节奏结构为“预测抛出→三条论据→行动号召”，适合短视频高完播。",
+      "takeaway": "可复刻工作流：用代码视频（Remotion/Manim）制作数据动效与时间线，结合 AI 配音剪辑自动化；《序造》差异化切入点为“用可验证的工具实测支撑预测”，避免空泛观点。"
     }
   ],
   "dropped_samples": [
     {
-      "id": "N1",
+      "id": "N19",
       "kind": "news",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "source": "Hacker News",
-      "reason": "Claude 伦理判断争议，属安全护栏口水战，无落地工具"
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "source": "IT之家 AI",
+      "reason": "华为昇腾推理提速属大厂硬件公关，无开源代码或可复现工作流"
     },
     {
-      "id": "N25",
+      "id": "N20",
       "kind": "news",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge AI",
-      "reason": "FBI 调查 Gemini 代码泄露，属安全事件八卦，非技术实操"
-    },
-    {
-      "id": "N32",
-      "kind": "news",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "source": "量子位",
-      "reason": "Qwen-Audio-4 语音模型发布，偏大厂公关通稿，缺实测代码"
-    },
-    {
-      "id": "N38",
-      "kind": "news",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "source": "量子位",
-      "reason": "360 智能体攻防体系，偏安全公关，无开源可复现工作流"
+      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "source": "IT之家 AI",
+      "reason": "GTX 1650 开核属硬件改造八卦，与六大赛道无直接落地关联"
     },
     {
       "id": "N22",
       "kind": "news",
-      "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
       "source": "IT之家 AI",
-      "reason": "MH370 模拟扫描包装成发现，属泛科普水文，无技术密度"
+      "reason": "工信部智能穿戴进网管理属政策监管，非技术工具或开发实战"
+    },
+    {
+      "id": "N23",
+      "kind": "news",
+      "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+      "source": "IT之家 AI",
+      "reason": "AI 文本检测工具翻车属伦理/安全口水战，无实测代码价值"
     },
     {
       "id": "N15",
       "kind": "news",
-      "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
-      "source": "80 Level",
-      "reason": "Epic 高管谈 AI 适配时间，属人事观点，非可实测工具"
+      "title": "Blender Annual Fundaiser: €270,000 Raised!",
+      "source": "BlenderNation",
+      "reason": "Blender 筹款金额属社区财务新闻，无技术或工作流信息"
+    },
+    {
+      "id": "N33",
+      "kind": "news",
+      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "source": "爱范儿 AI",
+      "reason": "早报汇总含融资与安全争议，信息密度低且偏离六大赛道"
     }
   ],
   "topics": [
     {
-      "title": "实测LiteLoaderCC：给Claude Code加桌面插件与反检测",
-      "priority": 9.2,
-      "format": "【智能体开发】横屏实战 120秒",
-      "angle": "从零安装LiteLoaderCC框架，编写一个JavaScript插件（如自动保存会话日志），并实测其反检测机制在桌面端的行为；展示插件加载、热重载、反检测开关对比，最后给出插件开发模板与边界说明。",
-      "hook": "0-3秒：Claude Code桌面窗口突然弹出插件面板，一行JS代码让会话自动存档，反检测开关一开一关，界面状态实时变化。",
-      "target_audience": "需要扩展Claude Code桌面端能力、研究Agent插件化与反检测机制的智能体开发者。",
-      "source_basis": "N2（LiteLoaderCC：Claude Code桌面插件框架）"
+      "title": "Blender 一键 PS1 复古渲染：脚本实测与工作流拆解",
+      "priority": 9.3,
+      "format": "【三维模型】横屏实战 110秒",
+      "angle": "实测 Noham677 的 PS1 Look Python 脚本，演示从默认场景到复古渲染的完整流程：安装脚本、调整参数（分辨率、抖动、顶点吸附）、对比渲染结果，并给出性能开销与适用场景。",
+      "hook": "0-3 秒：Blender 默认场景一键变成 PS1 游戏画面，脚本已开源。",
+      "target_audience": "Blender 用户、独立游戏开发者、复古视觉创作者",
+      "source_basis": "N24"
     },
     {
-      "title": "wet-pixels像素光照接入Godot：实时3D天气管线实测",
-      "priority": 8.8,
-      "format": "【游戏开发】工作流拆解 130秒",
-      "angle": "在Godot中搭建一个像素风3D小场景，接入wet-pixels的Python工具包与Agent Skill，生成动态光照与天气效果；对比接入前后的帧率与视觉表现，展示参数调整与实时预览，并说明工具链的适用边界。",
-      "hook": "0-3秒：像素风3D小屋在雨中亮起暖光，雨滴溅落、云影移动，画面右下角实时显示帧率与光照参数。",
-      "target_audience": "使用Godot开发像素风3D游戏、需要快速实现动态光照与天气的技术美术与独立开发者。",
-      "source_basis": "N3（wet-pixels：像素风实时3D光照Godot工具）"
+      "title": "iPhone 上 Vibe Coding 复刻 iPod：Codex 移动端实测",
+      "priority": 9.0,
+      "format": "【实用工具开发】横屏实战 120秒",
+      "angle": "在 iPhone 上用 Codex 应用从零搭建 iPod 经典界面，展示语音/文本提示生成 SwiftUI 代码、实时预览、迭代修改的完整链路，并评估移动端编程的可行性与局限。",
+      "hook": "0-3 秒：在 iPhone 上对着 Codex 说一句话，iPod 界面直接跑起来。",
+      "target_audience": "移动开发者、Vibe Coding 实践者、独立产品开发者",
+      "source_basis": "N25"
     },
     {
-      "title": "语音控制Bambu Studio：口述建模到打印全链路实测",
-      "priority": 8.5,
-      "format": "【实用工具开发】横屏实战 110秒",
-      "angle": "用OpenAI Skydive语音指令控制Mac上的Bambu Studio，口述“一个带把手的杯子”等简单物体，展示语音转建模参数、自动生成模型、切片并发送到打印机的完整链路；实测识别准确率与失败案例，给出可复现的配置步骤。",
-      "hook": "0-3秒：对着麦克风说“打印一个带把手的杯子”，Bambu Studio界面自动生成模型并开始切片，打印机随即启动。",
-      "target_audience": "希望用语音Agent联动3D打印软件、探索实用工具自动化的创客与开发者。",
-      "source_basis": "N34（Jarvis：语音控制Bambu Studio建模打印）"
+      "title": "用智能体从文本生成可探索 3D 世界：VividWorld 复现实验",
+      "priority": 8.7,
+      "format": "【智能体开发】横屏实战 130秒",
+      "angle": "基于 VividWorld 论文思路，用多智能体编排（规划、生成、验证）从文本描述生成可自由探索的 3D 场景，结合 Blender Python 自动化建模，展示长时时空一致性效果与当前局限。",
+      "hook": "0-3 秒：输入一段文字，智能体自动生成可漫游的 3D 世界，全程无人干预。",
+      "target_audience": "AI 智能体开发者、3D 生成研究者、游戏原型设计师",
+      "source_basis": "N8"
     }
   ],
   "draft_script": {
-    "title": "实测LiteLoaderCC：给Claude Code加桌面插件与反检测",
+    "title": "Blender 一键 PS1 复古渲染：脚本实测与工作流拆解",
     "alt_titles": [
-      "Claude Code桌面插件框架LiteLoaderCC：反检测与JS扩展实测",
-      "3分钟给Claude Code写个插件：LiteLoaderCC上手与边界"
+      "Blender 复古渲染脚本：PS1 风格一键生成",
+      "PS1 Look 脚本实测：Blender 场景秒变复古游戏"
     ],
     "duration_estimate": "110-130 秒（横屏 1920×1080）",
-    "opening_subtitle": "Claude Code 桌面插件 + 反检测 实测",
+    "opening_subtitle": "Blender 一键 PS1 复古渲染",
     "segments": [
       {
         "time": "00:00 - 00:12",
-        "visual": "Claude Code桌面窗口特写，插件面板弹出，一行JS代码注入后会话日志自动保存；随后反检测开关切换，界面状态变化。",
-        "voiceover": "这是Claude Code的桌面端，我给它装了个插件框架LiteLoaderCC。一行JS代码，会话自动存档；反检测开关一开一关，界面状态实时变化。今天实测它的插件加载和反检测机制。"
+        "visual": "快速切换：Blender 默认场景 → 应用脚本后 PS1 风格渲染结果（低分辨率、抖动、顶点吸附），画面叠加脚本 GitHub 页面截图。",
+        "voiceover": "这是 Blender 默认场景，这是应用 PS1 Look 脚本后的渲染。脚本由 Noham677 开源，免费。今天实测它怎么用，效果如何，以及有哪些坑。"
       },
       {
         "time": "00:12 - 00:35",
-        "visual": "录屏：从GitHub克隆LiteLoaderCC仓库，查看目录结构，运行安装命令，启动Claude Code桌面端，插件面板出现。",
-        "voiceover": "先看安装。克隆仓库，按README执行安装脚本，重启Claude Code桌面端，插件面板就出来了。整个过程[待实测]分钟，依赖只有Node环境。"
+        "visual": "录屏：打开 Blender，进入 Scripting 工作区，加载脚本文件，点击运行。展示脚本参数面板：分辨率缩放、抖动强度、顶点吸附、纹理过滤。",
+        "voiceover": "安装很简单：下载脚本，在 Blender 的 Scripting 标签页打开，点击运行。脚本会复用当前场景的相机和灯光，自动调整渲染设置。参数面板里可以控制分辨率缩放、抖动强度、顶点吸附和纹理过滤。"
       },
       {
-        "time": "00:35 - 01:05",
-        "visual": "代码编辑器特写：编写一个JavaScript插件，监听会话事件并写入本地日志文件；保存后插件热重载，日志文件实时更新。",
-        "voiceover": "现在写个插件。在plugins目录新建一个JS文件，监听会话事件，把对话内容追加到本地日志。保存，热重载生效，日志文件实时更新。插件API就几个钩子，上手成本很低。"
+        "time": "00:35 - 01:00",
+        "visual": "录屏：调整参数（分辨率 320x240，抖动开启，顶点吸附 0.1），点击渲染。展示渲染前后对比，侧边栏显示渲染时间与内存占用。",
+        "voiceover": "我拿一个简单场景测试：默认设置下，渲染时间 [待实测] 秒，内存占用 [待实测] MB。把分辨率降到 320x240，开启抖动和顶点吸附，得到更接近 PS1 的观感。注意，脚本不会自动生成低多边形模型，需要场景本身足够简单。"
       },
       {
-        "time": "01:05 - 01:30",
-        "visual": "分屏对比：反检测开启与关闭时，桌面端界面元素、网络请求的差异；终端日志显示检测状态。",
-        "voiceover": "重点看反检测。开启后，桌面端会隐藏部分自动化特征，网络请求也做了处理。关闭后对比，界面元素和请求头有明显差异。具体原理作者没完全公开，但实测在[待实测]环境下能稳定运行。"
+        "time": "01:00 - 01:25",
+        "visual": "对比画面：左边是脚本渲染结果，右边是手动调整的 PS1 风格。展示脚本的局限：复杂场景出现闪烁、纹理过滤不完美、不支持动画渲染。",
+        "voiceover": "实测发现几个局限：第一，复杂场景下顶点吸附会导致模型撕裂；第二，纹理过滤选项有限，近看有像素块；第三，脚本目前只支持静帧渲染，动画需要手动逐帧。另外，它依赖 Eevee 渲染器，Cycles 下不生效。"
       },
       {
-        "time": "01:30 - 01:50",
-        "visual": "性能监控面板：插件加载前后内存占用、启动时间对比；展示一个失败案例（插件报错导致面板卡顿）。",
-        "voiceover": "实测数据：插件加载后内存增加[待实测]MB，启动时间增加[待实测]秒。边界也要说清楚：插件报错会导致面板卡顿，反检测机制可能随Claude Code更新失效，不建议在生产环境依赖。"
+        "time": "01:25 - 01:45",
+        "visual": "展示最终成品：一段 5 秒的复古风格动画（通过逐帧渲染合成），叠加脚本 GitHub 链接和参数配置文件。",
+        "voiceover": "尽管有局限，对于快速出复古风格概念图或独立游戏素材，这个脚本能省下大量手动设置的时间。我把测试用的参数配置放在评论区，需要自取。"
       },
       {
-        "time": "01:50 - 02:10",
-        "visual": "总结画面：插件模板代码与GitHub仓库地址展示，评论区引导字幕。",
-        "voiceover": "LiteLoaderCC适合想给Claude Code桌面端加自定义能力的开发者，插件模板我已经整理好。你希望它支持什么插件？评论区告诉我，下期挑一个做完整实现。"
+        "time": "01:45 - 01:55",
+        "visual": "画面定格在脚本运行界面，弹出评论区引导文字。",
+        "voiceover": "你打算用这个脚本做什么？是游戏素材还是复古短片？评论区聊聊你的场景，我挑几个做实测。"
       }
     ],
-    "cta": "评论区留下你想给Claude Code桌面端加的插件功能（比如自动备份、快捷指令、界面增强），点赞最高的下期直接写完整插件代码并实测。"
+    "cta": "评论区留下你的 Blender 场景类型（如角色、建筑、道具），我会挑三个用 PS1 脚本实测并分享参数配置。"
   },
   "raw_preview": {
     "news": [
       {
-        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "title": "Claude Sift Beacon Evidence",
         "source": "Hacker News",
-        "metrics_text": "1350 pts · 573 评论",
-        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+        "metrics_text": "553 pts · 520 评论",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       },
       {
-        "title": "LiteLoaderCC/LiteloaderCC: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-        "source": "GitHub · 智能体开发",
-        "metrics_text": "★ 3,360",
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "source": "Hacker News",
+        "metrics_text": "1240 pts · 441 评论",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
       },
       {
-        "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
-        "source": "GitHub · 3D与游戏开发",
-        "metrics_text": "★ 1,745",
-        "url": "https://github.com/DeadInternetStudios/wet-pixels"
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "source": "Hacker News",
+        "metrics_text": "696 pts · 187 评论",
+        "url": "https://github.com/xraymemory/shrooms.md"
       },
       {
-        "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-        "source": "HF Daily Papers",
-        "metrics_text": "▲ 11 upvotes",
-        "url": "https://huggingface.co/papers/2612.41409"
-      },
-      {
-        "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-        "source": "HF Daily Papers",
-        "metrics_text": "▲ 9 upvotes",
-        "url": "https://huggingface.co/papers/2612.46239"
-      },
-      {
-        "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-        "source": "HF Daily Papers",
-        "metrics_text": "▲ 8 upvotes",
-        "url": "https://huggingface.co/papers/2612.46632"
-      },
-      {
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 5 upvotes",
-        "url": "https://huggingface.co/papers/2612.39754"
+        "url": "https://huggingface.co/papers/2611.02440"
       },
       {
-        "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+        "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
         "source": "HF Daily Papers",
-        "metrics_text": "▲ 3 upvotes",
-        "url": "https://huggingface.co/papers/2612.45362"
+        "metrics_text": "▲ 4 upvotes",
+        "url": "https://huggingface.co/papers/2612.47699"
       },
       {
-        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+        "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
         "source": "HF Daily Papers",
-        "metrics_text": "▲ 3 upvotes",
-        "url": "https://huggingface.co/papers/2612.43775"
+        "metrics_text": "▲ 4 upvotes",
+        "url": "https://huggingface.co/papers/2612.41457"
       },
       {
-        "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-        "source": "HF Daily Papers",
-        "metrics_text": "▲ 2 upvotes",
-        "url": "https://huggingface.co/papers/2612.45578"
-      },
-      {
-        "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+        "title": "Image Generation Is Not Pixel Reconstruction",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 2 upvotes",
-        "url": "https://huggingface.co/papers/2612.42257"
+        "url": "https://huggingface.co/papers/2612.49053"
       },
       {
-        "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+        "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.46643"
+      },
+      {
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 1 upvotes",
-        "url": "https://huggingface.co/papers/2612.43639"
+        "url": "https://huggingface.co/papers/2612.35352"
       },
       {
-        "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
         "source": "HF Daily Papers",
         "metrics_text": "▲ 0 upvotes",
-        "url": "https://huggingface.co/papers/2606.31093"
+        "url": "https://huggingface.co/papers/2612.47693"
       },
       {
-        "title": "Building the World of CHAOSGOD, a Dark Fantasy Short Film",
+        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.49042"
+      },
+      {
+        "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.44631"
+      },
+      {
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.29415"
+      },
+      {
+        "title": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
         "source": "80 Level",
         "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/building-the-world-of-chaosgod-a-dark-fantasy-short-film/"
+        "url": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/"
       },
       {
-        "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
-        "source": "80 Level",
-        "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/"
-      },
-      {
-        "title": "This Mixed Reality Game Sets Your Actual House on Fire on Meta Quest",
-        "source": "80 Level",
-        "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/this-mixed-reality-game-sets-your-actual-house-on-fire-on-meta-quest/"
-      },
-      {
-        "title": "Blender Channels to Watch in 2027",
+        "title": "Blender Annual Fundaiser: €270,000 Raised!",
         "source": "BlenderNation",
         "metrics_text": "BlenderNation",
-        "url": "https://www.blendernation.com/2026/12/30/blender-channels-to-watch-in-2027/"
+        "url": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/"
       },
       {
-        "title": "2D Soulslike Series Salt And Sanctuary Returns With Third Game",
+        "title": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
         "source": "80 Level",
         "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/2d-soulslike-series-salt-and-sanctuary-returns-with-third-game/"
+        "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/"
       },
       {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "source": "The Verge AI",
-        "metrics_text": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
-      },
-      {
-        "title": "Navigate Post-Apocalyptic World & Zombies in This Early Fallout-Like Game",
+        "title": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
         "source": "80 Level",
         "metrics_text": "80 Level",
-        "url": "https://80.lv/articles/navigate-post-apocalyptic-world-zombies-in-this-early-fallout-like-game/"
+        "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/"
+      },
+      {
+        "title": "DELIRIUM: Adding animated characters to live footage in Blender",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/"
+      },
+      {
+        "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/668.htm"
+      },
+      {
+        "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/665.htm"
       }
     ],
     "videos": [
       {
-        "title": "I Built A Virtual World to Learn A Language",
+        "title": "What Anthropic Just Slipped Onto Your Computer",
+        "platform": "YouTube",
+        "author": "Two Minute Papers",
+        "metrics_text": "12.3万 播放",
+        "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+      },
+      {
+        "title": "My Biggest 2027 AI Prediction",
         "platform": "YouTube Shorts",
         "author": "Matt Wolfe",
-        "metrics_text": "1,053 播放",
-        "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY"
-      },
-      {
-        "title": "实测MiniMax M4：3D游戏、离线桌宠、纯Rust录屏全跑通，国产 编程 模型到哪一步了？",
-        "platform": "B站",
-        "author": "好奇实验室Daily",
-        "metrics_text": "3.9万 播放 · 901 赞 · 122 弹幕",
-        "url": "https://www.bilibili.com/video/BV1jm1ZzxEXE"
-      },
-      {
-        "title": "AI News + Vibe Coding Games With Chat",
-        "platform": "YouTube",
-        "author": "Matt Wolfe",
-        "metrics_text": "311 播放",
-        "url": "https://www.youtube.com/watch?v=gUOe-SmydV8"
+        "metrics_text": "6,197 播放",
+        "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs"
       }
     ]
   },
@@ -453,7 +431,7 @@
     {
       "source": "BlenderNation",
       "bucket": "news",
-      "count": 9,
+      "count": 10,
       "ok": true,
       "error": ""
     },
@@ -481,21 +459,21 @@
     {
       "source": "Hacker News",
       "bucket": "news",
-      "count": 10,
+      "count": 8,
       "ok": true,
       "error": ""
     },
     {
       "source": "Hugging Face Blog",
       "bucket": "news",
-      "count": 0,
+      "count": 1,
       "ok": true,
       "error": ""
     },
     {
       "source": "IT之家 AI",
       "bucket": "news",
-      "count": 3,
+      "count": 4,
       "ok": true,
       "error": ""
     },
@@ -537,14 +515,14 @@
     {
       "source": "爱范儿 AI",
       "bucket": "news",
-      "count": 7,
+      "count": 5,
       "ok": true,
       "error": ""
     },
     {
       "source": "量子位",
       "bucket": "news",
-      "count": 3,
+      "count": 4,
       "ok": true,
       "error": ""
     },
@@ -600,7 +578,7 @@
     {
       "source": "YouTube:Matt Wolfe",
       "bucket": "video",
-      "count": 5,
+      "count": 6,
       "ok": true,
       "error": ""
     },
@@ -621,7 +599,7 @@
     {
       "source": "YouTube:Two Minute Papers",
       "bucket": "video",
-      "count": 4,
+      "count": 3,
       "ok": true,
       "error": ""
     }

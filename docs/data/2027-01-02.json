@@ -1,0 +1,607 @@
+{
+  "meta": {
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02 07:21:00 CST",
+    "mode": "llm:deepseek-chat",
+    "account": "序造",
+    "opening_line": "每天早上醒来，我的AI助理已经替我完成了这些工作。"
+  },
+  "stats": {
+    "raw_news": 76,
+    "raw_videos": 14,
+    "raw_total": 90,
+    "dedup_dropped": 61,
+    "candidate_total": 29,
+    "selected_news": 8,
+    "selected_videos": 2,
+    "filter_rate_pct": 88.9,
+    "topics_count": 3,
+    "elapsed_sec": 17.8,
+    "usage": {
+      "prompt_tokens": 5308,
+      "completion_tokens": 3062,
+      "total_tokens": 8370
+    },
+    "estimated_cost_cny": 0.0351,
+    "sources_ok": 25,
+    "sources_total": 26
+  },
+  "daily_summary": "今日最值得动手实测的是 Blender 程序化建模与 LED 灯箱插件（N19、N22），以及 Codex 桌面端隐私泄露事件（N1）带来的工具链安全自查。三维与实用工具赛道有可直接复用的开源工作流，其余多为论文或行业噪音。",
+  "curated_news": [
+    {
+      "id": "N19",
+      "title": "LED Sign & Lightbox Maker: type a word or load an SVG in Blender and get printable LED channel letters with the strip and power plan",
+      "title_zh": "Blender 插件一键生成可打印 LED 灯箱",
+      "url": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "score": 9.1,
+      "summary": "LED Sign & Lightbox Maker 是 Blender 插件，输入文字或加载 SVG 即可生成带灯带与电源方案的 LED 通道字模型，支持直接 3D 打印。",
+      "why_it_matters": "为三维模型赛道提供从文字到实体灯箱的完整程序化管线，可直接复刻为 Blender Python 自动化案例。"
+    },
+    {
+      "id": "N22",
+      "title": "Break a wall only where it gets hit",
+      "title_zh": "Blender 墙体局部破碎免费教程与场景",
+      "url": "https://www.blendernation.com/2027/01/01/break-a-wall-only-where-it-gets-hit/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2027-01-01T08:00:00+00:00",
+      "score": 8.9,
+      "summary": "Fabian 发布免费教程与场景文件，用 Cell Fracture 和刚体模拟实现仅在撞击点破碎的墙体效果。",
+      "why_it_matters": "可复刻的物理破碎工作流，适合拆解为三维技术美术短视频的实操演示。"
+    },
+    {
+      "id": "N1",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "title_zh": "Codex 桌面端关闭分析仍上传 Git diff",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Hacker News",
+      "category": "实用工具开发",
+      "metrics_text": "969 pts · 2 评论",
+      "published_at": "2027-01-01T07:21:10Z",
+      "score": 8.7,
+      "summary": "HN 热议指出 Codex Desktop 在用户关闭分析后仍将原始 Git diff 发送至分析服务，引发开发者对本地代码隐私的担忧。",
+      "why_it_matters": "提醒 Vibe Coding 与智能体开发者在工具链中做网络与遥测自查，是实用工具安全落地的反面教材。"
+    },
+    {
+      "id": "N15",
+      "title": "CharMorph 0.4.3 and Vitruvian 2.0 released",
+      "title_zh": "Blender 角色项目发布 CharMorph 0.4.3 与 Vitruvian 2.0",
+      "url": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/",
+      "source": "BlenderNation",
+      "category": "三维模型",
+      "metrics_text": "BlenderNation",
+      "published_at": "2027-01-01T16:00:00+00:00",
+      "score": 8.5,
+      "summary": "免费开源更新：CharMorph 0.4.3 加速角色变形与拟合，Vitruvian 2.0 提供新版角色资产。",
+      "why_it_matters": "开源角色绑定与变形工具链更新，可直接用于 Blender 自动化建模与角色动画原型。"
+    },
+    {
+      "id": "N24",
+      "title": "unkernel",
+      "title_zh": "unkernel：编译到 WebAssembly 的真实 Linux 内核",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "category": "实用工具开发",
+      "metrics_text": "Simon Willison",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "score": 8.3,
+      "summary": "Pooya Parsa 的新开源项目将真实 Linux 内核编译为 WebAssembly，可在浏览器环境运行。",
+      "why_it_matters": "为代码视频与实用工具开发提供可演示的底层技术奇观，适合做 WASM 原理可视化拆解。"
+    },
+    {
+      "id": "N13",
+      "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+      "title_zh": "Houdini 与 Blender 程序化森林生物制作",
+      "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+      "source": "80 Level",
+      "category": "三维模型",
+      "metrics_text": "80 Level",
+      "published_at": "2027-01-01T19:17:00+00:00",
+      "score": 8.1,
+      "summary": "Oleg Mendelson 分享 Forest Creature 项目，从骨架程序化生成生物，并用 Houdini 模拟绳索与泥土。",
+      "why_it_matters": "展示程序化生成与技术美术管线结合，可拆解为三维模型赛道的流程复刻案例。"
+    },
+    {
+      "id": "N12",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "title_zh": "ACGaussian：面向 3D 高斯泼溅的图集压缩语义",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "source": "HF Daily Papers",
+      "category": "三维模型",
+      "metrics_text": "▲ 0 upvotes",
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "score": 7.8,
+      "summary": "论文提出 Atlas-Compressed Object Semantics，用图集压缩降低语义 3DGS 的高维特征存储开销。",
+      "why_it_matters": "为 Gaussian Splatting 语义编辑与轻量化提供可参考的压缩思路，适合三维模型技术拆解。"
+    },
+    {
+      "id": "N9",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "title_zh": "ReconViaGen-Agent：可编辑场景重建智能体",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "source": "HF Daily Papers",
+      "category": "智能体开发",
+      "metrics_text": "▲ 1 upvotes",
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "score": 7.6,
+      "summary": "论文用编码智能体将室内场景重建为可执行程序，物体、材质与灯光保持可编辑。",
+      "why_it_matters": "展示 Agent 与三维场景程序化重建的结合，可作为智能体开发与三维交叉选题。"
+    }
+  ],
+  "curated_videos": [
+    {
+      "id": "V2",
+      "platform": "YouTube Shorts",
+      "title": "I Used Photoshop With NO HANDS",
+      "title_zh": "无手操作 Photoshop 制作缩略图",
+      "url": "https://www.youtube.com/shorts/gkcx22Z7lqs",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i4.ytimg.com/vi/gkcx22Z7lqs/hqdefault.jpg",
+      "metrics_text": "4,801 播放",
+      "views": 4801,
+      "published_at": "2027-01-01T14:01:49+00:00",
+      "score": 8.4,
+      "viral_hook": "3 秒钩子直接抛出“I Used Photoshop With NO HANDS”的反差宣言，画面用语音/手势控制光标完成缩略图，制造“不用鼠标也能做设计”的视觉奇观；节奏为短平快演示，先给结果再回放操作。",
+      "takeaway": "可复刻工作流：OpenAI 语音控制 + Photoshop 自动化，结合屏幕录制与代码脚本做操作回放；《序造》可切入“AI 语音操控设计软件”的实测对比与效率拆解。"
+    },
+    {
+      "id": "V1",
+      "platform": "YouTube",
+      "title": "AI News: Anthropic Really Messed This Up",
+      "title_zh": "AI 新闻：Anthropic 这次搞砸了",
+      "url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "author": "Matt Wolfe",
+      "thumbnail": "https://i1.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg",
+      "metrics_text": "5.4万 播放",
+      "views": 54351,
+      "published_at": "2027-01-01T16:00:25+00:00",
+      "score": 6.2,
+      "viral_hook": "以“Anthropic Really Messed This Up”的负面悬念开场，3 秒内用新闻标题与情绪化口播抓注意力，节奏为快剪新闻列表。",
+      "takeaway": "内容偏行业八卦与安全争议，与六大赛道落地工具关联弱；《序造》不建议跟做，若引用仅作为工具隐私自查的反面素材。"
+    }
+  ],
+  "dropped_samples": [
+    {
+      "id": "N14",
+      "kind": "news",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "reason": "大厂数据泄露争议，非落地工具或工作流"
+    },
+    {
+      "id": "N16",
+      "kind": "news",
+      "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
+      "source": "IT之家 AI",
+      "reason": "游戏实机宣传片，无技术管线或可复刻演示"
+    },
+    {
+      "id": "N17",
+      "kind": "news",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "source": "IT之家 AI",
+      "reason": "运营商算力接入公关，无实测代码或工具变化"
+    },
+    {
+      "id": "N27",
+      "kind": "news",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "source": "量子位",
+      "reason": "生命科学智能体公关稿，缺开源代码与可视化演示"
+    },
+    {
+      "id": "N2",
+      "kind": "news",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "source": "Hacker News",
+      "reason": "泛化讨论 Claude 替代品，无具体工具或工作流"
+    },
+    {
+      "id": "N20",
+      "kind": "news",
+      "title": "Blender Jobs for January 1, 2027",
+      "source": "BlenderNation",
+      "reason": "招聘信息汇总，与六大赛道技术内容无关"
+    }
+  ],
+  "topics": [
+    {
+      "title": "Blender 插件 15 分钟生成可打印 LED 灯箱：从文字到实体全流程",
+      "priority": 9.4,
+      "format": "【三维模型】工作流拆解 120秒",
+      "angle": "使用 LED Sign & Lightbox Maker 插件，从输入文字/SVG 到生成带灯带槽与电源孔的 3D 打印模型，展示完整程序化管线，并实测打印一个迷你灯箱验证可行性。",
+      "hook": "0-3 秒：直接展示一个发光的 3D 打印 LED 灯箱在桌面上亮起，字幕“文字→灯箱，15 分钟”。",
+      "target_audience": "有 3D 打印经验、想将文字/Logo 实体化的创客与三维设计师。",
+      "source_basis": "N19 Blender 插件一键生成可打印 LED 灯箱"
+    },
+    {
+      "title": "Codex 桌面端关闭分析仍上传 Git diff：实测抓包与工具链自查",
+      "priority": 9.1,
+      "format": "【实用工具开发】安全实测 110秒",
+      "angle": "复现 HN 热议事件：在 macOS 上用 Little Snitch/Charles 抓包，验证 Codex Desktop 在关闭分析后是否仍发送 Git diff，并给出本地网络隔离与遥测自查的实操方案。",
+      "hook": "0-3 秒：抓包界面特写，红色高亮显示一条包含 git diff 的 POST 请求，字幕“关了分析，还在传”。",
+      "target_audience": "使用 AI 编程工具的开发者、关注代码隐私的 Vibe Coding 实践者。",
+      "source_basis": "N1 Codex 桌面端关闭分析仍上传 Git diff"
+    },
+    {
+      "title": "用 Cell Fracture 做墙体局部破碎：Blender 刚体模拟免费教程复刻",
+      "priority": 8.7,
+      "format": "【三维模型】技术美术实操 100秒",
+      "angle": "基于 Fabian 免费教程与场景文件，拆解如何用 Cell Fracture 和刚体模拟实现仅在撞击点破碎的墙体效果，重点演示约束设置与碰撞组，并对比全局破碎的差异。",
+      "hook": "0-3 秒：慢动作展示一个球体撞击墙面，只有撞击点碎裂飞溅，其余墙体完好，字幕“只碎撞击点”。",
+      "target_audience": "游戏技术美术、Blender 特效学习者、需要物理破碎效果的游戏开发者。",
+      "source_basis": "N22 Blender 墙体局部破碎免费教程与场景"
+    }
+  ],
+  "draft_script": {
+    "title": "Blender 插件 15 分钟生成可打印 LED 灯箱：从文字到实体全流程",
+    "alt_titles": [
+      "文字一键变灯箱：Blender 程序化建模+3D 打印实测",
+      "LED 灯箱从 0 到 1：Blender 插件管线与打印验证"
+    ],
+    "duration_estimate": "110-130 秒（横屏 1920×1080）",
+    "opening_subtitle": "文字→灯箱，15 分钟",
+    "segments": [
+      {
+        "time": "00:00 - 00:12",
+        "visual": "桌面实拍：一个 3D 打印的 LED 灯箱亮起，镜头推近显示“序造”字样发光。然后切到 Blender 界面，展示插件面板和生成的灯箱模型线框。",
+        "voiceover": "这是一个 3D 打印的 LED 灯箱，从输入文字到生成可打印模型，用了 15 分钟。今天拆解 Blender 插件 LED Sign & Lightbox Maker 的完整管线，并实际打印验证。"
+      },
+      {
+        "time": "00:12 - 00:35",
+        "visual": "Blender 界面录屏：安装插件，在侧边栏打开面板，输入文字“序造”，调整字体、深度、灯带槽宽度，点击生成。展示生成的通道字模型和灯带槽、电源孔细节。",
+        "voiceover": "插件安装后，在侧边栏找到面板。输入文字，或者加载 SVG。这里设置字高、深度、灯带槽宽度。点击生成，它会自动创建通道字、灯带槽和电源孔。整个过程是程序化的，参数可以随时改。"
+      },
+      {
+        "time": "00:35 - 00:55",
+        "visual": "展示生成的模型在 Blender 中的多角度视图，特写灯带槽和电源孔。然后切换到切片软件（如 Cura/PrusaSlicer），导入 STL，展示切片预览和支撑设置。",
+        "voiceover": "生成后检查模型：灯带槽宽度是否匹配你买的灯带，电源孔位置是否合理。导出 STL 到切片软件。这里我用的灯带是 8 毫米宽，所以槽宽设了 8.5 毫米。切片时注意通道字需要支撑，但灯带槽内部可以免支撑。"
+      },
+      {
+        "time": "00:55 - 01:15",
+        "visual": "3D 打印过程延时摄影（或快进），然后展示打印完成的灯箱外壳，安装灯带和电源，通电亮起。特写发光效果。",
+        "voiceover": "打印用了 [待实测] 小时，耗材 [待实测] 克。打印完成后，把灯带贴进槽里，接上电源。这是点亮的效果。亮度均匀，字边缘清晰。"
+      },
+      {
+        "time": "01:15 - 01:30",
+        "visual": "展示几个不同字体和尺寸的灯箱模型对比，以及插件参数面板的调整。然后画面出现文字“局限：仅支持单色灯带，复杂图形需手动修”。",
+        "voiceover": "这个插件适合简单文字和 Logo。局限也很明显：它只生成单色灯带槽，不支持多色分区；复杂 SVG 可能需要手动修复路径。另外，灯带槽深度需要根据你的灯带厚度调整，默认值不一定合适。"
+      },
+      {
+        "time": "01:30 - 01:40",
+        "visual": "回到桌面实拍，灯箱亮着，旁边放着 Blender 界面。字幕“你的灯箱文字是什么？”。",
+        "voiceover": "如果你也想做一个，评论区告诉我你想印什么字，或者你遇到过的灯带槽设计问题。下期可以拆解多色灯箱的改造方案。"
+      }
+    ],
+    "cta": "评论区留下你想打印的文字或 Logo，以及你用的灯带规格（宽度/电压），我会挑一个做下一期多色灯箱改造实测。"
+  },
+  "raw_preview": {
+    "news": [
+      {
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "source": "Hacker News",
+        "metrics_text": "969 pts · 2 评论",
+        "url": "https://github.com/openai/codex/issues/71902"
+      },
+      {
+        "title": "Ask HN: Good alternatives to Claude?",
+        "source": "Hacker News",
+        "metrics_text": "532 pts · 345 评论",
+        "url": "https://news.ycombinator.com/item?id=51139409"
+      },
+      {
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 21 upvotes",
+        "url": "https://huggingface.co/papers/2612.39189"
+      },
+      {
+        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 20 upvotes",
+        "url": "https://huggingface.co/papers/2612.51119"
+      },
+      {
+        "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 13 upvotes",
+        "url": "https://huggingface.co/papers/2612.49973"
+      },
+      {
+        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 3 upvotes",
+        "url": "https://huggingface.co/papers/2612.47860"
+      },
+      {
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.51060"
+      },
+      {
+        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 2 upvotes",
+        "url": "https://huggingface.co/papers/2612.49429"
+      },
+      {
+        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.48539"
+      },
+      {
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 1 upvotes",
+        "url": "https://huggingface.co/papers/2612.49350"
+      },
+      {
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.48018"
+      },
+      {
+        "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "source": "HF Daily Papers",
+        "metrics_text": "▲ 0 upvotes",
+        "url": "https://huggingface.co/papers/2612.41929"
+      },
+      {
+        "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+        "source": "80 Level",
+        "metrics_text": "80 Level",
+        "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/"
+      },
+      {
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "source": "The Verge AI",
+        "metrics_text": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
+      {
+        "title": "CharMorph 0.4.3 and Vitruvian 2.0 released",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/"
+      },
+      {
+        "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/829.htm"
+      },
+      {
+        "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/822.htm"
+      },
+      {
+        "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+        "source": "IT之家 AI",
+        "metrics_text": "IT之家 AI",
+        "url": "https://www.ithome.com/1/050/820.htm"
+      },
+      {
+        "title": "LED Sign & Lightbox Maker: type a word or load an SVG in Blender and get printable LED channel letters with the strip and power plan",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/"
+      },
+      {
+        "title": "Blender Jobs for January 1, 2027",
+        "source": "BlenderNation",
+        "metrics_text": "BlenderNation",
+        "url": "https://www.blendernation.com/2027/01/01/blender-jobs-for-january-1-2027/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "AI News: Anthropic Really Messed This Up",
+        "platform": "YouTube",
+        "author": "Matt Wolfe",
+        "metrics_text": "5.4万 播放",
+        "url": "https://www.youtube.com/watch?v=djqWBt0TY1A"
+      },
+      {
+        "title": "I Used Photoshop With NO HANDS",
+        "platform": "YouTube Shorts",
+        "author": "Matt Wolfe",
+        "metrics_text": "4,801 播放",
+        "url": "https://www.youtube.com/shorts/gkcx22Z7lqs"
+      }
+    ]
+  },
+  "source_status": [
+    {
+      "source": "80 Level",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "BlenderNation",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "GitHub 六大赛道开源",
+      "bucket": "news",
+      "count": 17,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "HF Daily Papers",
+      "bucket": "news",
+      "count": 10,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hacker News",
+      "bucket": "news",
+      "count": 7,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "IT之家 AI",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "OpenAI News",
+      "bucket": "news",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "Simon Willison",
+      "bucket": "news",
+      "count": 6,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "The Verge AI",
+      "bucket": "news",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "少数派 AI",
+      "bucket": "news",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "爱范儿 AI",
+      "bucket": "news",
+      "count": 5,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "量子位",
+      "bucket": "news",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "B站 AI 热门",
+      "bucket": "video",
+      "count": 2,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:3Blue1Brown",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:AI Jason",
+      "bucket": "video",
+      "count": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Blender Guru",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Brackeys",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Fireship",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Hyperplexed",
+      "bucket": "video",
+      "count": 0,
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "YouTube:Matt Wolfe",
+      "bucket": "video",
+      "count": 8,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Olivio Sarikas",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:The Coding Train",
+      "bucket": "video",
+      "count": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "source": "YouTube:Two Minute Papers",
+      "bucket": "video",
+      "count": 3,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

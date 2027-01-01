@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02 07:21:00 CST",
+    "summary": "今日最值得动手实测的是 Blender 程序化建模与 LED 灯箱插件（N19、N22），以及 Codex 桌面端隐私泄露事件（N1）带来的工具链安全自查。三维与实用工具赛道有可直",
+    "raw_total": 90,
+    "selected_total": 10,
+    "top_topic": "Blender 插件 15 分钟生成可打印 LED 灯箱：从文字到实体全流程",
+    "file": "data/2027-01-02.json"
+  },
+  {
     "date": "2027-01-01",
     "generated_at": "2027-01-01 07:23:14 CST",
     "summary": "今日最值得动手实测的是 Blender 的 PS1 Look Python 脚本（N24）与 Codex 移动端 Vibe Coding 实战（N25），前者可一键将场景转为复古游",
